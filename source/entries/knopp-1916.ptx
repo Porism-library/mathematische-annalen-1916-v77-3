@@ -1,8 +1,470 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="knopp-1916" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Bemerkungen zur Struktur einer linearen perfekten nirgends dichten Punktmenge</title>
+    <!-- Byline as printed: "Von Konrad Knopp in Berlin." -->
     <author>Konrad Knopp</author>
-    <p>
-        Not yet transcribed (printed pages 438-451).
-    </p>
+
+    <!-- page 438 (PDF 128) -->
+    <!-- Original: § 1. -->
+    <section xml:id="knopp-1916-sec-1">
+        <title/>
+        <!-- The footnote *) is printed on the article's title; PreTeXt allows no footnote in a title, so it hangs on the first word of the text. -->
+        <p>
+            Ist<!-- Original: footnote *) on the title, PDF 128 --><fn xml:id="knopp-1916-fn-1">Die nachfolgenden Untersuchungen sind in engem Anschluß an gemeinsam von Herrn E. Jacobsthal und mir gemachte <q>Bemerkungen zur Struktur linearer Punktmengen</q> entstanden, die in den <pubtitle>Sitzungsberichten der Berliner Mathematischen Gesellschaft</pubtitle> Jhrg. XIV, S. 121<ndash/>129, gleichzeitig mit dieser Arbeit erscheinen.</fn> <m>M</m> eine beliebige meßbare lineare Punktmenge, so bezeichnen wir mit Herrn Lebesgue<!-- Original: footnote **), PDF 128 --><fn xml:id="knopp-1916-fn-2"><articletitle>Sur l'intégration des fonctions discontinues</articletitle>, <pubtitle>Annales scientifiques de l'École Normale Supérieure</pubtitle> (3), 27 (1910) 361<ndash/>450, S. 406.</fn> als die <em>mittlere Dichte</em> <m>D(\alpha, \beta)</m> von <m>M</m> in <m>\alpha \cdots \beta</m> (<m>\alpha \gtrless \beta</m>) den Quotienten des Maßes der in <m>\alpha \cdots \beta</m> gelegenen Punkte von <m>M</m> durch die Länge <m>|\beta - \alpha|</m> dieses Intervalles. Hält man den linken Endpunkt <m>x_0</m> eines solchen Intervalles fest, während man den rechten Endpunkt <m>x</m> desselben gegen <m>x_0</m> rücken läßt, so kann dabei <m>D(x_0, x)</m> einem bestimmten Grenzwerte zustreben, der dann als <em>rechtsseitige Dichte von <m>M</m> in <m>x_0</m></em> bezeichnet wird; und analog sei die <em>linksseitige Dichte</em> definiert. Haben beide denselben Wert, ist also
+            <md>
+                <mrow>\lim_{x = x_0 \pm 0} D(x_0, x)</mrow>
+            </md>
+            vorhanden, so sei sein Wert schlechtweg als <em>Dichte von <m>M</m> in <m>x_0</m></em> bezeichnet.
+        </p>
+        <p>
+            Im folgenden wollen wir die Punkte einer speziellen Menge bezüglich ihrer rechts- und linksseitigen Dichte untersuchen.
+        </p>
+        <p>
+            Herr Lebesgue hat in seiner oben erwähnten Arbeit den sehr allgemeinen Satz bewiesen, daß die Dichte einer meßbaren Menge in <q>fast allen</q><!-- Original: footnote ***), PDF 128 --><fn xml:id="knopp-1916-fn-3">D. h. in allen Punkten außer etwa in denen einer Menge vom Maße 0.</fn> ihren Punkten <m>= 1</m> ist. Sein Beweis ist aber <mdash/> wie übrigens der Beweis der meisten Sätze, in denen das Lebesguesche <q>fast alle</q> vorkommt <mdash/>
+            <!-- page 439 (PDF 129) -->
+            von so allgemeiner Natur, daß in einem konkret vorgelegten Falle meist nicht ein einziger Punkt angegeben werden kann, der die fragliche Eigenschaft besitzt. Es ist daher eine vielleicht nicht ganz uninteressante Ergänzung jener Untersuchungen, wenn im folgenden bei einer bestimmten perfekten nirgends dichten Menge <m>P</m> das Verhalten von <m>D(x_0, x)</m> bei der Annäherung von <m>x</m> an einen beliebigen Punkt <m>x_0</m> <mdash/> zur Menge gehörig oder nicht <mdash/> festgestellt wird.
+        </p>
+        <p>
+            Die in Rede stehende perfekte nirgends dichte Menge <m>P</m> werde folgendermaßen konstruiert:
+        </p>
+        <!-- The construction steps "1.", "2.", "3.", "n." are run-in labels of indented paragraphs; kept as text. -->
+        <p>
+            1. Aus der Mitte der Strecke <m>0 \cdots 1</m> werde ein Intervall <m>i_1</m> von der Länge <m>\vartheta_1 = \frac{1}{4}</m> herausgeschnitten, so daß zwei gleichlange Intervalle <m>e_1</m> rechts und links zurückbleiben, deren Gesamtlänge <m>= 1 - \frac{1}{4}</m> beträgt, deren jedes also die Länge <m>e_1 = \frac{1}{2}\left(1 - \frac{1}{4}\right)</m> hat.
+        </p>
+        <p>
+            2. Aus der Mitte beider Intervalle <m>e_1</m> werde je ein Intervall <m>i_2</m> herausgeschnitten, dessen Länge den Bruchteil <m>\vartheta_2 = \frac{1}{9}</m> von ihm ausmacht. Es ist also <m>i_2 = \frac{1}{9} e_1</m> und es bleiben <m>2^2</m> gleichlange Intervalle <m>e_2</m> zurück, deren Gesamtlänge <m>= \left(1 - \frac{1}{4}\right)\left(1 - \frac{1}{9}\right)</m> beträgt, deren jedes also die Länge
+            <md>
+                <mrow>e_2 = \frac{1}{2^2}\left(1 - \frac{1}{4}\right)\left(1 - \frac{1}{9}\right)</mrow>
+            </md>
+            hat.
+        </p>
+        <p>
+            3. Aus der Mitte aller <m>e_2</m> werde je ein Intervall <m>i_3</m> herausgeschnitten, dessen Länge den Bruchteil <m>\vartheta_3 = \frac{1}{16}</m> von jedem ausmacht. Es ist also
+            <md>
+                <mrow>i_3 = \vartheta_3 \cdot e_2 = \frac{1}{16} e_2</mrow>
+            </md>
+            und es bleiben <m>2^3</m> gleichlange Intervalle <m>e_3</m> zurück, deren Gesamtlänge
+            <md>
+                <mrow>= \left(1 - \frac{1}{4}\right)\left(1 - \frac{1}{9}\right)\left(1 - \frac{1}{16}\right)</mrow>
+            </md>
+            beträgt, deren jedes also die Länge
+            <md>
+                <mrow>e_3 = \frac{1}{2^3}\left(1 - \frac{1}{4}\right)\left(1 - \frac{1}{9}\right)\left(1 - \frac{1}{16}\right)</mrow>
+            </md>
+            hat.
+        </p>
+        <p>
+            Fährt man so unter Benutzung der Brüche
+            <md>
+                <mrow>\vartheta_n = \frac{1}{4}, \frac{1}{9}, \frac{1}{16}, \cdots, \frac{1}{(n+1)^2}, \cdots</mrow>
+            </md>
+            fort, so lautet der <m>n^{\text{te}}</m> Schritt:
+        </p>
+        <p>
+            <m>n</m>. Aus der Mitte aller <m>2^{n-1}</m> Intervalle <m>e_{n-1}</m> werde je ein Intervall <m>i_n</m> herausgeschnitten, dessen Länge den Bruchteil <m>\vartheta_n = \frac{1}{(n+1)^2}</m> von jedem <m>e_{n-1}</m>
+            <!-- page 440 (PDF 130) -->
+            ausmacht. Es ist also <m>i_n = \vartheta_n \cdot e_{n-1}</m> und es bleiben <m>2^n</m> gleichlange Intervalle <m>e_n</m> zurück, deren Gesamtlänge
+            <md>
+                <mrow>= \left(1 - \frac{1}{4}\right)\left(1 - \frac{1}{9}\right) \cdots \left(1 - \frac{1}{(n+1)^2}\right)</mrow>
+            </md>
+            beträgt, deren jedes also die Länge
+            <md>
+                <mrow>e_n = \frac{1}{2^n}\left(1 - \frac{1}{4}\right)\left(1 - \frac{1}{9}\right) \cdots \left(1 - \frac{1}{(n+1)^2}\right)</mrow>
+            </md>
+            hat. Übrigens ist
+            <md>
+                <mrow>e_n = \frac{1}{2^{n+1}}\left(1 + \frac{1}{n+1}\right)</mrow>
+            </md>
+            und also
+            <md>
+                <mrow>i_n = \frac{1}{2^n}\left(1 + \frac{1}{n}\right)\frac{1}{(n+1)^2}.</mrow>
+            </md>
+        </p>
+        <p>
+            Setzt man dies unbegrenzt fort, so bilden bekanntlich die Endpunkte der herausgeschnittenen Intervalle <m>i_n</m> zusammen mit deren Häufungspunkten in <m>0 \cdots 1</m> eine perfekte nirgends dichte Menge. <em>Dies sei unsere Menge <m>P</m>.</em> Ihr Maß ist bekanntlich gleich dem Komplement der herausgeschnittenen Intervalle, also
+            <md>
+                <mrow>= 1 - \sum_{n=1}^{\infty} 2^{n-1} i_n = 1 - \frac{1}{2} \sum_{n} \left(1 + \frac{1}{n}\right)\frac{1}{(n+1)^2} = \frac{1}{2}</mrow>
+            </md>
+            oder kürzer
+            <md>
+                <mrow>= \left(1 - \frac{1}{4}\right)\left(1 - \frac{1}{9}\right) \cdots \left(1 - \frac{1}{n^2}\right) \cdots = \frac{1}{2}.</mrow>
+            </md>
+            <!-- Original: footnote *), PDF 130; its mark is printed inside the display, after the closing 1/2 and before the full stop. PreTeXt allows no footnote in a display, so it follows the display. -->
+            <fn xml:id="knopp-1916-fn-4">Ich bemerke sogleich (vgl. <xref ref="knopp-1916-sec-2" text="custom">§ 2</xref>), daß die folgenden Untersuchungen ohne wesentliche Änderung auch für jede analog konstruierte Menge von vorgeschriebenem Maße <m>\mu \gt 0</m> gelten. Man hat dann lediglich die Bruchteile <m>\vartheta_n</m> so zu wählen, daß das Komplement der entfernten Intervalle <m>= \mu</m> ist, was z. B. folgendermaßen geschehen kann: Es sei <m>m</m> eine ganze Zahl, für die <m>1 - \frac{1}{m} \gt \mu</m> (<m>\mu = 1</m> kann ausgeschlossen werden, da sonst <m>P</m> mit der <em>vollen</em> Strecke <m>0 \ldots 1</m> identisch wäre) und nehme nun der Reihe nach die Bruchteile <!-- "der": the d is blotted in the print. --><!-- Display in the original; a footnote holds no display in PreTeXt, so it is set inline here. --><m>1 - \mu \frac{m}{m-1}, \frac{1}{m^2}, \frac{1}{(m+1)^2}, \ldots.</m> Dann hat <m>P</m> das Maß <!-- Display in the original, set inline (footnote). --><m>\left[1 - \left(1 - \mu \frac{m}{m-1}\right)\right]\left(1 - \frac{1}{m^2}\right)\left(1 - \frac{1}{(m+1)^2}\right) \cdots = \mu.</m></fn>
+        </p>
+        <p>
+            Die Punkte von <m>P</m> teilen wir wie üblich in zwei Gruppen und bezeichnen als
+        </p>
+        <p>
+            <em>Punkte erster Art</em> die Endpunkte der Intervalle <m>i_n</m>, der sogenannten <em>Lückenintervalle</em> von <m>P</m>, und als
+        </p>
+        <p>
+            <em>Punkte zweiter Art</em> alle übrigen Punkte von <m>P</m>.
+        </p>
+        <!-- page 441 (PDF 131) -->
+        <p>
+            Da die Punkte erster Art ersichtlich abzählbar sind, so sind <q>fast alle</q> Punkte der Menge <m>P</m> von der zweiten Art. <mdash/> Wir beweisen nun die folgenden Tatsachen:
+        </p>
+        <!-- Original: Satz 1: (statement italic up to "ist."; the rest of the paragraph is upright and follows the block) -->
+        <theorem xml:id="knopp-1916-satz-1">
+            <statement>
+                <p>
+                    Ist <m>x_1</m> ein Punkt erster Art, so hat <m>\lim D(x_1, x)</m> den Wert 1, wenn sich <m>x</m> dem Punkte <m>x_1</m> von außerhalb desjenigen Lückenintervalls nähert, dessen Endpunkt <m>x_1</m> ist.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Da bei Annäherung von innerhalb des Lückenintervalls selbstverständlich <m>D(x_1, x) = 0</m> ist, so besitzen also die Punkte erster Art sowohl eine rechtsseitige als eine linksseitige Dichte; beide sind aber verschieden, indem die eine 0, die andere 1 ist.
+        </p>
+        <!-- Original: Satz 2: (first, preliminary statement; italic with upright insertions). Set as titled paragraphs, not as a theorem: the precise Satz 2 on PDF 133 is the theorem, so that the build's theorem numbers stay 1, 2, 3, 4 as printed. -->
+        <paragraphs xml:id="knopp-1916-satz-2-vorl">
+            <title>Satz 2</title>
+            <p>
+                <em>Die Punkte <m>x_2</m> der zweiten Art zerfallen ihrerseits in zwei Klassen</em>, von denen keine leer ist, und die wir weiter unten rein arithmetisch in ziemlich einfacher Weise genau charakterisieren werden. <em>Für die Punkte <m>x_2'</m> der einen Klasse ist die beiderseitige Dichte gleich</em> 1 <em>und für die Punkte <m>x_2''</m> der anderen Klasse bleibt <m>D(x_2'', x)</m> bei Annäherung von <m>x</m> gegen <m>x_2''</m> mindestens auf der einen Seite</em> <mdash/> und auf welcher, wird ebenfalls genau angegeben werden <mdash/> <em>durchaus unbestimmt.</em>
+            </p>
+        </paragraphs>
+        <p>
+            Da für die Punkte der Komplementärmenge von <m>P</m>, d. h. für die inneren Punkte der Lückenintervalle die Dichte natürlich vorhanden ist und (beiderseits) den Wert 0 hat, so wäre für jeden einzelnen Punkt <m>x_0</m> der Strecke <m>0 \cdots 1</m><!-- Original: footnote *), PDF 131 --><fn xml:id="knopp-1916-fn-5">Die Punkte 0 und 1 spielen die Rolle eines rechten bzw. linken Endpunktes eines Lückenintervalles.</fn> das Verhalten <m>D(x_0, x)</m> für <m>x \to x_0</m> genau festgestellt.
+        </p>
+        <!-- Original: "Beweis des Satzes 1:" (spaced run-in head) -->
+        <proof ref="knopp-1916-satz-1">
+            <p>
+                Ohne Einschränkung der Allgemeinheit darf angenommen werden, daß <m>x_0</m> der rechte Endpunkt eines bestimmten Lückenintervalles <m>i_k</m> ist. Da dann <m>\lim\limits_{x = x_0 - 0} D(x_0, x) = 0</m> trivial ist, ist lediglich für die rechtsseitige Annäherung
+                <md>
+                    <mrow>\lim_{x = x_0 + 0} D(x_0, x) = 1</mrow>
+                </md>
+                zu beweisen. Es sei nun <m>n \gt k</m> und in der <xref ref="knopp-1916-fig-1" text="custom">Figur 1</xref> das von <m>x_0</m> ausgehende Intervall <m>e_{n-1}</m> angedeutet, dessen Endpunkte (für jedes <m>n \gt k</m>) <m>x_0</m> und <m>a_{n-1}</m> heißen mögen. Beim <m>n^{\text{ten}}</m> Schritt wird nun aus der Mitte von <m>e_{n-1}</m> des Intervalls <m>i_n</m> herausgeschnitten, dessen Endpunkte <m>a_n</m> und <m>b_n</m> heißen mögen, so daß
+                <!-- "des Intervalls" as printed (for "das Intervall"), PDF 131. -->
+                <md>
+                    <mrow>a_n - x_0 = a_{n-1} - b_n = e_n</mrow>
+                </md>
+                <!-- page 442 (PDF 132) -->
+                ist. Da das Maß der auf <m>e_n</m> entfallenden Teilmenge von <m>P</m> ersichtlich <m>= \frac{1}{2^n} \cdot \frac{1}{2}</m> ist, so ist
+                <md>
+                    <mrow>D(x_0, a_n) = \frac{2^{-n-1}}{e_n} = \frac{n+1}{n+2};</mrow>
+                </md>
+                es folgt also sofort
+                <md>
+                    <mrow>\lim_{n = \infty} D(x_0, a_n) = 1,</mrow>
+                </md>
+                und wir haben nur noch zu zeigen, daß, während <m>x</m> von <m>a_{n-1}</m> gegen <m>a_n</m> rückt, <m>D(x_0, x)</m> nicht erheblich sinken kann. Da aber, wenn <m>x</m> einen Punkt dieser Strecke bedeutet, das Maß der auf <m>x \cdots a_{n-1}</m> entfallenden Teilmenge von <m>P</m> nicht größer als die Länge dieser Strecke sein kann, also
+                <md>
+                    <mrow>\leq a_{n-1} - x = e_n + i_n - (x - a_n)</mrow>
+                </md>
+                ist, so ist
+                <md>
+                    <mrow>D(x_0, x) \geq \frac{2^{-n} - e_n - i_n + (x - a_n)}{e_n + (x - a_n)},</mrow>
+                </md>
+                wo das erste Glied des Zählers das Maß von <m>P</m> auf <m>e_{n-1}</m> angibt. Da nun ein echter Bruch verkleinert wird, wenn man in Zähler und Nenner dieselbe positive Größe fortläßt, so ist
+                <md>
+                    <mrow>D(x_0, x) \geq \frac{2^{-n} - e_n - i_n}{e_n} = 2 \cdot \frac{n+1}{n+2} - 1 - \frac{i_n}{e_n};</mrow>
+                </md>
+                aber auch diese untere Schranke von <m>D(x_0, x)</m> rückt mit wachsendem <m>n</m> gegen 1, so daß allgemein
+                <md>
+                    <mrow>\lim_{x = x_0 + 0} D(x_0, x) = 1</mrow>
+                </md>
+                sein muß. Damit ist <xref ref="knopp-1916-satz-1" text="custom">Satz 1</xref> schon vollständig bewiesen. <mdash/>
+            </p>
+            <!-- Original: Fig. 1, PDF 131, printed within the paragraph after "(für jedes n > k)"; moved to the end of the paragraph. -->
+            <figure xml:id="knopp-1916-fig-1">
+                <caption/>
+                <image source="knopp-1916-figure-1" width="60%">
+                    <description><p>A horizontal line. At the left a hatched stretch labelled i sub k ends at the point x sub 0. From x sub 0 a double arrow labelled e sub n minus 1 spans to the point a sub n minus 1 at the right end, both ends marked by dashed verticals. Below the arrow the stretch is divided into e sub n, then a short bracketed piece i sub n with endpoints a sub n and b sub n, then e sub n again.</p></description>
+                </image>
+            </figure>
+        </proof>
+        <p>
+            Bevor wir den zweiten Satz präzisieren und beweisen können, müssen wir einige Bemerkungen über die Lagebezeichnungen der Punkte zweiter Art machen:
+        </p>
+        <p>
+            Ein bestimmter Punkt zweiter Art liegt niemals im Innern oder auf dem Rande eines der Lückenintervalle <m>i_n</m>; daher liegt er bei jedem der Schritte, die uns zur Konstruktion von <m>P</m> geführt haben, im Innern eines der Intervalle <m>e_n</m>. Er liegt also insbesondere beim ersten Schritt entweder in dem linken oder in dem rechten der beiden Intervalle <m>e_1</m>, dann wieder in dem linken oder in dem rechten derjenigen beiden Intervalle <m>e_2</m>, in das das vorige Intervall <m>e_1</m> beim zweiten Schritte zerlegt wird; dann wieder in dem linken oder in dem rechten derjenigen beiden Intervalle <m>e_3</m>, in das das vorige Intervall <m>e_2</m> beim dritten Schritt zerlegt wird, usw. Der Punkt <m>x_2</m> gibt somit zu einer ganz bestimmten Sukzession der Entscheidungen <q>rechts</q> und <q>links</q> Anlaß, und zwei verschiedene Punkte <m>x</m> können nicht
+            <!-- page 443 (PDF 133) -->
+            dieselbe Sukzession liefern. Ferner überzeugt man sich sofort, daß die Entscheidung von keiner Stelle an dauernd <q>rechts</q> noch auch dauernd <q>links</q> lauten kann, da sonst entgegen der Annahme <m>x_2</m> der Endpunkt eines Lückenintervalles wäre, nämlich desjenigen, von dem bei der unmittelbar vor der konstanten Sukzession stehenden Entscheidung die Rede war.
+        </p>
+        <p>
+            Schreiben wir statt <q>links</q> und <q>rechts</q> bequemer 0 und 1, so haben wir also das Ergebnis: jedem Punkt <m>x_2</m> entspricht die Mantisse eines bestimmten dyadischen Bruches
+            <md>
+                <mrow>x_2 \sim 0{,}10110 \cdots,</mrow>
+            </md>
+            die von keiner Stelle an <em>dauernd</em> 1 oder <em>dauernd</em> 0 hat, und zwei verschiedenen <m>x_2</m> entsprechen auch zwei verschiedene solche Brüche.
+        </p>
+        <p>
+            Verbindet man mit der Entscheidung <q>0</q> (<q>links</q>) nicht die linke Hälfte des <em>geteilten</em> Intervalles <m>e</m>, sondern den linken Endpunkt des <em>teilenden</em> (Lücken-)Intervalles <m>i</m>, und ebenso mit der Entscheidung <q>1</q> den rechten Endpunkt eines solchen, so erscheint <m>x_2</m> als Grenzwert der solchergestalt ausgezeichneten Endpunkte der <m>i_n</m>. Auf diese Weise sind die Punkte zweiter Art umkehrbar eindeutig den dyadischen Brüchen mit unendlich vielen Nullen <em>und</em> unendlich vielen Einsen zugeordnet.<!-- Original: footnote *), PDF 133 --><fn xml:id="knopp-1916-fn-6">Die analog sich vollziehende Zuordnung zwischen den Punkten <em>erster</em> Art und den dyadischen Brüchen ist ebenfalls <mdash/> jedoch nur formal <mdash/> eine umkehrbar eindeutige; es liefern nämlich die beiden Endpunkte ein und desselben <m>i_k</m> zwei ihrem Zahlenwert nach übereinstimmende Brüche, z. B. die beiden Endpunkte von <m>i_1</m> <!-- Display in the original, set inline (footnote). --><m>0{,}01111 \cdots</m> und <m>0{,}10000 \cdots</m>.</fn> Bei diesen folgt also auf jede Null immer wieder einmal eine Eins, und umgekehrt. Es werde nun für jedes <m>n</m> mit <m>p_n</m> die Anzahl der auf die <m>n^{\text{te}}</m> Ziffer der Mantisse folgenden <em>entgegengesetzten</em> Ziffern bezeichnet, so daß <m>p_n \geq 0</m> eine bestimmte ganze Zahl ist.<!-- Original: footnote **), PDF 133 --><fn xml:id="knopp-1916-fn-7">Für <m>x_1 \sim 0{,}10110 \cdots</m> wäre also <m>p_1 = 1</m>, <m>p_2 = 2</m>, <m>p_3 = 0</m>, <m>\cdots</m>.<!-- "x_1" as printed (read at 600 dpi); the text calls the points of the second kind x_2. --></fn> Steht also z. B. an <m>n^{\text{ter}}</m> Stelle eine 1, so folgen genau <m>p_n</m> Nullen und dann wieder eine 1. Wir wollen überdies die Zahl <m>p_n</m> als <m>p_n^{(0)}</m> und <m>p_n^{(1)}</m> unterscheiden, je nachdem an der <m>n^{\text{ten}}</m> Stelle selbst eine 0 oder eine 1 steht. Nach diesen Vorbereitungen läßt sich nun der <xref ref="knopp-1916-satz-2-vorl" text="custom">Satz 2</xref> folgendermaßen präzisieren:
+            <!-- "nun für": a faint mark at the baseline after "nun" is not read as a comma. -->
+        </p>
+        <!-- Original: Satz 2: (precise form) -->
+        <theorem xml:id="knopp-1916-satz-2">
+            <statement>
+                <p>
+                    Die notwendige und hinreichende Bedingung dafür, daß im Punkte <m>x_2</m> zweiter Art die Dichte eine bestimmte sei, besteht darin, daß für den der Zahl <m>x_2</m> entsprechenden dyadischen Bruch
+                    <md>
+                        <mrow>\lim_{n = \infty} \frac{2^{p_n}}{n^2} = 0</mrow>
+                    </md>
+                    ist. Die Dichte hat dann stets den Wert 1. Ist die genannte Bedingung nicht erfüllt, und ist also mindestens einer der Werte
+                    <!-- page 444 (PDF 134) -->
+                    <md>
+                        <mrow>\limsup_{n = \infty} \frac{2^{p_n^{(0)}}}{n^2} \quad \text{und} \quad \limsup_{n = \infty} \frac{2^{p_n^{(1)}}}{n^2}</mrow>
+                    </md>
+                    nicht 0, so bleibt <m>D(x_2, x)</m> bei rechtsseitiger bzw. linksseitiger Annäherung von <m>x</m> an <m>x_2</m> unbestimmt, je nachdem der erste oder der zweite der genannten Werte nicht 0 (also positiv) ist.
+                </p>
+            </statement>
+            <!-- Original: "Beweis:" (spaced run-in head) -->
+            <proof>
+                <p>
+                    Ich wende mich zunächst dem zweiten Teil des Beweises zu. In diesem Falle gibt es also eine positive Zahl <m>\gamma</m>, so daß unendlich oft
+                    <md>
+                        <mrow>2^{p_n} \gt \gamma (n+1)^2</mrow>
+                    </md>
+                    ist; dann muß entweder <m>2^{p_n^{(0)}}</m> oder <m>2^{p_n^{(1)}}</m> unendlich oft <m>\gt \gamma (n+1)^2</m> sein. Es finde etwa das letztere statt; dann werde ich zeigen, daß für <em>links</em>seitige Annäherung <m>D(x_2, x)</m> unbestimmt bleibt. Wenn nämlich unendlich oft <m>2^{p_n^{(1)}} \gt \gamma (n+1)^2</m> ist, so heißt dies: in dem dyadischen Bruch dem <m>x_2</m> entspricht, gibt es unendlich viele Einsen, auf die relativ viele Nullen hintereinander folgen. Es bezeichne jetzt <m>n</m> die Stellenzahl einer solchen 1; und es werde in der nur schematisch gezeichneten <xref ref="knopp-1916-fig-2" text="custom">Figur 2</xref>, wie vorhin, dasjenige <m>i_n</m> angedeutet, dessen rechter Endpunkt zu der oben erwähnten gegen <m>x_2</m> konvergierenden Punktfolge gehört; <m>x_2</m> selbst liegt dann in den <em>rechts</em> davon gelegenen <m>e_n</m>. Bei den nächsten <m>p_n</m> Schritten, die zur Konstruktion von <m>P</m> führten, liegt aber nun <m>x_2</m> jedesmal in der <em>linken</em> Hälfte des geteilten <m>e</m>, was <mdash/> allgemein zu reden <mdash/> bedeutet, das <m>x_2</m> relativ dicht an dem genannten Endpunkt von <m>i_n</m> liegt. Gerade dies wird zur Folge haben, daß <m>D(x_2, a_n)</m> nicht beliebig nahe an 1 kommt, wenn <m>a_n</m> den linken Endpunkt eines solchen <m>i_n</m> bedeutet.
+                    <!-- "das x_2 relativ dicht" as printed (for "daß"), PDF 134. -->
+                </p>
+                <!-- Original: Fig. 2, PDF 134, printed within the paragraph above, between "zur Kon-" and "struktion". -->
+                <figure xml:id="knopp-1916-fig-2">
+                    <caption/>
+                    <image source="knopp-1916-figure-2" width="70%">
+                        <description><p>Schematic horizontal line. At the left a wavy stretch labelled i sub n runs from the point a sub n to the point b sub n. From b sub n a double arrow labelled e sub n spans to the right end, both ends marked by dashed verticals. Along the line, from left to right: a brace labelled e sub n plus p sub n starting at b sub n, the point x sub 2 under it, then small gaps labelled i sub n plus p sub n, dots, i sub n plus 2 and i sub n plus 1.</p></description>
+                    </image>
+                </figure>
+                <p>
+                    In der Tat, es seien <m>a_n</m> und <m>b_n</m> linker und rechter Endpunkt des Intervalles <m>i_n</m>; da auch nach dem <m>(n + p_n)^{\text{ten}}</m> Schritte <m>x_2</m> noch links von <m>i_{n+p_n}</m>, beim nun folgenden <m>(n + p_n + 1)^{\text{ten}}</m> Schritte aber rechts von <m>i_{n+p_n+1}</m> liegt, so ist
+                    <md>
+                        <mrow>e_{n+p_n+1} \lt x_2 - b_n \lt e_{n+p_n}.</mrow>
+                    </md>
+                    Folglich ist, da <m>i_n</m> leer ist,
+                    <md>
+                        <mrow>D(a_n, x_2) \amp = \frac{\text{Maß von } P \text{ in } (b_n, x_2)}{i_n + (x_2 - b_n)} \lt \frac{x_2 - b_n}{i_n + (x_2 - b_n)}</mrow>
+                        <mrow>\amp \lt \frac{1}{1 + \dfrac{i_n}{x_2 - b_n}}.</mrow>
+                    </md>
+                    <!-- page 445 (PDF 135) -->
+                    Nun ist aber
+                    <md>
+                        <mrow>\frac{i_n}{x_2 - b_n} \gt \frac{i_n}{e_{n+p_n}} = \frac{\dfrac{1}{2^n}\left(1 + \dfrac{1}{n}\right)\dfrac{1}{(n+1)^2}}{\dfrac{1}{2^{n+p_n+1}}\left(1 + \dfrac{1}{n+p_n+1}\right)} \gt \frac{2^{p_n}}{(n+1)^2} \gt \gamma</mrow>
+                    </md>
+                    und also
+                    <md>
+                        <mrow>D(a_n, x_2) \lt \frac{1}{1 + \gamma}.</mrow>
+                    </md>
+                    Andererseits besagte der Beweis des Satzes 1, daß allgemein die Dichte von <m>P</m> auf einer Strecke, die von einem Endpunkt eines <m>e_n</m> bis zu einem beliebigen anderen Punkte desselben reicht, oberhalb einer mit wachsendem <m>n</m> gegen 1 rückenden Zahl liegt. Folglich ist dies mit <m>D(b_n, x_2)</m> der Fall.
+                </p>
+                <p>
+                    Da nun aber solche Intervalle, wie das eben behandelte <m>i_n</m>, vom Punkte <m>x</m> bei Annäherung von links an <m>x_2</m> unendlich oft passiert werden, so kommt hierbei <m>D(x_2, x)</m> einerseits beliebig dicht an 1 heran, sinkt aber andererseits dabei immer wieder unter <m>\frac{1}{1 + \gamma}</m> herab. Es kann also
+                    <md>
+                        <mrow>\lim_{x = x_2 - 0} D(x_2, x)</mrow>
+                    </md>
+                    nicht vorhanden sein. <mdash/> Entsprechend verläuft unter der Annahme, daß
+                    <md>
+                        <mrow>\limsup_{n = \infty} \frac{2^{p_n^{(0)}}}{n^2} \gt 0</mrow>
+                    </md>
+                    ist, der Nachweis, daß bei <em>rechtsseitiger</em> Annäherung von <m>x</m> an <m>x_2</m> die Dichte keinem Grenzwert zustrebt.
+                </p>
+                <p>
+                    Nun macht auch der Beweis des ersten Teiles unseres Satzes keine Schwierigkeit mehr:
+                </p>
+                <p>
+                    Ich zeige zunächst, daß bei der nunmehrigen Voraussetzung
+                    <md>
+                        <mrow>\lim_{n = \infty} \frac{2^{p_n}}{n^2} = 0</mrow>
+                    </md>
+                    auch
+                    <md>
+                        <mrow>\lim_{n = \infty} D(a_n, x_2) = 1</mrow>
+                    </md>
+                    ist. In der Tat darf ja, wie soeben hervorgehoben,
+                    <md>
+                        <mrow>D(b_n, x_2) = \delta_n \quad \text{mit} \quad \delta_n \to 1</mrow>
+                    </md>
+                    gesetzt werden. Daher ist
+                    <md>
+                        <mrow>D(a_n, x_2) = \frac{\delta_n (x_2 - b_n)}{i_n + (x_2 - b_n)} = \frac{\delta_n}{1 + \dfrac{i_n}{x_2 - b_n}}.</mrow>
+                    </md>
+                    <!-- page 446 (PDF 136) -->
+                    Jetzt ist aber
+                    <md>
+                        <mrow>\frac{i_n}{x_2 - b_n} \lt \frac{i_n}{e_{n+p_n+1}} \lt \frac{8 \cdot 2^{p_n}}{n^2},</mrow>
+                    </md>
+                    rückt also mit <m>\frac{1}{n}</m> gegen 0, so daß <m>D(a_n, x_2) \to 1</m> strebt.
+                </p>
+                <p>
+                    Aus dieser speziellen Feststellung ergibt sich aber sofort die allgemeine Behauptung, da <m>D(a_n, x_2)</m> sozusagen der ungünstigste Wert von <m>D(x_2, x)</m> in der Nähe von <m>x_2</m> ist.
+                </p>
+                <p>
+                    Man erkennt dies so: Es sei <m>x</m> irgend ein in der Nähe von <m>x_2</m> (rechts oder links) gelegener Punkt; dann liegt er mit <m>x_2</m> zusammen auf einem wohlbestimmten <m>e</m> von geringster Länge, und der Index dieses <m>e</m> <mdash/> er werde mit <m>n - 1</m> bezeichnet <mdash/> wächst mit <m>x \to x_2</m> über alle Grenzen. Auf diesem <m>e_{n-1}</m> sind aber <m>x</m> und <m>x_2</m> durch <m>i_n</m> getrennt, weil sie andernfalls auf dem noch kleineren <m>e_n</m> zusammenlägen. Wir haben also eine zu <xref ref="knopp-1916-fig-2" text="custom">Fig. 2</xref> ähnliche Situation (oder die dazu spiegelbildliche), wenn wir uns dort <m>x</m> auf dem <em>links</em> anstoßenden <m>e_n</m> gelegen denken. Nach dem zu <xref ref="knopp-1916-satz-1" text="custom">Satz 1</xref> gegebenen, und soeben entsprechend interpretierten Beweise darf dann aber <m>D(x, a_n) = 1 - \eta_n</m> gesetzt werden, wobei <m>\eta_n</m> mit <m>n \to \infty</m>, d. h. also mit <m>x \to x_2</m>, gegen 0 rückt. Soeben sahen wir, daß entsprechend
+                    <md>
+                        <mrow>D(a_n, x_2) = 1 - \varepsilon_n</mrow>
+                    </md>
+                    mit <m>\varepsilon_n \to 0</m> gesetzt werden darf. Dann ist aber
+                    <md>
+                        <mrow>D(x, x_2) = \frac{(1 - \varepsilon_n) \cdot (x_2 - a_n) + (1 - \eta_n)(a_n - x)}{x_2 - x} = 1 - \zeta_n,</mrow>
+                    </md>
+                    wo nun <m>\zeta_n</m> zugleich mit <m>\varepsilon_n</m> und <m>\eta_n</m>, also mit <m>x \to x_2</m> unendlich klein wird. Es ist also
+                    <!-- The subscript of the lim reads x_1 at 600 dpi (a narrow upright stroke); the argument concerns x_2. Kept as printed. -->
+                    <md>
+                        <mrow>\lim_{x = x_1 \pm 0} D(x, x_2) = 1,</mrow>
+                    </md>
+                    womit nun auch <xref ref="knopp-1916-satz-2" text="custom">Satz 2</xref> in allen Teilen vollständig bewiesen ist.
+                </p>
+            </proof>
+        </theorem>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="knopp-1916-sec-2">
+        <title/>
+        <p>
+            Es ist nicht ohne Absicht, daß wir die Sätze des vorigen Paragraphen nur für eine so spezielle Menge, wie die von uns betrachtete, bewiesen haben. Denn das merkwürdige des <xref ref="knopp-1916-satz-2" text="custom">Satzes 2</xref> liegt gerade darin, daß bei einer so regelmäßig gebauten Menge, wie <m>P</m> es ist, die Punkte zweiter Art einen so ganz verschiedenartigen Charakter besitzen, nämlich zu einem Teile Punkte mit der bestimmten Dichte 1, zum übrigen Teile Punkte mit durchaus unbestimmter Dichte zu sein. Es ist daher a priori sehr wahrscheinlich, daß bei <em>weniger</em> regelmäßig gebauten Mengen <em>um so eher</em>
+            <!-- page 447 (PDF 137) -->
+            Punkte mit unbestimmter Dichte existieren werden, (während aber nach dem eingangs erwähnten Satze von Lebesgue doch in <q>fast allen</q> Punkten die Dichte bestimmt und gleich 1 ist). Auf der anderen Seite wird man nicht erwarten können, daß man eine so einfache <em>notwendige und hinreichende</em> Bedingung für das Vorhandensein einer bestimmten Dichte, wie in <xref ref="knopp-1916-satz-2" text="custom">Satz 2</xref>, wird aussprechen können, ohne auf die genauere Bauart der Menge selbst einzugehen. Will man also in dieser Richtung nicht gar zu komplizierte Sätze aufstellen, so wird man entweder die Menge von relativ einfacher Bauart annehmen, oder auf eine die Frage so vollständig erledigende Abrundung des Satzes verzichten müssen.
+        </p>
+        <p>
+            Auf dem ersten und einfacheren dieser Wege gelangt man z. B. zu folgendem Resultate:
+        </p>
+        <p>
+            Konstruiert man eine perfekte nirgends dichte Menge <m>P</m>, indem man genau so wie in <xref ref="knopp-1916-sec-1" text="custom">§ 1</xref> verfährt, nur daß die <m>i_1, i_2, i_3, \cdots</m> nicht die speziellen Bruchteile <m>\frac{1}{4}, \frac{1}{9}, \frac{1}{16}, \cdots</m> der <m>e_0 = 1, e_1, e_2, \cdots</m> sind, sondern allgemeiner je den Bruchteil <m>\vartheta_1, \vartheta_2, \vartheta_3, \cdots</m> von ihnen ausmachen (<m>0 \lt \vartheta_\lambda \lt 1</m>), so erhält <m>P</m> das Maß
+            <md>
+                <mrow>m(P) = (1 - \vartheta_1)(1 - \vartheta_2)(1 - \vartheta_3) \cdots = \prod_{n=1}^{\infty} (1 - \vartheta_n)</mrow>
+            </md>
+            und wird also <m>= 0</m> oder <m>\gt 0</m> sein, je nachdem <m>\sum \vartheta_n</m> divergiert oder konvergiert. Nehmen wir das letztere an, <em>so gilt unverändert der Satz</em> 1 (während er für die bei divergenter <m>\sum \vartheta_n</m> resultierende Nullmenge natürlich nicht gilt). Diese Behauptung ergibt sich wörtlich wie in <xref ref="knopp-1916-sec-1" text="custom">§ 1</xref>: Setzt man das unendliche Produkt
+            <md>
+                <mrow>\prod_{n=1}^{\infty} (1 - \vartheta_n) = \Theta \quad (\gt 0)</mrow>
+            </md>
+            und die Partialprodukte
+            <md>
+                <mrow>\prod_{\nu=1}^{n} (1 - \vartheta_\nu) = \Theta_n \quad (\gt 0),</mrow>
+            </md>
+            so ist jetzt
+            <md>
+                <mrow>e_n = \frac{1}{2^n} \Theta_n, \qquad i_n = \vartheta_n \cdot e_{n-1} = \frac{1}{2^{n-1}} \Theta_{n-1} \cdot \vartheta_n,</mrow>
+            </md>
+            und also
+            <md>
+                <mrow>D(x_0, a_n) = \frac{\Theta}{\Theta_n}, \quad \text{was} \quad \lim_{n = \infty} D(x_0, a_n) = 1,</mrow>
+            </md>
+            und
+            <md>
+                <mrow>D(x_0, x) \geq \frac{\dfrac{1}{2^{n-1}} \cdot \Theta - e_n - i_n + (x - a_n)}{e_n + (x - a_n)} \gt \frac{\dfrac{1}{2^{n-1}} \Theta - e_n - i_n}{e_n} = 2 \cdot \frac{\Theta}{\Theta_n} - 1 - \frac{i_n}{e_n},</mrow>
+            </md>
+            <!-- page 448 (PDF 138) -->
+            was allgemein
+            <md>
+                <mrow>\lim_{x = x_0 + 0} D(x_0, x) = 1</mrow>
+            </md>
+            zur Folge hat, da ja auch hier <m>\frac{i_n}{e_n} = \frac{2\vartheta_n}{1 - \vartheta_n}</m> gegen 0 strebt. Für diese Menge gilt dann auch in allem wesentlichen ungeändert der <xref ref="knopp-1916-satz-2" text="custom">Satz 2</xref>, der jetzt die Form bekommt:
+        </p>
+        <!-- Original: Satz 2′: (italic with an upright closing parenthesis). Set as titled paragraphs, not as a theorem, so that the build's theorem numbers stay 1, 2, 3, 4 as printed. -->
+        <paragraphs xml:id="knopp-1916-satz-2-strich">
+            <title>Satz 2′</title>
+            <p>
+                <em>Die notwendige und hinreichende Bedingung dafür, daß in einem Punkte zweiter Art die Dichte eine bestimmte <mdash/> und dann notwendig gleich</em> <m>= 1</m> <em><mdash/> ist, besteht darin, daß</em>
+                <md>
+                    <mrow>\lim_{n = \infty} 2^{p_n} \cdot \vartheta_n = 0</mrow>
+                </md>
+                <em>ist. Ist sie nicht erfüllt, so bleibt <m>D(x_2, x)</m> bei rechtsseitiger bzw. linksseitiger Annäherung von <m>x</m> an <m>x_2</m> unbestimmt, je nachdem</em>
+                <md>
+                    <mrow>\limsup 2^{p_n^{(0)}} \cdot \vartheta_n \quad \textit{oder} \quad \limsup 2^{p_n^{(1)}} \cdot \vartheta_n</mrow>
+                </md>
+                <em>nicht</em> 0 <em>ist</em>, (bleibt insbesondere also auf <em>beiden</em> Seiten unbestimmt, wenn <em>beide</em> <m>\limsup \gt 0</m> sind).
+            </p>
+        </paragraphs>
+        <p>
+            Auch hier ist der Beweis in allem wesentlich derselbe. Man hat genau wie vorhin <mdash/> zum Beweise des zweiten Teiles des jetzigen Satzes <mdash/>
+            <md>
+                <mrow>D(a_n, x_2) \lt \frac{1}{1 + \dfrac{i_n}{x_2 - b_n}}</mrow>
+            </md>
+            und es ist jetzt
+            <md>
+                <mrow>\frac{i_n}{x_2 - b_n} \gt \frac{i_n}{e_{n+p_n}} = \frac{\dfrac{1}{2^{n-1}} \Theta_{n-1} \cdot \vartheta_n}{\dfrac{1}{2^{n+p_n}} \cdot \Theta_{n+p_n}} \gt 2^{p_n} \cdot \vartheta_n,</mrow>
+            </md>
+            was nun eben für unendlich viele <m>n</m> oberhalb einer festen positiven Zahl <m>\gamma</m> liegt, so daß in jeder Nähe von <m>x_2</m> immer wieder
+            <md>
+                <mrow>D(x_2, x) \lt \frac{1}{1 + \gamma}</mrow>
+            </md>
+            ist, während man genau wie dort erkennt, daß in jeder Nähe von <m>x_2</m> der Wert <m>D(x_2, x)</m> auch jede noch so nah unterhalb 1 gelegene Zahl immer wieder übersteigt. <mdash/> Und zum Beweis des ersten Teiles des Satzes hat man jetzt
+            <md>
+                <mrow>D(a_n, x_2) = \frac{\delta_n (x_2 - b_n)}{i_n + (x_2 - b_n)} = \frac{\delta_n}{1 + \dfrac{i_n}{x_2 - b_n}}</mrow>
+            </md>
+            <!-- page 449 (PDF 139) -->
+            mit <m>\delta_n \to 1</m> und
+            <md>
+                <mrow>\frac{i_n}{x_2 - b_n} \lt \frac{i_n}{e_{n+p_n+1}} \lt \frac{4}{\Theta} \cdot 2^{p_n} \cdot \vartheta_n,</mrow>
+            </md>
+            so daß auch jetzt <m>D(a_n, x_2) \to 1</m>, woraus dann durch identisch dieselben Schlüsse die allgemeine Richtigkeit des <xref ref="knopp-1916-satz-2-strich" text="custom">Satzes 2′</xref> sich ergibt.
+        </p>
+        <p>
+            Auf dem zweiten, erheblich allgemeineren und darum auch schwierigeren der oben erwähnten Wege zur Erweiterung der gewonnenen Resultate gelangt man noch leicht zu dem folgenden
+        </p>
+        <!-- Original: Satz 3: (italic statement; the clause "für die also die Punkte erster Art sämtlich ... haben*)" is upright in the original, with "sämtlich" italic; PreTeXt sets the whole statement italic) -->
+        <theorem xml:id="knopp-1916-satz-3">
+            <statement>
+                <p>
+                    Bei jeder perfekten nirgends dichten Menge <m>P</m>, für die der <xref ref="knopp-1916-satz-1" text="custom">Satz 1</xref> gilt, für die also die Punkte erster Art sämtlich auf der dem Lückenintervall abgewandten Seite die Dichte 1 haben<!-- Original: footnote *), PDF 139 --><fn xml:id="knopp-1916-fn-8">Daß dies nicht bei jeder perfekten nirgends dichten Menge der Fall zu sein braucht, zeigen einfachste Beispiele. Markiert man z. B. auf der Strecke <m>0 \ldots 1</m> die Punkte <m>\frac{1}{2} - \frac{1}{n}</m> (<m>n = 4, 5, \cdots</m>), und tut in die entstandenen Intervalle <!-- Display in the original, set inline (footnote). --><m>0 \cdots \frac{1}{4}, \frac{1}{4} \cdots \frac{3}{10} \cdots</m> je eine Menge, die zu der in <xref ref="knopp-1916-sec-1" text="custom">§ 1</xref> konstruierten Menge <m>P</m> geometrisch ähnlich ist, läßt man ferner <m>\frac{1}{2} \cdots \frac{3}{4}</m> leer und tut endlich in <m>\frac{3}{4} \cdots 1</m> wieder eine zu <m>P</m> ähnliche Menge, so ist <!-- Display in the original, set inline (footnote). --><m>\lim\limits_{x = \frac{1}{2} - 0} D\left(x, \frac{1}{2}\right) = \frac{1}{2}</m>, wie man ohne Schwierigkeit nachweist.</fn>, existieren in jeder Nähe jedes Punktes der Menge stets Punkte zweiter Art mit unbestimmter Dichte.
+                </p>
+            </statement>
+            <!-- Original: "Beweis:" (spaced run-in head) -->
+            <proof>
+                <p>
+                    In jeder Nähe eines jeden Punktes <m>x_0</m> unserer Menge läßt sich ein nicht leeres Intervall <m>\alpha_0</m> abgrenzen; im Innern desselben gibt es dann notwendig Lückenintervalle. Es sei <m>a_0</m> der rechte Endpunkt eines solchen, <m>b_0</m> sein linker. Da dann nach Annahme
+                    <md>
+                        <mrow>\lim_{x = a_0 + 0} D(a_0, x) = 1</mrow>
+                    </md>
+                    sein soll, so läßt sich in beliebiger Nähe von <m>a_0</m> ein nicht leeres ganz innerhalb <m>\alpha_0</m> gelegenes Intervall <m>\alpha_1</m> angeben, so daß für alle Punkte <m>x</m> desselben
+                    <md>
+                        <mrow>D(a_0, x) \gt \vartheta_1 \qquad\qquad (0 \lt \vartheta_1 \lt 1)</mrow>
+                    </md>
+                    ist. Wir denken uns dabei <m>\alpha_1</m> so klein und so dicht an <m>a_0</m> gewählt, daß zugleich für alle diese <m>x</m>
+                    <md>
+                        <mrow>D(b_0, x) \lt \varepsilon_1 \qquad\qquad (0 \lt \varepsilon_1 \lt 1)</mrow>
+                    </md>
+                    ist, welch beiden Bedingungen ersichtlich <em>zugleich</em> genügt werden kann.
+                </p>
+                <!-- page 450 (PDF 140) -->
+                <p>
+                    Verfährt man nun mit <m>\alpha_1</m> ebenso, so findet man darin ein Lückenintervall <m>b_1 \cdots a_1</m> und rechts von <m>a_1</m> ein Intervall <m>\alpha_2</m> für dessen sämtliche Punkte <m>x</m>
+                    <md>
+                        <mrow>D(a_1, x) \amp \gt \vartheta_2 \amp \amp (0 \lt \vartheta_2 \lt 1),</mrow>
+                        <mrow>D(b_1, x) \amp \lt \varepsilon_2 \amp \amp (0 \lt \varepsilon_2 \lt 1)</mrow>
+                    </md>
+                    ist. Fährt man so fort, so konvergieren die ineinander geschachtelten Intervalle <m>\alpha_\lambda</m> gegen einen bestimmten Punkt <m>x_2</m> von der zweiten Art,<!-- Original: footnote *), PDF 140 --><fn xml:id="knopp-1916-fn-9">Daß er wirklich von zweiter Art ist, ergibt sich eben aus dem Verhalten von <m>D(x_2, x)</m> bei <m>x \to x_2</m>.</fn> für den, da er in jedem <m>\alpha_n</m> liegt, bei jedem <m>n</m>
+                    <md>
+                        <mrow>D(a_n, x_2) \gt \vartheta_n,</mrow>
+                    </md>
+                    und
+                    <md>
+                        <mrow>D(b_n, x_2) \lt \varepsilon_n</mrow>
+                    </md>
+                    ist. Hat man also etwa die <m>\vartheta_n \to 1</m>, die <m>\varepsilon_n \to 0</m> konvergierend gewählt, so zeigt sich, daß <m>x_2</m> ein Punkt ohne linksseitige Dichte ist. Die entsprechende Konstruktion von Punkten ohne rechtsseitige Dichte liegt nun auf der Hand.
+                </p>
+            </proof>
+        </theorem>
+        <p>
+            Durch die bisherigen Sätze ist es zwar wahrscheinlich gemacht, aber noch nicht entschieden, ob bei <em>jeder</em> perfekten nirgends dichten Menge Punkte zweiter Art mit unbestimmter Dichte existieren oder nicht. Unter Zugrundelegung des Lebesgueschen Satzes, daß <q>fast alle</q> Punkte einer Menge die Dichte 1 haben, läßt sich dies in der Tat beweisen. Genauer gilt der
+        </p>
+        <!-- Original: Satz 4: (italic statement; the parenthesis "(nicht mit einem Lückenintervall identischen)" is upright in the original) -->
+        <theorem xml:id="knopp-1916-satz-4">
+            <statement>
+                <p>
+                    Ist <m>P</m> irgend eine perfekte nirgends dichte Menge, die in jedem, (nicht mit einem Lückenintervall identischen) Teilintervall eine positive Dichte hat<!-- Original: footnote **), PDF 140 --><fn xml:id="knopp-1916-fn-10">Diese Einschränkung ist selbstverständlich notwendig.</fn>, so besitzt sie in jeder Nähe eines jeden ihrer Punkte stets Punkte zweiter Art mit unbestimmter Dichte.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Der Beweis verläuft ganz ähnlich wie beim vorigen Satze: Ich wähle wie dort das Intervall <m>\alpha_0</m>; nach dem erwähnten Lebesgueschen Satze gibt es in seinem Innern einen Punkt mit der Dichte 1. Es sei <m>p_1</m> ein solcher. Dann können wir <em>rechts</em> von <m>p_1</m> ein ganz innerhalb <m>\alpha_0</m> gelegenes nicht leeres Intervall <m>\alpha_0'</m> so wählen, daß für jeden Punkt <m>x</m> desselben
+            <!-- "ähnlich wie": a speck after "ähnlich" is not read as a full stop. "Beweis" is letter-spaced in the original. -->
+            <md>
+                <mrow>D(p_1, x) \gt \vartheta_1</mrow>
+            </md>
+            ist. Im Innern von <m>\alpha_0'</m> liegt dann mindestens ein Lückenintervall; <m>l_1</m> sei der <em>linke</em> Endpunkt eines solchen. <em>Rechts</em> von ihm wähle ich dann noch ganz innerhalb <m>\alpha_0'</m>, ein neues Intervall <m>\alpha_1</m>, jedoch so dicht <em>rechts</em> vom
+            <!-- page 451 (PDF 141) -->
+            <em>rechten</em> Endpunkt des genannten Lückenintervalles, daß für jeden Punkt <m>x</m> von <m>\alpha_1</m>
+            <md>
+                <mrow>D(l_1, x) \lt \varepsilon_1</mrow>
+            </md>
+            ist. Verfährt man mit <m>\alpha_1</m> ebenso, usw., so gelangt man wie vorhin zu einem Punkte zweiter Art <m>x_2</m>, für den bei jedem <m>n</m>
+            <!-- "x_n" in the second line as printed (read at 600 dpi); the first line has x_2. -->
+            <md>
+                <mrow>D(p_n, x_2) \gt \vartheta_n,</mrow>
+                <mrow>D(l_n, x_n) \lt \varepsilon_n</mrow>
+            </md>
+            ist. Dies bedeutet aber wieder bei geeigneter Verfügung über die <m>\vartheta_n</m> und <m>\varepsilon_n</m>, daß <m>x_2</m> keine bestimmte <em>links</em>seitige Dichte besitzt.
+        </p>
+    </section>
 </chapter>

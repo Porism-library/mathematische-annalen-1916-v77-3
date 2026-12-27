@@ -1,0 +1,3 @@
+entry: knopp-1916
+decisions: []
+summary: "The single reviewer (claude) reported no findings for PDF pages 128-141, and I add none; the transcription is left unchanged. I could not check the scan independently because shell commands (./scan) were denied in this session."

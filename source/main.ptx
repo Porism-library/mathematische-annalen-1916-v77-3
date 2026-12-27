@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Mathematische Annalen, Band 77, Heft 3, Leipzig, B. G. Teubner, 1916. -->
+<!-- Catalog record: books/mathematische-annalen-1916-v77-3.yml.  Scan: internet-archive sim_mathematische-annalen_1916_77_3. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-mathematische-annalen-1916-v77-3">
+        <title>Mathematische Annalen, Band 77, Heft 3</title>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+
+        </frontmatter>
+
+        <!-- Original: Über die Gleichverteilung von Zahlen mod. Eins, printed pages 313-352 -->
+        <xi:include href="entries/weyl-1916.ptx"/>
+        <!-- Original: Zur Theorie der algebraischen Zahlkörper, printed pages 353-356 -->
+        <xi:include href="entries/bauer-1916.ptx"/>
+        <!-- Original: Über zusammengesetzte Zahlkörper, printed pages 357-361 -->
+        <xi:include href="entries/bauer-1916-2.ptx"/>
+        <!-- Original: Über eindeutige Umkehrbarkeit Abelscher Integrale, printed pages 362-389 -->
+        <xi:include href="entries/ludwig-1916.ptx"/>
+        <!-- Original: Einige Minimums-Sätze über trigonometrische und rationale Polynome, printed pages 390-403 -->
+        <xi:include href="entries/blumenthal-1916.ptx"/>
+        <!-- Original: Über die regulären eindimensionalen analytischen Somenmannigfaltigkeiten, printed pages 404-415 -->
+        <xi:include href="entries/muehlendyck-1916.ptx"/>
+        <!-- Original: Über die reellen Züge algebraischer ebener und Raum-Kurven, printed pages 416-429 -->
+        <xi:include href="entries/sz-nagy-1916.ptx"/>
+        <!-- Original: Die Mächtigkeit der Borelschen Mengen, printed pages 430-437 -->
+        <xi:include href="entries/hausdorff-1916.ptx"/>
+        <!-- Original: Bemerkungen zur Struktur einer linearen perfekten nirgends dichten Punktmenge, printed pages 438-451 -->
+        <xi:include href="entries/knopp-1916.ptx"/>
+        <!-- Original: Mathematischer Preis des Königs Gustav V., printed pages 452 -->
+        <xi:include href="entries/mittag-leffler-1916.ptx"/>
+
+    </book>
+</pretext>

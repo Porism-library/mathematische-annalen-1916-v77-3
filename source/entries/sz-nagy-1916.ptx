@@ -132,8 +132,7 @@
             <md>
                 <mrow xml:id="sz-nagy-1916-eq-2" number="yes">U_{m-2}(x, y) \cdot U_m(x, y) = 0</mrow>
             </md>
-            <!-- "Verzweigungsgeraden": the u after "g" is worn and looks like n ("Verzweignngsgeraden" in the OCR), PDF 109. -->
-            stellen die <m>2p + 2 = 2m - 2</m> Verzweigungsgeraden dar. <m>U_{m-2}(x, y) = 0</m> ist die Gleichung der <m>m - 2</m> Tangenten des <m>(m-2)</m>-fachen Punktes <m>O = (0, 0, 1)</m>. Also sind diese Tangenten Inflexionstangenten. Die Berührungspunkte mit den übrigen (durch die Gleichung <m>U_m(x, y) = 0</m> dargestellten) <m>m</m> Verzweigungsgeraden liegen auf der Achse <m>z = 0</m>.
+            stellen die <m>2p + 2 = 2m - 2</m> Verzweignngsgeraden<!-- "Verzweignngsgeraden" as printed (a turned or broken u, read: Verzweigungsgeraden), PDF 109. --> dar. <m>U_{m-2}(x, y) = 0</m> ist die Gleichung der <m>m - 2</m> Tangenten des <m>(m-2)</m>-fachen Punktes <m>O = (0, 0, 1)</m>. Also sind diese Tangenten Inflexionstangenten. Die Berührungspunkte mit den übrigen (durch die Gleichung <m>U_m(x, y) = 0</m> dargestellten) <m>m</m> Verzweigungsgeraden liegen auf der Achse <m>z = 0</m>.
         </p>
         <p>
             Wenn die Gleichung <xref ref="sz-nagy-1916-eq-2"/> <m>2h</m> reelle lineare Faktoren hat, so hat die Kurve <m>\overline{C}_m^{(m-2)}</m> <m>h</m> Züge, wenn alle linearen Faktoren von <xref ref="sz-nagy-1916-eq-2"/> reell sind, so hat die Kurve <m>p + 1 = m - 1</m> Züge.

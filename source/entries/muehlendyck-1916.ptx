@@ -1,8 +1,404 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="muehlendyck-1916" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über die regulären eindimensionalen analytischen Somenmannigfaltigkeiten</title>
+    <!-- Byline as printed: "Von Otto Mühlendyck in Daaden." -->
     <author>Otto Mühlendyck</author>
-    <p>
-        Not yet transcribed (printed pages 404-415).
-    </p>
+
+    <!-- page 404 (PDF 94) -->
+    <!-- Original: Einleitung. (unnumbered) -->
+    <introduction xml:id="muehlendyck-1916-intro">
+        <!-- The original heads this unnumbered part "Einleitung." (bold, centred). An introduction takes no title in PreTeXt, and an unnumbered section does not exist, so the heading is kept as a paragraph of its own. -->
+        <p>
+            <alert>Einleitung.</alert>
+        </p>
+        <p>
+            Ein Soma sei gegeben durch die homogenen Studyschen Koordinaten <m>(\alpha : \beta)</m>, die den Relationen
+            <!-- The first alpha_0 of the second line looks like a Latin a in the worn print; read as alpha_0. The sign before the final 0 is the old not-equal sign (a plus with a heavy bar). -->
+            <md>
+                <mrow>(\alpha\beta) = \alpha_0\beta_0 + \alpha_1\beta_1 + \alpha_2\beta_2 + \alpha_3\beta_3 = 0,</mrow>
+                <mrow>(\alpha\alpha) = \alpha_0^2 + \alpha_1^2 + \alpha_2^2 + \alpha_3^2 \neq 0</mrow>
+            </md>
+            genügen.<!-- Original: footnote *), PDF 94 --><fn xml:id="muehlendyck-1916-fn-study-grundlagen-1">Study: <articletitle>Grundlagen und Ziele der analytischen Kinematik</articletitle>. <pubtitle>Sitzungsber. d. Berl. Math. Ges.</pubtitle> 12. Jahrg. S. 44.</fn> Wir betrachten eindimensionale analytische Mannigfaltigkeiten solcher Somen <mdash/> analytische Somen-<m>M_1</m> <mdash/> und zwar reelle oder komplexe Mannigfaltigkeiten.
+        </p>
+        <p>
+            <!-- Here the sign is printed with three bars, struck through (not the plus-like not-equal sign of the display above). -->
+            Da die Bedingung <m>(\alpha\alpha) \not\equiv 0</m> erfüllt sein soll, so dürfen und wollen wir <m>(\alpha\alpha) \equiv 1</m> setzen, wodurch eine Vereinfachung erzielt wird. Wir verwenden also nichthomogene Koordinaten <m>(\alpha, \beta)</m>, die den Bedingungen <m>(\alpha\beta) = 0</m>, <m>(\alpha\alpha) = 1</m> genügen.
+        </p>
+        <p>
+            Es gibt in einer analytischen Somen-<m>M_1</m> Stellen <q>algebraischen Charakters</q>, in deren Umgebung eine solche Parameterdarstellung existiert, daß die Koordinaten <m>(\alpha, \beta)</m> durch gewöhnliche Potenzreihen ausgedrückt werden können. Eine solche Parameterdarstellung wird unsern Untersuchungen zugrunde gelegt, zwar entspricht ihr in der Regel nur ein Stück der analytischen Somen-<m>M_1</m>, aus diesem Stück aber erhält man durch den Prozeß der analytischen Fortsetzung die ganze analytische Somen-<m>M_1</m>.
+        </p>
+        <p>
+            Wir behandeln nur die <q>regulären</q> analytischen Somen-<m>M_1</m>. Was unter regulär zu verstehen ist, wird weiter unten angegeben. Für diese regulären Somen-<m>M_1</m> werden natürliche Gleichungen aufgestellt und es
+            <!-- page 405 (PDF 95) -->
+            wird die Existenz von regulären Somen-<m>M_1</m> nachgewiesen, die zu gegebenen natürlichen Gleichungen gehören.
+        </p>
+        <p>
+            Eine erhebliche Vereinfachung der Rechnungen und Formeln wird erreicht durch Verwendung von dualen Größen<!-- Original: footnote *), PDF 95 --><fn xml:id="muehlendyck-1916-fn-study-referat">Referat Studys über komplexe Größen. <pubtitle>Enzykl. d. math. Wiss.</pubtitle> Bd. I, Leipzig 1898. Besonders S. 166. Ferner Study: <pubtitle>Geometrie der Dynamen</pubtitle>. Leipzig 1903, S. 195 ff.</fn> und von Biquaternionen.<!-- Original: footnote **), PDF 95 --><fn xml:id="muehlendyck-1916-fn-study-grundlagen-2">Study: <articletitle>Grundlagen und Ziele der analytischen Kinematik</articletitle>. <pubtitle>Sitzungsber. d. Berl. Math. Ges.</pubtitle> 12. Jahrg.</fn> Eine duale Größe <m>\mathfrak{x} = \xi + \eta\varepsilon</m> besteht aus dem skalaren Bestandteil <m>\xi</m> und dem vektorischen Bestandteil <m>\eta\varepsilon</m>, <m>\varepsilon</m> ist die vektorielle Einheit, während die skalare Einheit mit der Einheit des gewöhnlichen Rechnens übereinstimmt. Die Koeffizienten <m>\xi</m> und <m>\eta</m> können reelle oder komplexe Größen sein. Wir bedienen uns im folgenden der Bezeichnungen
+            <md>
+                <mrow>\xi = \mathfrak{S}\mathfrak{x}, \quad \eta = \mathfrak{V}\mathfrak{x}.</mrow>
+            </md>
+            Dem Rechnen mit den in Frage stehenden dualen Größen wird die Gleichung
+            <md>
+                <mrow>\varepsilon^2 = 0</mrow>
+            </md>
+            zugrunde gelegt. Im übrigen verweisen wir auf die angeführten Aufsätze. Wir fassen die Koordinaten <m>(\alpha, \beta)</m> zu den dualen Größen
+            <md>
+                <mrow>\mathfrak{a}_0 = \alpha_0 + \beta_0\varepsilon, \quad \mathfrak{a}_1 = \alpha_1 + \beta_1\varepsilon, \quad \mathfrak{a}_2 = \alpha_2 + \beta_2\varepsilon, \quad \mathfrak{a}_3 = \alpha_3 + \beta_3\varepsilon</mrow>
+            </md>
+            zusammen. Unter Benutzung dieser dualen Größen können die Bedingungen <m>(\alpha\beta) = 0</m>, <m>(\alpha\alpha) = 1</m> durch die <em>eine</em> duale Gleichung
+            <md>
+                <mrow>(\mathfrak{a}\mathfrak{a}) = \mathfrak{a}_0^2 + \mathfrak{a}_1^2 + \mathfrak{a}_2^2 + \mathfrak{a}_3^2 = 1</mrow>
+            </md>
+            ausgedrückt werden. Die dualen Größen <m>\mathfrak{a}_0, \mathfrak{a}_1, \mathfrak{a}_2, \mathfrak{a}_3</m> werden weiter vereinigt zu der Biquaternion
+            <md>
+                <mrow>\mathfrak{a} = \mathfrak{a}_0 + \mathfrak{a}_1 e_1 + \mathfrak{a}_2 e_2 + \mathfrak{a}_3 e_3.</mrow>
+            </md>
+            Damit sind wir zu der Darstellung Studys<!-- Original: the footnote mark **) is printed here a second time, for the same footnote **) of PDF 95 (attached above, after "Biquaternionen."). --> gelangt, der ein Soma durch eine Biquaternion ausdrückt. Mit den von Clifford erfundenen Biquaternionen rechnet man auf Grund der Formeln
+            <md>
+                <mrow>e_1^2 = e_2^2 = e_3^2 = -1,</mrow>
+                <mrow>e_2 e_3 = e_1, \qquad e_3 e_1 = e_2, \qquad e_1 e_2 = e_3,</mrow>
+                <mrow>e_3 e_2 = -e_1, \quad e_1 e_3 = -e_2, \quad e_2 e_1 = -e_3,</mrow>
+            </md>
+            zu denen die schon oben angeführte Formel
+            <md>
+                <mrow>\varepsilon^2 = 0</mrow>
+            </md>
+            hinzutritt. Zur weiteren Orientierung sei auf die zuletzt zitierte Arbeit verwiesen.
+        </p>
+    </introduction>
+
+    <!-- page 406 (PDF 96) -->
+    <!-- Original: 1. -->
+    <section xml:id="muehlendyck-1916-sec-1">
+        <title>Das begleitende Dreikant, die Steigung, duale Krümmung und duale Torsion einer regulären Somen-<m>M_1</m></title>
+        <p>
+            Unter den Stellen algebraischen Charakters einer analytischen Somen-<m>M_1</m> sind insbesondere die regulären Stellen enthalten, es sind darunter solche Stellen zu verstehen, für deren Umgebung eine derartige Parameterdarstellung existiert, daß die Ableitung
+            <!-- Original: (1) -->
+            <!-- The old not-equal sign (a plus with a heavy bar), read as \neq; see conventions. Likewise in (5) and (8). -->
+            <md>
+                <mrow xml:id="muehlendyck-1916-eq-1" number="yes">\frac{d\mathfrak{a}}{dt} \neq 0</mrow>
+            </md>
+            wird, man spricht dann von regulärer Parameterdarstellung. Es liege eine reguläre Parameterdarstellung der Umgebung einer regulären Stelle einer analytischen Somen-<m>M_1</m> vor:
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="muehlendyck-1916-eq-2" number="yes">\mathfrak{a} = \mathfrak{a}(t).</mrow>
+            </md>
+            Man darf dann von der analytischen Somen-<m>M_1</m> <m>\mathfrak{a} = \mathfrak{a}(t)</m> sprechen, indem man annimmt, daß nötigenfalls durch den Prozeß der analytischen Fortsetzung die ganze analytische Somen-<m>M_1</m> erhalten wird.
+        </p>
+        <p>
+            Ein Soma <m>t</m> der Somen-<m>M_1</m> <xref ref="muehlendyck-1916-eq-2"/> läßt sich durch eine Schraubung in das konsekutive Soma <m>t + dt</m> überführen. Zu dieser Schraubung gehört die Biquaternion
+            <!-- Original: (3) -->
+            <md>
+                <mrow>\mathfrak{a}^* \amp = \mathfrak{a}^{-1}(\mathfrak{a} + \mathfrak{a}'\, dt)</mrow>
+                <mrow xml:id="muehlendyck-1916-eq-3" number="yes">\amp = 1 + \mathfrak{a}^{-1}\mathfrak{a}'\, dt</mrow>
+                <mrow>\amp = 1 +(\mathfrak{p}_1 e_1 + \mathfrak{p}_2 e_2 + \mathfrak{p}_3 e_3)\, dt = 1 + \mathfrak{p}\, dt,</mrow>
+            </md>
+            <!-- Original: the footnote mark *) is printed inside display (3), after "dt" in its second line; PreTeXt allows no footnote in mathematics, so the footnote follows the display. -->
+            <fn xml:id="muehlendyck-1916-fn-zitat-1">Zweites Zitat auf <xref ref="muehlendyck-1916-fn-study-grundlagen-2" text="custom">S. 405</xref>.</fn>
+            wo
+            <!-- Original: (4) -->
+            <md>
+                <mrow xml:id="muehlendyck-1916-eq-4" number="yes">\left\{ \begin{aligned} \mathfrak{p}_1 \amp = -\mathfrak{a}_1\mathfrak{a}_0' + \mathfrak{a}_0\mathfrak{a}_1' + \mathfrak{a}_3\mathfrak{a}_2' - \mathfrak{a}_2\mathfrak{a}_3', \\ \mathfrak{p}_2 \amp = -\mathfrak{a}_2\mathfrak{a}_0' + \mathfrak{a}_0\mathfrak{a}_2' + \mathfrak{a}_1\mathfrak{a}_3' - \mathfrak{a}_3\mathfrak{a}_1', \\ \mathfrak{p}_3 \amp = -\mathfrak{a}_3\mathfrak{a}_0' + \mathfrak{a}_0\mathfrak{a}_3' + \mathfrak{a}_2\mathfrak{a}_1' - \mathfrak{a}_1\mathfrak{a}_2'. \end{aligned} \right.</mrow>
+            </md>
+            Die Akzente bedeuten die Ableitung nach <m>t</m>. Die Größe <m>\mathfrak{p}</m> wollen wir einen dualen Vektor nennen. Die sechs Koeffizienten des dualen Vektors <m>\mathfrak{p}</m> sind die Koordinaten des Gewindes, das zu der Schraubung <xref ref="muehlendyck-1916-eq-3"/> gehört. Diese Schraubung hat eine bestimmte Gerade, die keine Minimalgerade ist, zur Achse, wenn
+            <!-- Original: (5) -->
+            <md>
+                <mrow xml:id="muehlendyck-1916-eq-5" number="yes">\mathfrak{S}(\mathfrak{p}\mathfrak{p}) \neq 0,</mrow>
+            </md>
+            hier ist
+            <md>
+                <mrow>(\mathfrak{p}\mathfrak{p}) = \mathfrak{p}_1^2 + \mathfrak{p}_2^2 + \mathfrak{p}_3^2.</mrow>
+            </md>
+            Das Zeichen <m>\mathfrak{S}</m> ist in der Einleitung erklärt. Die Richtungskosinus und
+            <!-- page 407 (PDF 97) -->
+            Momente der orientierten Schraubungsachse sind gegeben durch den dualen Vektor
+            <!-- Original: (6) -->
+            <md>
+                <mrow xml:id="muehlendyck-1916-eq-6" number="yes">\mathfrak{X} = \frac{\mathfrak{p}}{\sqrt{(\mathfrak{p}\mathfrak{p})}}.</mrow>
+            </md>
+            Zu der Schraubung <xref ref="muehlendyck-1916-eq-3"/> gehört der Rotationswinkel <m>d\vartheta</m> und die Translationsgröße <m>d\eta</m>, als duale Größe zusammengefaßt
+            <!-- Original: (7) -->
+            <md>
+                <mrow xml:id="muehlendyck-1916-eq-7" number="yes">d\vartheta + d\eta \cdot \varepsilon = -2\sqrt{(\mathfrak{p}\mathfrak{p})}\, dt.</mrow>
+            </md>
+            <m>d\vartheta</m> und <m>d\eta</m> sind bezogen auf die orientierte Schraubungsachse.
+        </p>
+        <p>
+            Die gemeinsame Normale zweier konsekutiver Schraubungsachsen heiße Binormalachse. Sie ist eine bestimmte Gerade, aber keine Minimalgerade, wenn
+            <!-- Original: (8) -->
+            <md>
+                <mrow xml:id="muehlendyck-1916-eq-8" number="yes">\mathfrak{S}\{(\mathfrak{p}\mathfrak{p})(\mathfrak{p}'\mathfrak{p}') - (\mathfrak{p}\mathfrak{p}')^2\} \neq 0,</mrow>
+            </md>
+            hier ist
+            <md>
+                <mrow>(\mathfrak{p}'\mathfrak{p}') = \mathfrak{p}_1^{\prime 2} + \mathfrak{p}_2^{\prime 2} + \mathfrak{p}_3^{\prime 2}, \quad (\mathfrak{p}\mathfrak{p}') = \mathfrak{p}_1\mathfrak{p}_1' + \mathfrak{p}_2\mathfrak{p}_2' + \mathfrak{p}_3\mathfrak{p}_3'.</mrow>
+            </md>
+            Die Richtungskosinus und Momente der orientierten Binormalachse werden dargestellt durch den dualen Vektor
+            <!-- Original: (9) -->
+            <!-- The radical signs in the denominators run up to the fraction bar, which serves as their bar; they cover the whole expression, as in (10). -->
+            <md>
+                <mrow xml:id="muehlendyck-1916-eq-9" number="yes">\mathfrak{Z} \amp = \frac{\widehat{\mathfrak{p}\mathfrak{p}'}}{\sqrt{(\mathfrak{p}\mathfrak{p})(\mathfrak{p}'\mathfrak{p}') - (\mathfrak{p}\mathfrak{p}')^2}}</mrow>
+                <mrow>\amp = \frac{\mathfrak{p}_2\mathfrak{p}_3' - \mathfrak{p}_3\mathfrak{p}_2'}{\sqrt{(\mathfrak{p}\mathfrak{p})(\mathfrak{p}'\mathfrak{p}') - (\mathfrak{p}\mathfrak{p}')^2}}\, e_1 + \frac{\mathfrak{p}_3\mathfrak{p}_1' - \mathfrak{p}_1\mathfrak{p}_3'}{\sqrt{(\mathfrak{p}\mathfrak{p})(\mathfrak{p}'\mathfrak{p}') - (\mathfrak{p}\mathfrak{p}')^2}}\, e_2 + \frac{\mathfrak{p}_1\mathfrak{p}_2' - \mathfrak{p}_2\mathfrak{p}_1'}{\sqrt{(\mathfrak{p}\mathfrak{p})(\mathfrak{p}'\mathfrak{p}') - (\mathfrak{p}\mathfrak{p}')^2}}\, e_3.</mrow>
+            </md>
+            Zwei konsekutive Schraubungsachsen besitzen den auf die orientierte Binormalachse bezogenen Winkel und Abstand
+            <!-- Original: (10) -->
+            <md>
+                <mrow xml:id="muehlendyck-1916-eq-10" number="yes">d\vartheta_{\mathrm{I}} + d\eta_{\mathrm{I}} \cdot \varepsilon = \frac{\sqrt{(\mathfrak{p}\mathfrak{p})(\mathfrak{p}'\mathfrak{p}') - (\mathfrak{p}\mathfrak{p}')^2}}{(\mathfrak{p}\mathfrak{p})}\, dt.</mrow>
+            </md>
+        </p>
+        <p>
+            Der Winkel und Abstand zweier konsekutiver Binormalachsen, bezogen auf die orientierte Schraubungsachse, hat den Wert
+            <!-- Original: (11) -->
+            <!-- The minus sign in the denominator is printed broken, like two short dashes; read as one minus. -->
+            <md>
+                <mrow xml:id="muehlendyck-1916-eq-11" number="yes">d\vartheta_{\mathrm{II}} + d\eta_{\mathrm{II}} \cdot \varepsilon = \frac{(\mathfrak{p}\mathfrak{p}'\mathfrak{p}'')\sqrt{(\mathfrak{p}\mathfrak{p})}}{(\mathfrak{p}\mathfrak{p})(\mathfrak{p}'\mathfrak{p}') - (\mathfrak{p}\mathfrak{p}')^2}\, dt,</mrow>
+            </md>
+            wo
+            <md>
+                <mrow>(\mathfrak{p}\mathfrak{p}'\mathfrak{p}'') = \begin{vmatrix} \mathfrak{p}_1 \amp \mathfrak{p}_2 \amp \mathfrak{p}_3 \\ \mathfrak{p}_1' \amp \mathfrak{p}_2' \amp \mathfrak{p}_3' \\ \mathfrak{p}_1'' \amp \mathfrak{p}_2'' \amp \mathfrak{p}_3'' \end{vmatrix}.</mrow>
+            </md>
+        </p>
+        <p>
+            Die Richtungskosinus und Momente der orientierten <q>Hauptnormalachse</q> sind durch den dualen Vektor
+            <!-- Original: (12) -->
+            <md>
+                <mrow xml:id="muehlendyck-1916-eq-12" number="yes">\mathfrak{Y} \amp = \widehat{\mathfrak{Z}\mathfrak{X}}</mrow>
+                <mrow>\amp =(\mathfrak{Z}_2\mathfrak{X}_3 - \mathfrak{Z}_3\mathfrak{X}_2) e_1 + (\mathfrak{Z}_3\mathfrak{X}_1 - \mathfrak{Z}_1\mathfrak{X}_3) e_2 + (\mathfrak{Z}_1\mathfrak{X}_2 - \mathfrak{Z}_2\mathfrak{X}_1) e_3</mrow>
+            </md>
+            gegeben.
+        </p>
+        <!-- page 408 (PDF 98) -->
+        <p>
+            Schraubungsachse, Hauptnormalachse und Binormalachse sind drei bestimmte Geraden, aber keine Minimalgeraden, wenn die Ungleichungen <xref ref="muehlendyck-1916-eq-5"/> und <xref ref="muehlendyck-1916-eq-8"/> erfüllt sind. Analytische Somen-<m>M_1</m>, bei denen dieser Fall vorkommt, sollen regulär heißen. Schraubungsachse, Hauptnormalachse und Binormalachse bestimmen das begleitende (orthogonale) Dreikant der regulären Somen-<m>M_1</m>. Auf Grund des Vorausgehenden ist die analytische Somen-<m>M_1</m> <xref ref="muehlendyck-1916-eq-2"/> dann und nur dann regulär, wenn die Beziehung
+            <!-- Original: (13) -->
+            <!-- Here, as in (15), the sign is printed with three bars, struck through. -->
+            <md>
+                <mrow xml:id="muehlendyck-1916-eq-13" number="yes">\mathfrak{S}\{(\mathfrak{p}\mathfrak{p})(\mathfrak{p}'\mathfrak{p}') - (\mathfrak{p}\mathfrak{p}')^2\} \not\equiv 0</mrow>
+            </md>
+            erfüllt ist.
+        </p>
+        <p>
+            Unter Stelle allgemeiner Lage einer regulären Somen-<m>M_1</m>, soll eine solche reguläre Stelle verstanden werden, an der, bei regulärer Parameterdarstellung der Umgebung, die Ungleichungen <xref ref="muehlendyck-1916-eq-5"/> und <xref ref="muehlendyck-1916-eq-8"/> erfüllt sind.
+        </p>
+        <p>
+            Das durch die Ausdrücke <xref ref="muehlendyck-1916-eq-6"/>, <xref ref="muehlendyck-1916-eq-9"/> und <xref ref="muehlendyck-1916-eq-12"/> bestimmte begleitende Dreikant existiert nur bei einer regulären Somen-<m>M_1</m> und zwar existiert es an allen Stellen allgemeiner Lage einer solchen Somen-<m>M_1</m>.
+        </p>
+        <p>
+            Bei einer regulären Somen-<m>M_1</m> haben die Ausdrücke <xref ref="muehlendyck-1916-eq-7"/>, <xref ref="muehlendyck-1916-eq-10"/> und <xref ref="muehlendyck-1916-eq-11"/> bestimmte endliche Werte an allen Stellen allgemeiner Lage.
+        </p>
+        <p>
+            Wir bilden die Ausdrücke
+            <!-- Original: (14) -->
+            <!-- First line: the sign after d eta / d vartheta prints as one thick bar; read as "=", which (7) confirms (dη/dϑ = +½ 𝔙(𝔭𝔭)/𝔖(𝔭𝔭)). -->
+            <md>
+                <mrow xml:id="muehlendyck-1916-eq-14" number="yes">\left\{ \begin{aligned} \amp S = \frac{d\eta}{d\vartheta} = \frac{1}{2}\, \frac{\mathfrak{V}(\mathfrak{p}\mathfrak{p})}{\mathfrak{S}(\mathfrak{p}\mathfrak{p})}, \\ \amp \frac{1}{\mathfrak{R}} = \frac{d\vartheta_{\mathrm{I}} + d\eta_{\mathrm{I}} \cdot \varepsilon}{d\vartheta} = \frac{\sqrt{(\mathfrak{p}\mathfrak{p})(\mathfrak{p}'\mathfrak{p}') - (\mathfrak{p}\mathfrak{p}')^2}}{-2(\mathfrak{p}\mathfrak{p})\mathfrak{S}\sqrt{(\mathfrak{p}\mathfrak{p})}}, \quad \frac{1}{\mathfrak{R}^2} = \frac{(\mathfrak{p}\mathfrak{p})(\mathfrak{p}'\mathfrak{p}') - (\mathfrak{p}\mathfrak{p}')^2}{4(\mathfrak{p}\mathfrak{p})^2\mathfrak{S}(\mathfrak{p}\mathfrak{p})}, \\ \amp \frac{1}{\mathfrak{T}} = \frac{d\vartheta_{\mathrm{II}} + d\eta_{\mathrm{II}} \cdot \varepsilon}{d\vartheta} = \frac{(\mathfrak{p}\mathfrak{p}'\mathfrak{p}'')\mathfrak{A}}{(\mathfrak{p}\mathfrak{p})(\mathfrak{p}'\mathfrak{p}') - (\mathfrak{p}\mathfrak{p}')^2}, \end{aligned} \right.</mrow>
+            </md>
+            wo
+            <md>
+                <mrow>\mathfrak{A} = -\frac{1}{2}(1 + S\varepsilon).</mrow>
+            </md>
+            Das Zeichen <m>\mathfrak{V}</m> ist in der Einleitung erklärt. <m>S</m> ist die Steigung der Schraubung, welche ein Soma der Somen-<m>M_1</m> in das konsekutive Soma überführt. <m>\frac{1}{\mathfrak{R}}</m> und <m>\frac{1}{\mathfrak{T}}</m> sollen duale Krümmung bzw. duale Torsion genannt werden. Die einwertigen Größen <m>S</m>, <m>\mathfrak{S}\frac{1}{\mathfrak{R}^2}</m>, <m>\mathfrak{V}\frac{1}{\mathfrak{R}^2}</m>, <m>\mathfrak{S}\frac{1}{\mathfrak{T}}</m>, <m>\mathfrak{V}\frac{1}{\mathfrak{T}}</m> sind invariant gegenüber Bewegungen und gegenüber Einführung eines neuen Parameters und zwar sind es absolute Invarianten. Die Ausdrücke <xref ref="muehlendyck-1916-eq-14"/> haben bei einer regulären Somen-<m>M_1</m> an allen Stellen allgemeiner Lage bestimmte endliche Werte.
+        </p>
+        <p>
+            Die Regularitätsbedingung <xref ref="muehlendyck-1916-eq-13"/> kann auch geschrieben werden
+            <!-- Original: (15) -->
+            <md>
+                <mrow xml:id="muehlendyck-1916-eq-15" number="yes">\mathfrak{S}\frac{1}{\mathfrak{R}^2} \not\equiv 0.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- page 409 (PDF 99) -->
+    <!-- Original: 2. -->
+    <section xml:id="muehlendyck-1916-sec-2">
+        <title>Einführung des natürlichen Parameters <m>\vartheta</m>. Formeln für die dualen Vektoren <m>\mathfrak{X}</m>, <m>\mathfrak{Y}</m>, <m>\mathfrak{Z}</m> und deren Ableitungen und für die Ableitungen der Biquaternion <m>\mathfrak{a}</m></title>
+        <p>
+            Wir führen den natürlichen Parameter
+            <!-- Original: (16) -->
+            <md>
+                <mrow xml:id="muehlendyck-1916-eq-16" number="yes">\vartheta = -2\int_{t_0}^{t} \mathfrak{S}\sqrt{(\mathfrak{p}\mathfrak{p})}\, dt</mrow>
+            </md>
+            ein, was bei einer regulären Somen-<m>M_1</m> stets möglich ist. Die folgenden Formeln beziehen sich auf den Parameter <m>\vartheta</m>.
+        </p>
+        <p>
+            Die Ausdrücke für <m>\mathfrak{X}</m>, <m>\mathfrak{Y}</m>, <m>\mathfrak{Z}</m> nehmen unter Berücksichtigung von <xref ref="muehlendyck-1916-eq-14"/> die Form an
+            <!-- Original: (17) -->
+            <md>
+                <mrow xml:id="muehlendyck-1916-eq-17" number="yes">\left\{ \begin{aligned} \amp \mathfrak{X} = \frac{\mathfrak{p}}{\mathfrak{A}}, \\ \amp \mathfrak{Y} = \frac{\mathfrak{R}}{\mathfrak{A}^2}(\mathfrak{A}\mathfrak{p}' - \mathfrak{A}'\mathfrak{p}), \\ \amp \mathfrak{Z} = \frac{\mathfrak{R}}{\mathfrak{A}^2}\, \widehat{\mathfrak{p}\mathfrak{p}'}. \end{aligned} \right.</mrow>
+            </md>
+        </p>
+        <p>
+            Durch elementare Rechnungen findet man die den Frenet-Serretschen Formeln analogen dualen Formeln
+            <!-- Original: (18) -->
+            <md>
+                <mrow xml:id="muehlendyck-1916-eq-18" number="yes">\left\{ \begin{aligned} \amp \frac{d\mathfrak{X}}{d\vartheta} = \frac{\mathfrak{Y}}{\mathfrak{R}}, \\ \amp \frac{d\mathfrak{Y}}{d\vartheta} = -\frac{\mathfrak{X}}{\mathfrak{R}} + \frac{\mathfrak{Z}}{\mathfrak{T}}, \\ \amp \frac{d\mathfrak{Z}}{d\vartheta} = -\frac{\mathfrak{Y}}{\mathfrak{T}}. \end{aligned} \right.</mrow>
+            </md>
+            Hieraus folgt der
+        </p>
+        <!-- Original: Satz 1. -->
+        <theorem xml:id="muehlendyck-1916-satz-1">
+            <statement>
+                <p>
+                    Eine reguläre Somen-<m>M_1</m> sei ausgedrückt durch den natürlichen Parameter <m>\vartheta</m>. Die Ableitungen <m>n^{\text{ter}}</m> Ordnung der zugehörigen dualen Vektoren <m>\mathfrak{X}</m>, <m>\mathfrak{Y}</m>, <m>\mathfrak{Z}</m> nach dem Parameter <m>\vartheta</m> lassen sich ausdrücken als ganze lineare homogene Funktionen der dualen Vektoren <m>\mathfrak{X}</m>, <m>\mathfrak{Y}</m>, <m>\mathfrak{Z}</m> mit Koeffizienten, die Funktionen sind der dualen Größen <m>\frac{1}{\mathfrak{R}}</m> und <m>\frac{1}{\mathfrak{T}}</m> und der Ableitungen dieser beiden dualen Größen nach dem Parameter <m>\vartheta</m> bis zur <m>(n-1)^{\text{ten}}</m> Ordnung.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Aus <xref ref="muehlendyck-1916-eq-17"/> ergibt sich
+            <!-- Original: (19) -->
+            <md>
+                <mrow xml:id="muehlendyck-1916-eq-19" number="yes">\mathfrak{p} = \mathfrak{A}\mathfrak{X},</mrow>
+            </md>
+            und aus <xref ref="muehlendyck-1916-eq-3"/>
+            <!-- Original: (20) -->
+            <md>
+                <mrow xml:id="muehlendyck-1916-eq-20" number="yes">\frac{d\mathfrak{a}}{d\vartheta} = \mathfrak{a}\mathfrak{p}.</mrow>
+            </md>
+            Zufolge <xref ref="muehlendyck-1916-eq-20"/> gilt der
+        </p>
+        <!-- Original: Satz 2. -->
+        <theorem xml:id="muehlendyck-1916-satz-2">
+            <statement>
+                <p>
+                    Die Ableitung <m>n^{\text{ter}}</m> Ordnung der Biquaternion <m>\mathfrak{a}</m>, die zu einer
+                    <!-- page 410 (PDF 100) -->
+                    regulären durch den natürlichen Parameter <m>\vartheta</m> ausgedrückten Somen-<m>M_1</m> gehört, nach dem Parameter <m>\vartheta</m> ist gleich der Biquaternion <m>\mathfrak{a}</m> multipliziert mit einem Faktor, der eine Funktion ist des dualen Vektors <m>\mathfrak{p}</m> und der Ableitungen dieses dualen Vektors nach dem Parameter <m>\vartheta</m> bis zur <m>(n-1)^{\text{ten}}</m> Ordnung.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="muehlendyck-1916-sec-3">
+        <title>Nachweis der Existenz von regulären Somen-<m>M_1</m>, die zu gegebenen natürlichen Gleichungen gehören</title>
+        <p>
+            Die Gleichungen
+            <md>
+                <mrow>S = f_1(\vartheta), \quad \mathfrak{S}\frac{1}{\mathfrak{R}^2} = f_2(\vartheta), \quad \mathfrak{V}\frac{1}{\mathfrak{R}^2} = f_3(\vartheta), \quad \mathfrak{S}\frac{1}{\mathfrak{T}} = f_4(\vartheta), \quad \mathfrak{V}\frac{1}{\mathfrak{T}} = f_5(\vartheta)</mrow>
+            </md>
+            nennen wir die natürlichen Gleichungen der regulären Somen-<m>M_1</m>.
+        </p>
+        <p>
+            Wir beweisen folgenden
+        </p>
+        <!-- Original: Satz 3. -->
+        <theorem xml:id="muehlendyck-1916-satz-3">
+            <statement>
+                <p>
+                    Die Differentialinvarianten <m>S</m>, <m>\mathfrak{S}\frac{1}{\mathfrak{R}^2}</m>, <m>\mathfrak{V}\frac{1}{\mathfrak{R}^2}</m>, <m>\mathfrak{S}\frac{1}{\mathfrak{T}}</m>, <m>\mathfrak{V}\frac{1}{\mathfrak{T}}</m> seien als analytische Funktionen des natürlichen Parameters <m>\vartheta</m> mit gemeinsamem Existenzbereich gegeben:
+                    <!-- Original: (21) -->
+                    <md>
+                        <mrow xml:id="muehlendyck-1916-eq-21" number="yes">S = f_1(\vartheta), \quad \mathfrak{S}\frac{1}{\mathfrak{R}^2} = f_2(\vartheta), \quad \mathfrak{V}\frac{1}{\mathfrak{R}^2} = f_3(\vartheta), \quad \mathfrak{S}\frac{1}{\mathfrak{T}} = f_4(\vartheta), \quad \mathfrak{V}\frac{1}{\mathfrak{T}} = f_5(\vartheta),</mrow>
+                    </md>
+                    es sei <m>\mathfrak{S}\frac{1}{\mathfrak{R}^2} \not\equiv 0</m>, im übrigen seien die Funktionen willkürlich aber bestimmt gewählt. Es existiert dann eine eindeutig bestimmte reguläre Somen-<m>M_1</m> <m>\mathfrak{a} = \mathfrak{a}(\vartheta)</m>, die an der Stelle allgemeiner Lage <m>\vartheta = \vartheta_0</m> erstens ein gegebenes Dreikant als begleitendes Dreikant und zweitens ein gegebenes Soma als Soma besitzt und die die natürlichen Gleichungen <xref ref="muehlendyck-1916-eq-21"/> hat.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <m>\mathfrak{X} = C_1</m>, <m>\mathfrak{Y} = C_2</m>, <m>\mathfrak{Z} = C_3</m> sei das gegebene begleitende Dreikant der Stelle allgemeiner Lage <m>\vartheta = \vartheta_0</m> und <m>\mathfrak{c}</m> das gegebene Soma dieser Stelle.
+        </p>
+        <p>
+            Wir müssen voraussetzen, daß die Größe <m>\frac{1}{\mathfrak{R}} = \sqrt{\frac{1}{\mathfrak{R}^2}}</m> an der Stelle <m>\vartheta = \vartheta_0</m> in bestimmter Weise einwertig gemacht ist, nur dann ist das durch die Gleichungen <xref ref="muehlendyck-1916-eq-17"/> gegebene begleitende Dreikant an der Stelle <m>\vartheta = \vartheta_0</m> eindeutig gegeben. Dies vorausgesetzt setzen wir die Gleichungen <xref ref="muehlendyck-1916-eq-18"/> an:
+            <!-- Original: (18), printed again with its number. -->
+            <!-- As printed: the third line has -𝔜/ℜ here, where (18) on PDF 99 has -𝔜/𝔗. -->
+            <md>
+                <mrow xml:id="muehlendyck-1916-eq-18-again">\left\{ \begin{aligned} \amp \frac{d\mathfrak{X}}{d\vartheta} = \frac{\mathfrak{Y}}{\mathfrak{R}}, \\ \amp \frac{d\mathfrak{Y}}{d\vartheta} = -\frac{\mathfrak{X}}{\mathfrak{R}} + \frac{\mathfrak{Z}}{\mathfrak{T}}, \\ \amp \frac{d\mathfrak{Z}}{d\vartheta} = -\frac{\mathfrak{Y}}{\mathfrak{R}}. \end{aligned} \right. \tag{18}</mrow>
+            </md>
+            Diese stellen ein System von 18 skalaren linearen homogenen Differentialgleichungen erster Ordnung dar für die 18 unbekannten skalaren Funk-
+            <!-- page 411 (PDF 101) -->
+            tionen, die in den dualen Vektoren <m>\mathfrak{X}</m>, <m>\mathfrak{Y}</m>, <m>\mathfrak{Z}</m> enthalten sind. Sind die Anfangsbedingungen eindeutig gegeben, so existiert bekanntlich ein zugehöriges eindeutig bestimmtes Lösungssystem. Die Anfangswerte, die zu der Stelle <m>\vartheta = \vartheta_0</m> gehören, sind durch die Größen <m>C_1</m>, <m>C_2</m>, <m>C_3</m> eindeutig gegeben. Es existieren demnach eindeutig bestimmte durch <m>C_1</m>, <m>C_2</m>, <m>C_3</m> festgelegte Funktionen <m>\mathfrak{X}</m>, <m>\mathfrak{Y}</m>, <m>\mathfrak{Z}</m>, die den Gleichungen <xref ref="muehlendyck-1916-eq-18"/> genügen.
+        </p>
+        <p>
+            Zu der Funktion <m>\mathfrak{X}</m> gehört zufolge <xref ref="muehlendyck-1916-eq-19"/> eine eindeutig bestimmte Funktion
+            <!-- Original: (19), printed again with its number. -->
+            <md>
+                <mrow xml:id="muehlendyck-1916-eq-19-again">\mathfrak{p} = \mathfrak{A}\mathfrak{X}. \tag{19}</mrow>
+            </md>
+        </p>
+        <p>
+            Jetzt ziehen wir die Gleichungen <xref ref="muehlendyck-1916-eq-20"/> heran:
+            <!-- Original: (20), printed again with its number. -->
+            <md>
+                <mrow xml:id="muehlendyck-1916-eq-20-again">\frac{d\mathfrak{a}}{d\vartheta} = \mathfrak{a}\mathfrak{p}. \tag{20}</mrow>
+            </md>
+            In dieser Gleichung ist die Größe <m>\mathfrak{p}</m> als bekannt zu betrachten. Gleichung <xref ref="muehlendyck-1916-eq-20"/> stellt ein System von acht skalaren linearen homogenen Differentialgleichungen erster Ordnung dar für die acht in der Biquaternion <m>\mathfrak{a}</m> enthaltenen unbekannten skalaren Funktionen. Es existiert, wie bekannt, zu eindeutig gegebenen Anfangsbedingungen ein eindeutig bestimmtes Lösungssystem. Durch die Größe <m>\mathfrak{c}</m> sind die Anfangswerte, die zur Stelle <m>\vartheta = \vartheta_0</m> gehören, eindeutig gegeben. Es existiert mithin eine eindeutig bestimmte Funktion <m>\mathfrak{a}</m>, die der Gleichung <xref ref="muehlendyck-1916-eq-20"/> Genüge leistet und die für <m>\vartheta = \vartheta_0</m> den Wert <m>\mathfrak{c}</m> annimmt.
+        </p>
+        <p>
+            Die Funktion <m>\mathfrak{a}</m> erfüllt die Bedingung <m>(\mathfrak{a}\mathfrak{a}) \equiv 1</m>, denn zufolge <xref ref="muehlendyck-1916-eq-20"/> ist <m>(\mathfrak{a}\mathfrak{a})' \equiv 0</m>, also <m>(\mathfrak{a}\mathfrak{a}) \equiv \text{const.}</m>, nun ist <m>(\mathfrak{a}\mathfrak{a}) = 1</m> für <m>\vartheta = \vartheta_0</m>, mithin <m>(\mathfrak{a}\mathfrak{a}) \equiv 1</m>. Die Funktion <m>\mathfrak{a}</m> stellt eine Somen-<m>M_1</m> dar, ausgedrückt durch den Parameter <m>\vartheta</m>, und besitzt an der Stelle <m>\vartheta = \vartheta_0</m> das Soma <m>\mathfrak{c}</m>.
+        </p>
+        <p>
+            Wir bilden die Funktionen
+            <!-- Original: (22) -->
+            <md>
+                <mrow xml:id="muehlendyck-1916-eq-22" number="yes">f_1 = (\mathfrak{X}\mathfrak{X}) - 1, \quad f_2 = (\mathfrak{Y}\mathfrak{Y}) - 1, \quad f_3 = (\mathfrak{Z}\mathfrak{Z}) - 1, \quad f_4 = (\mathfrak{Y}\mathfrak{Z}),</mrow>
+                <mrow>f_5 = (\mathfrak{Z}\mathfrak{X}), \quad f_6 = (\mathfrak{X}\mathfrak{Y}),</mrow>
+            </md>
+            hier ist
+            <md>
+                <mrow>(\mathfrak{X}\mathfrak{X}) = \mathfrak{X}_1^2 + \mathfrak{X}_2^2 + \mathfrak{X}_3^2, \quad (\mathfrak{Y}\mathfrak{Z}) = \mathfrak{Y}_1\mathfrak{Z}_1 + \mathfrak{Y}_2\mathfrak{Z}_2 + \mathfrak{Y}_3\mathfrak{Z}_3, \text{ usw.}</mrow>
+            </md>
+            Durch Ausrechnen unter Berücksichtigung von <xref ref="muehlendyck-1916-eq-18"/> findet man, daß die Ableitung <m>n^{\text{ter}}</m> Ordnung einer jeden der sechs Funktionen <xref ref="muehlendyck-1916-eq-22"/> nach dem Parameter <m>\vartheta</m> sich ausdrücken läßt als ganze lineare homogene Funktion der sechs Funktionen <xref ref="muehlendyck-1916-eq-22"/> mit Koeffizienten, die Funktionen sind der Größen <m>\frac{1}{\mathfrak{R}}</m> und <m>\frac{1}{\mathfrak{T}}</m> und der Ableitungen dieser beiden Größen nach dem Parameter <m>\vartheta</m> bis zur <m>(n-1)^{\text{ten}}</m> Ordnung. Die Funktionen <xref ref="muehlendyck-1916-eq-22"/> verschwin-
+            <!-- page 412 (PDF 102) -->
+            den für <m>\vartheta = \vartheta_0</m>, auf Grund des Vorstehenden verschwinden auch ihre Ableitungen beliebiger Ordnung für <m>\vartheta = \vartheta_0</m>, folglich verschwinden die Funktionen <xref ref="muehlendyck-1916-eq-22"/> für alle <m>\vartheta</m>. Berücksichtigt man dies, so findet man aus <xref ref="muehlendyck-1916-eq-4"/>, <xref ref="muehlendyck-1916-eq-20"/>, <xref ref="muehlendyck-1916-eq-19"/> und <xref ref="muehlendyck-1916-eq-18"/>, daß der Parameter <m>\vartheta</m> der Somen-<m>M_1</m> <m>\mathfrak{a} = \mathfrak{a}(\vartheta)</m> identisch ist mit dem von uns eingeführten natürlichen Parameter, daß die Somen-<m>M_1</m> <m>\mathfrak{a} = \mathfrak{a}(\vartheta)</m> an der Stelle allgemeiner Lage <m>\vartheta = \vartheta_0</m> das begleitende Dreikant <m>C_1</m>, <m>C_2</m>, <m>C_3</m> hat und daß sie die natürlichen Gleichungen <xref ref="muehlendyck-1916-eq-21"/> besitzt.
+        </p>
+        <p>
+            Man gelangt zu derselben Somen-<m>M_1</m>, einerlei, ob man für das gegebene Soma den Wert <m>\mathfrak{c}</m> oder den Wert <m>-\mathfrak{c}</m> benutzt (zu dem Soma <m>\mathfrak{c}</m> gehört nicht nur die Biquaternion <m>\mathfrak{c}</m>, sondern auch die Biquaternion <m>-\mathfrak{c}</m>).
+        </p>
+        <p>
+            Damit ist <xref ref="muehlendyck-1916-satz-3" text="custom">Satz 3</xref> bewiesen.
+        </p>
+        <p>
+            Da man das zur Stelle <m>\vartheta = \vartheta_0</m> gehörige Soma <m>\mathfrak{c}</m> und begleitende Dreikant <m>C_1</m>, <m>C_2</m>, <m>C_3</m> auf je <m>\infty^6</m> Arten wählen kann, so gibt es im allgemeinen <m>\infty^{12}</m> Somen-<m>M_1</m> mit denselben natürlichen Gleichungen, diese <m>\infty^{12}</m> Somen-<m>M_1</m> sind aber nicht alle kongruent. Die Zahl <m>\infty^{12}</m> kann sich auf <m>\infty^{11}</m> reduzieren, wir kommen darauf noch zurück.
+        </p>
+        <p>
+            Zwei reguläre Somen-<m>M_1</m> <m>\mathfrak{a} = \mathfrak{a}(\vartheta)</m> und <m>\bar{\mathfrak{a}} = \bar{\mathfrak{a}}(\vartheta)</m> mit denselben natürlichen Gleichungen <xref ref="muehlendyck-1916-eq-21"/> sind dann und, wie es klar ist, nur dann kongruent derart, daß homologe Somen zu demselben Parameterwert gehören, wenn es in der ersten Somen<m>M_1</m><!-- As printed: "Somen" and "M_1" without the hyphen used everywhere else. --> eine aus Soma und begleitendem Dreikant bestehende Figur <m>\mathfrak{F}</m> gibt, die zu der zugeordneten Figur <m>\bar{\mathfrak{F}}</m> in der zweiten Somen-<m>M_1</m> kongruent ist. Das soll jetzt bewiesen werden.
+        </p>
+        <p>
+            Die beiden kongruenten Figuren <m>\mathfrak{F}</m> und <m>\bar{\mathfrak{F}}</m> mögen zu dem Wert <m>\vartheta = \vartheta_0</m> gehören. Wir bewegen die erste Somen-<m>M_1</m> so, daß die Figur <m>\mathfrak{F}</m> mit der Figur <m>\bar{\mathfrak{F}}</m> zur Deckung kommt. Bei dieser Bewegung ändern sich die Differentialinvarianten der Somen-<m>M_1</m> nicht. Für <m>\vartheta = \vartheta_0</m> wird <m>\mathfrak{X}_0 = \bar{\mathfrak{X}}_0</m>, <m>\mathfrak{Y}_0 = \bar{\mathfrak{Y}}_0</m>, <m>\mathfrak{Z}_0 = \bar{\mathfrak{Z}}_0</m> (überstrichene Größen beziehen sich auf die zweite Somen-<m>M_1</m>), auf Grund des <xref ref="muehlendyck-1916-satz-1" text="custom">Satzes 1</xref>: <m>\mathfrak{X}_0^{(n)} = \bar{\mathfrak{X}}_0^{(n)}</m>, folglich <m>\mathfrak{X} \equiv \bar{\mathfrak{X}}</m> und zufolge <xref ref="muehlendyck-1916-eq-13"/><!-- As printed: "(13)"; (19) seems meant. --> <m>\mathfrak{p} \equiv \bar{\mathfrak{p}}</m>. Weiter wird für <m>\vartheta = \vartheta_0</m>: <m>\mathfrak{a}_{(0)} = \pm\bar{\mathfrak{a}}_{(0)}</m>, auf Grund des <xref ref="muehlendyck-1916-satz-2" text="custom">Satzes 2</xref>: <m>\mathfrak{a}_{(0)}^{(n)} = \pm\bar{\mathfrak{a}}_{(0)}^{(n)}</m>, mithin <m>\mathfrak{a} \equiv \pm\bar{\mathfrak{a}}</m>, d. h. die beiden Somen-<m>M_1</m> sind kongruent.
+        </p>
+        <p>
+            Eine reguläre Somen-<m>M_1</m> sei bestimmt durch die natürlichen Gleichungen <xref ref="muehlendyck-1916-eq-21"/>, durch das begleitende Dreikant <m>C_1</m>, <m>C_2</m>, <m>C_3</m> der Stelle allgemeiner Lage <m>\vartheta = \vartheta_0</m> und durch das Soma <m>\mathfrak{c}</m> dieser Stelle, die Somen-<m>M_1</m> habe die Gleichung <m>\mathfrak{a} = \mathfrak{a}(\vartheta)</m>. Eine zweite Somen-<m>M_1</m> habe dieselben natürlichen Gleichungen, dasselbe begleitende Dreikant an der Stelle <m>\vartheta = \vartheta_0</m>, aber statt des Somas <m>\mathfrak{c}</m> das Soma <m>\bar{\mathfrak{c}}</m> an der Stelle <m>\vartheta = \vartheta_0</m>. Die Gleichung der zweiten Somen-<m>M_1</m> kann geschrieben werden:
+            <!-- Original: (23) -->
+            <md>
+                <mrow xml:id="muehlendyck-1916-eq-23" number="yes">\bar{\mathfrak{a}} = \bar{\mathfrak{c}}\mathfrak{c}^{-1}\mathfrak{a}(\vartheta).</mrow>
+            </md>
+            <!-- page 413 (PDF 103) -->
+            In der Tat überzeugt man sich durch Ausrechnen, daß <m>(\bar{\mathfrak{a}}\bar{\mathfrak{a}}) \equiv 1</m>, daß <m>\vartheta</m> der natürliche Parameter der durch <m>\bar{\mathfrak{a}}</m> dargestellten Somen-<m>M_1</m> ist, daß diese Somen-<m>M_1</m> an der Stelle allgemeiner Lage <m>\vartheta = \vartheta_0</m> das Soma <m>\bar{\mathfrak{c}}</m> und das begleitende Dreikant <m>C_1</m>, <m>C_2</m>, <m>C_3</m> hat und daß sie die natürlichen Gleichungen <xref ref="muehlendyck-1916-eq-21"/> besitzt. Durch die Biquaternion <m>\mathfrak{a}</m> ist die Bewegung gegeben, die ein mit dem Protosoma zusammenfallender Soma mit dem Soma <m>\mathfrak{a}</m> zur Deckung bringt.<!-- Original: footnote *), PDF 103 --><fn xml:id="muehlendyck-1916-fn-zitat-2">Über Bewegungen und deren Zusammensetzung vgl. zweites Zitat auf <xref ref="muehlendyck-1916-fn-study-grundlagen-2" text="custom">S. 405</xref>.</fn> <m>\bar{\mathfrak{c}}\mathfrak{c}^{-1}</m> stellt die auf das Soma <m>\mathfrak{c}</m> bezogene Bewegung dar, die das Soma <m>\mathfrak{c}</m> mit dem Soma <m>\bar{\mathfrak{c}}</m> zur Deckung bringt. Man erhält zufolge <xref ref="muehlendyck-1916-eq-23"/> das Soma <m>\bar{\mathfrak{a}}</m>, wenn man ein mit dem Protosoma zusammenfallender Soma zuerst die Bewegung <m>\bar{\mathfrak{c}}\mathfrak{c}^{-1}</m>, darauf die Bewegung <m>\mathfrak{a}</m> ausführen läßt. Hieraus geht hervor, daß man die zweite Somen-<m>M_1</m> aus der ersten auf folgende Weise ableiten kann: man verbindet das Soma <m>\bar{\mathfrak{c}}</m> starr mit dem Soma <m>\mathfrak{c}</m>, nun läßt man das Soma <m>\mathfrak{c}</m> die erste Somen-<m>M_1</m> beschreiben, dann beschreibt das mit ihm starr verbundene Soma die zweite Somen-<m>M_1</m>. Die beiden Somen-<m>M_1</m> besitzen dieselbe Mannigfaltigkeit begleitender Gewinde. Unter dem begleitenden Gewinde eines Somas einer Somen-<m>M_1</m> verstehen wir das Gewinde, das zu der Schraubung gehört, die das Soma in das konsekutive Soma überführt. Die <m>\infty^1</m> begleitenden Gewinde einer Somen-<m>M_1</m> bilden die Mannigfaltigkeit begleitender Gewinde der Somen-<m>M_1</m>. Da man die Konstante <m>\bar{\mathfrak{c}}</m> auf <m>\infty^6</m> Arten wählen kann, so gibt es <m>\infty^6</m> Somen-<m>M_1</m>, die dieselbe Mannigfaltigkeit begleitender Gewinde besitzen. Unterwirft man diese <m>\infty^6</m> Somen-<m>M_1</m> allen Bewegungen, so erhält man die ganze Schar der Somen-<m>M_1</m>, die zu den gegebenen natürlichen Gleichungen <xref ref="muehlendyck-1916-eq-21"/> gehören. Ist <m>\mathfrak{a} = \mathfrak{a}(\vartheta)</m> die Gleichung einer Somen-<m>M_1</m> der Schar, so ist die ganze Schar gegeben durch die Gleichung
+            <!-- Original: (24) -->
+            <md>
+                <mrow xml:id="muehlendyck-1916-eq-24" number="yes">\mathfrak{a} = \mathfrak{u}\mathfrak{a}(\vartheta)\mathfrak{v},</mrow>
+            </md>
+            wo <m>\mathfrak{u}</m> und <m>\mathfrak{v}</m> Biquaternionen sind, die den Bedingungen <m>(\mathfrak{u}\mathfrak{u}) = 1</m>, <m>(\mathfrak{v}\mathfrak{v}) = 1</m> genügen; jedem Wertsystem <m>\mathfrak{u}</m>, <m>\mathfrak{v}</m> entspricht eine Somen-<m>M_1</m> der Schar.
+        </p>
+        <p>
+            Bei den oben angegebenen Kongruenzkriterien hatten wir dem Wert kongruent den Zusatz <q>derart, daß homologe Somen zu demselben Parameterwert gehören</q> hinzugefügt. Diesen Zusatz wollen wir beseitigen. Dann können wir so sagen: Zwei zu den natürlichen Gleichungen <xref ref="muehlendyck-1916-eq-21"/> gehörige Somen-<m>M_1</m> <m>\mathfrak{a} = \mathfrak{a}(\vartheta)</m> und <m>\bar{\mathfrak{a}} = \bar{\mathfrak{a}}(\vartheta)</m> sind dann und nur dann kongruent, wenn man in der ersten Somen-<m>M_1</m> einen natürlichen Parameter <m>\bar{\vartheta} = \pm(\vartheta - \vartheta_0)</m> derart einführen kann, daß erstens die Differentialinvarianten <m>S(\bar{\vartheta})</m>, <m>\frac{1}{\mathfrak{R}^2}(\bar{\vartheta})</m>, <m>\frac{1}{\mathfrak{T}}(\bar{\vartheta})</m><!-- The bar over the middle vartheta is faint in the print. --> der ersten Somen-<m>M_1</m> mit den zugeordneten Differentialinvarianten <m>S(\vartheta)</m>, <m>\frac{1}{\mathfrak{R}^2}(\vartheta)</m>, <m>\frac{1}{\mathfrak{T}}(\vartheta)</m> der zweiten Somen-<m>M_1</m> überein-
+            <!-- page 414 (PDF 104) -->
+            stimmen und daß zweitens in der ersten Somen-<m>M_1</m> eine auf den Parameter <m>\bar{\vartheta}</m> bezogene aus Soma und begleitendem Dreikant bestehende Figur existiert, die zu der zugeordneten auf den Parameter <m>\vartheta</m> bezogenen Figur in der zweiten Somen-<m>M_1</m> kongruent ist.
+        </p>
+        <p>
+            Sind die Funktionen <xref ref="muehlendyck-1916-eq-21"/> nicht alle konstant bzw. alle konstant, so enthält die zugehörige Somen-<m>M_1</m>-Schar <m>\infty^{12}</m> bzw. <m>\infty^{11}</m> Somen-<m>M_1</m>. Die Schar dieser <m>\infty^{12}</m> bzw. <m>\infty^{11}</m> Somen-<m>M_1</m> kann man so in <m>\infty^6</m> bzw. <m>\infty^5</m> Teilscharen zerlegen, daß jede Teilschar <m>\infty^6</m> kongruente Somen-<m>M_1</m> enthält und daß Somen-<m>M_1</m>, die zu verschiedenen Teilscharen gehören, nicht kongruent sind. Die Reduktion der Zahl <m>\infty^{12}</m> auf <m>\infty^{11}</m> hat ihren Grund darin, daß die Mannigfaltigkeit begleitender Gewinde einer jeden zu den Gleichungen <xref ref="muehlendyck-1916-eq-21"/> gehörigen Somen-<m>M_1</m> eine Bewegung in sich zuläßt, sobald die Funktionen <xref ref="muehlendyck-1916-eq-21"/> alle konstant sind.
+        </p>
+        <p>
+            Wir fassen zusammen:
+        </p>
+        <!-- Original: Satz 4. -->
+        <theorem xml:id="muehlendyck-1916-satz-4">
+            <statement>
+                <p>
+                    Die Differentialinvarianten <m>S</m>, <m>\mathfrak{S}\frac{1}{\mathfrak{R}^2}</m>, <m>\mathfrak{V}\frac{1}{\mathfrak{R}^2}</m>, <m>\mathfrak{S}\frac{1}{\mathfrak{T}}</m>, <m>\mathfrak{V}\frac{1}{\mathfrak{T}}</m> seien als analytische Funktionen des natürlichen Parameters <m>\vartheta</m> mit gemeinsamem Existenzbereich gegeben:
+                    <!-- Original: (a), a bold upright letter. -->
+                    <md>
+                        <mrow xml:id="muehlendyck-1916-eq-a">S = f_1(\vartheta), \quad \mathfrak{S}\frac{1}{\mathfrak{R}^2} = f_2(\vartheta), \quad \mathfrak{V}\frac{1}{\mathfrak{R}^2} = f_3(\vartheta), \quad \mathfrak{S}\frac{1}{\mathfrak{T}} = f_4(\vartheta), \quad \mathfrak{V}\frac{1}{\mathfrak{T}} = f_5(\vartheta), \tag{a}</mrow>
+                    </md>
+                    es sei <m>\mathfrak{S}\frac{1}{\mathfrak{R}^2} \not\equiv 0</m>, im übrigen seien die Funktionen willkürlich aber bestimmt gewählt. Es existiert dann eine Schar regulärer Somen-<m>M_1</m> mit den natürlichen Gleichungen <xref ref="muehlendyck-1916-eq-a" text="custom">(a)</xref>. Die Somen-<m>M_1</m> dieser Schar sind nicht alle kongruent, sie besitzen aber kongruente Mannigfaltigkeiten begleitender Gewinde. Zwei Somen-<m>M_1</m> <m>\mathfrak{a} = \mathfrak{a}(\vartheta)</m> und <m>\bar{\mathfrak{a}} = \bar{\mathfrak{a}}(\vartheta)</m> der Schar sind dann und nur dann kongruent, wenn man in der ersten Somen-<m>M_1</m> einen natürlichen Parameter <m>\bar{\vartheta} = \pm(\vartheta - \vartheta_0)</m> derart einführen kann, daß erstens die Differentialinvarianten <m>S(\bar{\vartheta})</m>, <m>\frac{1}{\mathfrak{R}^2}(\bar{\vartheta})</m>, <m>\frac{1}{\mathfrak{T}}(\bar{\vartheta})</m> der ersten Somen-<m>M_1</m> mit den zugeordneten Differentialinvarianten <m>S(\vartheta)</m>, <m>\frac{1}{\mathfrak{R}^2}(\vartheta)</m>, <m>\frac{1}{\mathfrak{T}}(\vartheta)</m> der zweiten Somen-<m>M_1</m> übereinstimmen und daß zweitens in der ersten Somen-<m>M_1</m> eine auf den Parameter <m>\bar{\vartheta}</m> bezogene aus Soma und begleitendem Dreikant bestehende Figur existiert, die zu der zugeordneten auf den Parameter <m>\vartheta</m> bezogenen<!-- The second e of "bezogenen" is worn in the print. --> Figur in der zweiten Somen-<m>M_1</m> kongruent ist. Greift man aus der Schar eine Somen-<m>M_1</m> heraus und läßt diese von einem Soma beschreiben, so beschreibt jedes mit dem Soma starr verbundene Soma ebenfalls eine Somen-<m>M_1</m> der Schar, es werden also gleichzeitig <m>\infty^6</m> Somen-<m>M_1</m> beschrieben. Unterwirft man diese <m>\infty^6</m> Somen-<m>M_1</m> allen Bewegungen, so erhält man die ganze Schar der Somen-<m>M_1</m>, die zu den gegebenen natürlichen Gleichungen gehören. Ist <m>\mathfrak{a} = \mathfrak{a}(\vartheta)</m> die Gleichung einer Somen-<m>M_1</m> der Schar, so ist die ganze Schar gegeben durch die Gleichung
+                    <!-- page 415 (PDF 105) -->
+                    <!-- Original: (b), a bold upright letter. -->
+                    <md>
+                        <mrow xml:id="muehlendyck-1916-eq-b">\bar{\mathfrak{a}} = \mathfrak{u}\mathfrak{a}(\vartheta)\mathfrak{v}, \tag{b}</mrow>
+                    </md>
+                    wo <m>\mathfrak{u}</m> und <m>\mathfrak{v}</m> Biquaternionen sind, die den Bedingungen <m>(\mathfrak{u}\mathfrak{u}) = 1</m>, <m>(\mathfrak{v}\mathfrak{v}) = 1</m> genügen; jedem Wertsystem <m>\mathfrak{u}</m>, <m>\mathfrak{v}</m> entspricht eine Somen-<m>M_1</m> der Schar. Sind die in den natürlichen Gleichungen <xref ref="muehlendyck-1916-eq-a" text="custom">(a)</xref> auftretenden Differentialinvarianten <m>S</m>, <m>\mathfrak{S}\frac{1}{\mathfrak{R}^2}</m>, <m>\mathfrak{V}\frac{1}{\mathfrak{R}^2}</m>, <m>\mathfrak{S}\frac{1}{\mathfrak{T}}</m>, <m>\mathfrak{V}\frac{1}{\mathfrak{T}}</m> nicht alle konstant bzw. alle konstant, so enthält die zugehörige Somen-<m>M_1</m>-Schar <m>\infty^{12}</m> bzw. <m>\infty^{11}</m> Somen-<m>M_1</m>; man kann die Schar dieser <m>\infty^{12}</m> bzw. <m>\infty^{11}</m> Somen-<m>M_1</m> so in <m>\infty^6</m> bzw. <m>\infty^5</m> Teilscharen zerlegen, daß jede Teilschar <m>\infty^6</m> kongruente Somen-<m>M_1</m> enthält und daß Somen-<m>M_1</m>, die zu verschiedenen Teilscharen gehören, nicht kongruent sind.
+                </p>
+            </statement>
+        </theorem>
+    </section>
 </chapter>

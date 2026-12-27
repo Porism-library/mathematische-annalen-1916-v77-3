@@ -1,0 +1,39 @@
+entry: weyl-1916
+decisions:
+  - pdf_page: 5
+    pdf_pages: [5, 6, 17, 30, 36]
+    where: "§ 1 'jede ganze Zahl m ≠ 0'; Satz 1; proof of Satz 2; § 3 after (10); § 5 't_h ≠ 0'; § 7 'm ≠ 0' (six occurrences)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "new rule: the old not-equal sign (plus with heavy bar) is read as \\neq wherever + would be meaningless, as in all six places here; the transcription already has \\neq. conventions.md now marks the ≠ rule settled, so later entries need not flag each occurrence."
+  - pdf_page: 27
+    where: "§ 5, footnote ***), 'Die Idee der Riemannschen Fläche (Leipzig 1913)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "At 300 dpi (the zoom maximum) the last digit looks like a worn 3 or an 8. The book appeared in 1913 and a 1916 article cannot cite 1918; the reading does not touch the mathematics, so 1913 stands, with the existing comment recording what the page shows."
+  - pdf_page: 28
+    where: "§ 5, 'Da alle in 𝔜 gelegenen Gitterpunkte folglich ...'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: paragraph
+    note: "The line starts flush left with no indent (the extra space above comes from the sum's limits); joined to the preceding paragraph."
+  - pdf_page: 34
+    where: "§ 6, display after (20): |r_1| + |r_2 + ⋯ + |r_q| ≤ n_t − 1"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints no closing bar after r_2; misprint now kept as printed, with an XML comment."
+  - pdf_page: 35
+    where: "Proof of the Lemma, display '𝔈_n = 𝔄_{n+1} + 𝔄_{n+2} + ⋯ + in inf.'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "Only the abbreviation's full stop is printed; the added comma removed."
+summary: "Three small fixes (a joined paragraph on PDF 28, the misprinted missing bar after r_2 kept as printed on PDF 34, a stray comma removed on PDF 35). The year 1913 (PDF 27) and the six ≠ readings were already right; the ≠ convention is now settled in conventions.md."

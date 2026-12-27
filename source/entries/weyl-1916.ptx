@@ -918,8 +918,6 @@
                 <mrow>x_i = \sum_{k=1}^{q} y_k l_{ki} \qquad (i = 1, 2, \cdots, p)</mrow>
             </md>
             geht, wenn <m>\mathfrak{x} = (x_i)</m> ein auf <m>\mathfrak{Y}</m> gelegener Gitterpunkt ist, durch Auflösung nach <m>y</m> hervor, daß die <m>y_k</m> gebrochene Zahlen mit dem Nenner <m>L</m> sind. Mithin ist <m>L\mathfrak{x}</m> ein Punkt <m>\mathfrak{l}</m>, infolgedessen aber auch (man gehe auf die Definition der Punkte <m>\mathfrak{l}</m> zurück) <m>\mathfrak{x}</m> selbst, und daher müssen gemäß der Auswahl der Punkte <m>\mathfrak{l}_k</m> die Koeffizienten <m>y_k</m> ganze Zahlen gewesen sein.
-        </p>
-        <p>
             Da alle in <m>\mathfrak{Y}</m> gelegenen Gitterpunkte folglich in der Form <m>\sum\limits_{k=1}^{q} y_k\mathfrak{l}_k</m> mittels ganzer <m>y_k</m> dargestellt werden können, findet man durch Fortsetzung des Adaptionsverfahrens, daß man zu den Gitterpunkten <m>\mathfrak{l}_1, \mathfrak{l}_2, \cdots, \mathfrak{l}_q</m> noch <m>r = p - q</m> weitere
             <md>
                 <mrow>\mathfrak{m}_h = (m_{h1}, m_{h2}, \cdots, m_{hp}) \qquad (h = 1, 2, \cdots, r)</mrow>
@@ -1135,7 +1133,8 @@
             </md>
             ist, wenn die Summe über
             <md>
-                <mrow>a_1 t \leq u \leq a_2 t, \qquad |r_1| + |r_2| + \cdots + |r_q| \leq n_t - 1</mrow>
+                <mrow>a_1 t \leq u \leq a_2 t, \qquad |r_1| + |r_2 + \cdots + |r_q| \leq n_t - 1</mrow>
+                <!-- Misprint kept as printed: the page has no closing bar after r_2 (read |r_2|) (PDF 34). -->
             </md>
             erstreckt wird. Wir führen bei festen <m>u; r_1, r_2, \cdots, r_{q-1}</m> zunächst die Summation nach <m>r_q</m> aus und wenden für diese einfache Summe wie früher eine doppelte Abschätzung an, je nachdem <m>r_1 r_2 \cdots r_{q-1} \varphi(u)</m> mod. 1 zwischen <m>-\varepsilon</m> und <m>+\varepsilon</m> liegt oder nicht. Unter Berücksichtigung des Umstandes, daß die Anzahl der Wertsysteme <m>(u; r_1, r_2, \cdots, r_{q-1})</m> von der ersten Eigenschaft asymptotisch <m>2\varepsilon\, m_t n_t^{(q-1)}</m> beträgt, erhalten wir dann auf die gleiche Art wie beim Beweise des <xref ref="weyl-1916-hilfssatz-1" text="custom">Hilfssatzes in § 3</xref> die Limesgleichung <xref ref="weyl-1916-eq-20"/>.
         </p>
@@ -1180,7 +1179,7 @@
                     </md>
                     Bilden wir die Vereinigungsmenge
                     <md>
-                        <mrow>\mathfrak{E}_n = \mathfrak{A}_{n+1} + \mathfrak{A}_{n+2} + \cdots + \text{in inf.},</mrow>
+                        <mrow>\mathfrak{E}_n = \mathfrak{A}_{n+1} + \mathfrak{A}_{n+2} + \cdots + \text{in inf.}</mrow>
                     </md>
                     so sind die Punkte <m>x</m> von <m>\mathfrak{E}_n</m> dadurch charakterisiert, daß für sie wenigstens eine der Ungleichungen
                     <md>

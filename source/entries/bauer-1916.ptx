@@ -67,7 +67,7 @@
             </md>
             wo <m>\mathfrak{P}_i</m> verschiedene Primideale <m>f^{\text{ten}}</m> Grades sind. Zu jedem Faktor <m>\mathfrak{P}_i</m> gehört eine Untergruppe <m>\mathfrak{H}_i</m> der Gruppe <m>\mathfrak{G}</m> des Körpers, deren Elemente <m>\mathfrak{P}_i</m> invariant lassen (Zerlegungsgruppe nach Hilbert). Die Gruppen <m>\mathfrak{H}_i</m> sind zyklische Gruppen, welche zueinander in bezug auf <m>\mathfrak{G}</m> konjugiert sind. Umgekehrt gehören zu jeder zyklischen Untergruppe <m>f^{\text{ter}}</m> Ordnung <m>\mathfrak{H}</m> von <m>\mathfrak{G}</m> unendlich viele rationale Primzahlen <m>p</m> (deren <q>Dichtigkeit</q> nach Frobenius <m>\neq 0</m> ist), welche einen Primfaktor <m>\mathfrak{P}</m> <m>f^{\text{ten}}</m> Grades besitzen, dessen Zerlegungsgruppe die Gruppe <m>\mathfrak{H}</m> bildet. Wenn der Körper <m>K</m> als Unterkörper von <m>G</m> zur Untergruppe <m>\mathfrak{K}</m> gehört, wenn ferner die Zerlegungsgruppe eines bestimmten (jedoch beliebigen) Faktors <m>\mathfrak{P}</m> durch <m>\mathfrak{H}</m> bezeichnet wird, so bekommt man nach der Dedekindschen Regel die Zerfällung von <m>p</m> im Körper <m>K</m> auf folgende Weise.
         </p>
-        <p>
+        <p xml:id="bauer-1916-p-mengen">
             Man bilde die symbolische Gruppenzerlegung:
             <md>
                 <mrow>\mathfrak{G} = \mathfrak{H} R_1 \mathfrak{K} + \mathfrak{H} R_2 \mathfrak{K} + \cdots</mrow>
@@ -86,10 +86,7 @@
             <md>
                 <mrow>f_i = \frac{f}{d_i}</mrow>
             </md>
-            ausfallen.
-        </p>
-        <p xml:id="bauer-1916-p-mengen">
-            Aus dieser Regel ersieht man, daß im Körper <m>K</m> <mdash/> mit einer endlichen Anzahl von Ausnahmen <mdash/> 1) die Menge <m>A</m> aus denjenigen rationalen Primzahlen <m>p</m> besteht, welche in <m>G</m> einen Primzahlfaktor besitzen, dessen Zerlegungsgruppe <m>\mathfrak{H}</m> ein Teiler der sämtlichen Gruppen
+            ausfallen. Aus dieser Regel ersieht man, daß im Körper <m>K</m> <mdash/> mit einer endlichen Anzahl von Ausnahmen <mdash/> 1) die Menge <m>A</m> aus denjenigen rationalen Primzahlen <m>p</m> besteht, welche in <m>G</m> einen Primzahlfaktor besitzen, dessen Zerlegungsgruppe <m>\mathfrak{H}</m> ein Teiler der sämtlichen Gruppen
             <!-- Original: (3) -->
             <md>
                 <mrow xml:id="bauer-1916-eq-3" number="yes">G \mathfrak{K} G^{-1}</mrow>

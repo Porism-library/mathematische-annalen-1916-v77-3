@@ -1,0 +1,10 @@
+entry: sz-nagy-1916
+decisions:
+  - pdf_page: 109
+    where: "§ 1, sentence after display (2): 'stellen die 2p + 2 = 2m - 2 Verzweigungsgeraden dar.'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoomed at 300 dpi, the page clearly prints 'Verzweignngsgeraden', with a whole n (a turned or broken u). The transcription had quietly corrected it. It is now kept as printed with a comment, the same way 'Zng' on PDF 110 is kept."
+summary: "There was one finding: a misprint on PDF 109 that had been quietly corrected. It is now kept as printed with a comment, as with 'Zng' on PDF 110. Nothing else was reported or found."

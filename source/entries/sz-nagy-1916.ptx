@@ -1,8 +1,535 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="sz-nagy-1916" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über die reellen Züge algebraischer ebener und Raum-Kurven</title>
+    <!-- Byline as printed: "Von Julius v. Sz. Nagy in Kolozsvár (Ungarn)." -->
     <author>Julius v. Sz. Nagy</author>
-    <p>
-        Not yet transcribed (printed pages 416-429).
-    </p>
+
+    <!-- page 416 (PDF 106) -->
+    <introduction>
+        <!-- The footnote *) is printed on the article's title; PreTeXt allows no footnote in a title, so it hangs on the first words of the text. -->
+        <p>
+            Wir nennen<!-- Original: footnote *) on the title, PDF 106 --><fn xml:id="sz-nagy-1916-fn-title">Diese Abhandlung wurde am 15. Februar 1915 vor der dritten Klasse der ungarischen Akademie der Wissenschaften vorgelegt.</fn> nach Ch. A. Scott<!-- Original: footnote **), PDF 106 --><fn xml:id="sz-nagy-1916-fn-scott"><q><articletitle>On the Circuits of plane Curves</articletitle></q>, <pubtitle>Transactions of the Amer. Math. Society</pubtitle> 3 (1902), S. 388<ndash/>398.<!-- XREF: outside the book --></fn> <em>Index</em> einer ebenen algebraischen Kurve oder eines Zuges die kleinste Anzahl von reellen Punkten, in denen die Kurve bzw. der Zug von einer reellen Geraden getroffen werden kann. Dementsprechend verstehen wir unter dem Index einer algebraischen Raumkurve oder eines Zuges der Raumkurve die kleinste Anzahl von reellen Punkten, in denen eine reelle Ebene die Kurve oder den Zug schneidet.
+        </p>
+        <p>
+            Zwei Verfasser haben bisher die möglichen Verbindungen zwischen Ordnung, Index und Geschlecht einer algebraischen Kurve untersucht: Ch. A. Scott<!-- Original: footnote ***), PDF 106 --><fn xml:id="sz-nagy-1916-fn-aao">A. a. O.</fn> und P. Field<!-- Original: footnote †), PDF 106 --><fn xml:id="sz-nagy-1916-fn-field"><q><articletitle>On the Circuits of a plane Curve</articletitle></q> I. Mitteilung: <pubtitle>Math. Ann.</pubtitle> 67, S. 126<ndash/>129, II. Mitteilung: <pubtitle>Math. Ann.</pubtitle> 69, S. 218<ndash/>222.<!-- XREF: outside the book (Math. Ann. 67 and 69) --></fn>, beide aber nur im Falle ebener algebraischer Kurven.
+        </p>
+        <p>
+            Ch. A. Scott zeigt, daß für jede Ordnung <m>n</m> solche Kurven vom Geschlechte Null oder Eins existieren, die einen Zug vom Index <m>n - 2</m> haben. Bei Kurven vom Geschlechte Eins kann außerdem noch ein einfaches Oval (vom Index Null) auftreten.
+        </p>
+        <p>
+            Ch. A. Scott beweist auch eine Verallgemeinerung dieses Satzes, die wir so ausdrücken können: für jede Ordnung <m>n</m> existieren algebraische Kurven vom Geschlechte <m>p</m>, die einen Zug vom Index <m>n - 2\left[\frac{p+6}{4}\right]</m> haben, wo die eckige Klammer die größte ganze Zahl bedeutet, die in <m>\frac{p+6}{4}</m> enthalten ist.
+        </p>
+        <!-- page 417 (PDF 107) -->
+        <p>
+            Ch. A. Scott beweist ihre Sätze mit Hilfe Cremonascher Transformationen der Ebene. Die Kurven, welche die gewünschten Typen darstellen, sind trigonale Kurven, d. h. sie haben eine lineare Schar <m>g_3^1</m>.
+        </p>
+        <p>
+            <!-- "kleine": the l is broken in the print and shows as "kieine", PDF 107. -->
+            P. Field wendet in beiden Mitteilungen seiner Arbeit die kleine Variation der Kurvenkonstanten an. Er beweist in der ersten Mitteilung, daß es für jede Ordnung <m>n</m> algebraische Kurven ohne Singularität gibt, die aus einem Zuge vom Index <m>n - 4</m> gebildet wird. In der zweiten Mitteilung ist der folgende Satz ausgesprochen: für jede Ordnung <m>n</m> existieren solche Kurven vom Geschlecht <m>p</m> (<m>1 \leq p \leq n - 2</m>), die aus Zügen von der Indizessumme <m>n - 2</m> zusammengesetzt sind. Zu ihnen kann noch ein einfaches Oval hinzutreten.
+        </p>
+        <p>
+            Dieser letzte Satz ist aber in der Arbeit von P. Field nicht in seiner Allgemeinheit, sondern nur in speziellen Fällen bewiesen. Die Beweisführung für den allgemeinen Fall ist nur angedeutet. Die Kurven, durch die P. Field die gewünschten Typen darstellt, sind hyperelliptisch.
+        </p>
+        <p>
+            In dieser Abhandlung beweisen wir einige Sätze über die reellen Züge und ihre algebraische Darstellung der ebenen algebraischen Kurven <m>m^{\text{ter}}</m> Ordnung mit einem <m>(m-2)</m>-fachen Punkte. Auf Grund der erhaltenen Sätze werden wir durch Cremonasche Transformationen für die Indizes algebraischer ebener und Raum-Kurven die folgenden Hauptsätze beweisen:
+        </p>
+        <!-- Original: unnumbered theorem, statement in italics with no heading. -->
+        <theorem xml:id="sz-nagy-1916-thm-haupt-1">
+            <statement>
+                <!-- The closing parenthesis "(entweder, weil ... existiert)." is set upright in the original. -->
+                <p>
+                    Für jede Ordnung <m>n</m> existieren solche ebene algebraische Kurven vom Geschlechte <m>p</m> (<m>0 \leq p \leq n - 2</m>), die aus <m>p + 1</m> Zügen von den Indizes <m>i_1, i_2, \cdots, i_{p+1}</m> zusammengesetzt sind, wo die Indizes beliebige nur der Gleichung
+                    <md>
+                        <mrow>i_1 + i_2 + \cdots + i_{p+1} = n - 2</mrow>
+                    </md>
+                    genügende, ganze positive Zahlen sind, unter denen ein Index auch Null sein kann (entweder, weil der entsprechende Zug ein einfaches Oval ist, oder, weil er überhaupt nicht existiert).
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: unnumbered theorem, statement in italics with no heading. -->
+        <theorem xml:id="sz-nagy-1916-thm-haupt-2">
+            <statement>
+                <p>
+                    Es gibt für jede Ordnung <m>n</m> solche algebraische Kurven vom Geschlechte <m>p</m> (<m>0 \leq p \leq n - 3</m>), die aus <m>p + 1</m> Zügen von den Indizes <m>i_1, i_2, \cdots, i_{p+1}</m> zusammengesetzt sind, wo die Indizes beliebige nur der Gleichung
+                    <md>
+                        <mrow>i_1 + i_2 + \cdots + i_{p+1} = n - 2</mrow>
+                    </md>
+                    genügende, ganze positive Zahlen bedeuten können.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Verstehen wir unter <em>Ordnung</em> eines Zuges von einer ebenen bzw. Raum-Kurve die größte Anzahl von reellen Punkten, in denen er von einer reellen Geraden bzw. von einer reellen Ebene getroffen werden kann, so können wir auch den folgenden Satz aussprechen.
+        </p>
+        <!-- Original: unnumbered theorem, statement in italics with no heading. -->
+        <theorem xml:id="sz-nagy-1916-thm-ordnung">
+            <statement>
+                <p>
+                    Die Ordnung eines beliebigen Zuges einer algebraischen ebenen und Raum-Kurve <m>n^{\text{ter}}</m> Ordnung vom Index <m>n - 2</m> ist um Zwei größer als sein Index.
+                </p>
+            </statement>
+        </theorem>
+    </introduction>
+
+    <!-- page 418 (PDF 108) -->
+    <!-- Original: § 1. -->
+    <section xml:id="sz-nagy-1916-sec-1">
+        <title/>
+        <p>
+            Es sei <m>C_m^{(m-2)}</m> eine reelle ebene algebraische Kurve <m>m^{\text{ter}}</m> Ordnung, welche einen <m>(m-2)</m>-fachen Punkt und außerdem höchstens einfache Doppelpunkte hat. Wir werden den <m>(m-2)</m>-fachen Punkt kurz mit <m>O</m> bezeichnen und die Tangenten, welche aus <m>O</m> an die Kurve gezogen werden (und außer in <m>O</m> und in den Berührungspunkten die Kurve nicht treffen), <em>Verzweigungsgeraden</em> und die Geraden, welche den Punkt <m>O</m> mit den Doppelpunkten verbinden, <em>Doppelpunktsgeraden</em> nennen.
+        </p>
+        <p>
+            Wenn die hyperelliptische Kurve <m>C_m^{(m-2)}</m> das Geschlecht <m>p</m> hat, so ist die Anzahl der Verzweigungsgeraden <m>2p + 2</m>.
+        </p>
+        <p>
+            Wir wollen zuerst besonders solche Kurven <m>\overline{C}_m^{(m-2)}</m> untersuchen, deren einzige Punktsingularität ein <m>(m-2)</m>-facher Punkt mit <m>m - 2</m> verschiedenen Tangenten ist.
+        </p>
+        <p>
+            Weil eine durch <m>O</m> hindurchgehende Gerade die Kurve <m>C_m^{(m-2)}</m> (außer in <m>O</m>) höchstens in zwei reellen Punkten schneidet, kann ein Zug der Kurve über eine Verzweigungsgerade nicht hinübergreifen. Daraus folgt, daß zwischen zwei benachbarten Verzweigungsgeraden nur ein Zug liegen kann. Der Zug reicht nur dann in den Raum des Scheitelwinkels der Verzweigungsgeraden hinüber, wenn <m>O</m> auf dem Zuge liegt.
+        </p>
+        <p>
+            Die Anzahl der Verzweigungsgeraden, die einen Zug berühren, ist immer gerade. Zum Beweise lassen wir eine Gerade, welche durch <m>O</m> hindurchgeht, um <m>O</m> den Winkel <m>\pi</m> schreiben. Während der Drehung dieser Gerade verändert sich die Zahl ihrer reellen Schnittpunkte mit dem Kurvenzuge nur dann, wenn die Gerade durch eine Verzweigungsgerade hindurchgeht. Die Veränderung besteht in Verschwinden oder Auftreten von zwei reellen Schnittpunkten. Weil die Zahl der reellen Schnittpunkte nach einer Halbdrehung unverändert bleibt, muß die Anzahl der Verzweigungsgeraden, die den Zug berühren, gerade sein.<!-- Original: footnote *), PDF 108 --><fn xml:id="sz-nagy-1916-fn-kurven">Diese Beweisführung können wir zum Beweis eines allgemeinen Satzes anwenden. Vgl. meine ungarische Abhandlung <q><articletitle>Über Kurven vierter Ordnung vom Geschlecht Zwei</articletitle></q>, <pubtitle>Mathematikai és Physikai Lapok</pubtitle>, Budapest 1915.<!-- XREF: outside the book --></fn>
+        </p>
+        <p>
+            Auf Grund dessen gilt der folgende Satz: die Anzahl der reellen Verzweigungsgeraden, welche einen Zug berühren, ist Zwei oder Null. Es gibt keine reelle Verzweigungsgerade, die den Zug berührt, wenn jede durch <m>O</m> hindurchgehende Gerade den Zug außer in <m>O</m> wenigstens in einem reellen Punkte schneidet, hingegen gibt es zwei reelle den Zug berührende Verzweigungsgeraden, wenn eine Gerade existiert, die den Zug außer in <m>m - 2</m> nach <m>O</m> hinfallenden Punkten in keinem reellen Punkte schneidet.
+        </p>
+        <p>
+            Aus dem Obigen folgt, daß eine reelle Kurve <m>C_m^{(m-2)}</m> im Falle, daß alle <m>2p + 2</m> Verzweigungsgeraden reell sind, <m>p + 1</m> verschiedene Züge,
+            <!-- page 419 (PDF 109) -->
+            also die höchste Anzahl von Zügen, besitzt. Dieser Satz gilt auch in seiner Umkehrung, d. h.: wenn alle Züge einer Kurve <m>C_m^{(m-1)}</m><!-- "(m - 1)" as printed here, where the article elsewhere writes (m - 2), PDF 109. --> vom Geschlecht <m>p (>1)</m> reell sind, sind auch alle Verzweigungsgeraden reell.
+        </p>
+        <p>
+            Eine durch <m>O</m> hindurchgehende Gerade kann nämlich außer in <m>O</m> höchstens zwei von <m>p + 1</m> Zügen schneiden. Nachdem sie die übrigen Züge nicht schneidet, können wir an diese Züge reelle berührende Verzweigungsgeraden ziehen. Eine dieser berührenden Verzweigungsgeraden schneidet die zuerst betrachteten zwei Züge höchstens in <m>O</m>, also haben auch diese beiden Züge reelle berührende Verzweigungsgeraden.
+        </p>
+        <p>
+            Allgemeiner:
+        </p>
+        <!-- Original: unnumbered theorem, statement in italics with no heading, run into the paragraph after "Allgemeiner:". -->
+        <theorem xml:id="sz-nagy-1916-thm-verzweigung">
+            <statement>
+                <p>
+                    wenn eine Kurve <m>C_m^{(m-2)}</m> <m>2h</m> reelle Verzweigungsgeraden (<m>h > 0</m>) hat, so ist die Anzahl ihrer reellen Züge <m>h</m>; und umgekehrt: wenn die Anzahl der Züge von einer Kurve <m>C_m^{(m-2)}</m> <m>h (>2)</m> ist, so ist die Anzahl der reellen Verzweigungsgeraden <m>2h</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Der Punkt <m>O</m> kann in bezug auf die Züge einer Kurve <m>\overline{C}_m^{(m-2)}</m> (mit <m>m - 2</m> voneinander verschiedenen Tangenten von <m>O</m>) dreierlei Lagen besitzen: er liegt nicht auf dem Zuge, er ist ein einfacher Punkt des Zuges, und er ist ein Doppelpunkt des Zuges. Im ersten und letzten Falle ist der Zug paar, im zweiten Falle unpaar.
+        </p>
+        <p>
+            Wir gehen nun zur algebraischen Darstellung einer Kurve <m>\overline{C}_m^{(m-2)}</m> über.
+        </p>
+        <p>
+            Die Gleichung
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="sz-nagy-1916-eq-1" number="yes">U_{m-2}(x, y) \cdot z^2 + U_m(x, y) = 0,</mrow>
+            </md>
+            wo <m>U_{m-2}(x, y)</m> und <m>U_m(x, y)</m> ganze homogene Funktionen <m>(m-2)^{\text{ten}}</m> bzw. <m>m^{\text{ten}}</m> Grades von <m>x</m> und <m>y</m> sind, die keinen mehrfachen linearen Faktor und keinen gemeinsamen Teiler haben, stellt in homogenen <m>(x, y, z)</m> Koordinaten eine Kurve <m>\overline{C}_m^{(m-2)}</m> dar.
+        </p>
+        <p>
+            Die linearen Faktoren der Gleichung
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="sz-nagy-1916-eq-2" number="yes">U_{m-2}(x, y) \cdot U_m(x, y) = 0</mrow>
+            </md>
+            stellen die <m>2p + 2 = 2m - 2</m> Verzweignngsgeraden<!-- "Verzweignngsgeraden" as printed (a turned or broken u, read: Verzweigungsgeraden), PDF 109. --> dar. <m>U_{m-2}(x, y) = 0</m> ist die Gleichung der <m>m - 2</m> Tangenten des <m>(m-2)</m>-fachen Punktes <m>O = (0, 0, 1)</m>. Also sind diese Tangenten Inflexionstangenten. Die Berührungspunkte mit den übrigen (durch die Gleichung <m>U_m(x, y) = 0</m> dargestellten) <m>m</m> Verzweigungsgeraden liegen auf der Achse <m>z = 0</m>.
+        </p>
+        <p>
+            Wenn die Gleichung <xref ref="sz-nagy-1916-eq-2"/> <m>2h</m> reelle lineare Faktoren hat, so hat die Kurve <m>\overline{C}_m^{(m-2)}</m> <m>h</m> Züge, wenn alle linearen Faktoren von <xref ref="sz-nagy-1916-eq-2"/> reell sind, so hat die Kurve <m>p + 1 = m - 1</m> Züge.
+        </p>
+        <p>
+            Aus der gegenseitigen Lage der Verzweigungsgeraden von <m>U_{m-2} = 0</m> und <m>U_m = 0</m> können wir ersehen, ob ein Zug paar oder unpaar ist. Ein Zug, dessen beide berührende Verzweigungsgeraden den Geraden von <m>U_{m-2} = 0</m>, oder den Geraden von <m>U_m = 0</m> angehören, ist paar. Im ersten Falle ist <m>O</m> ein Doppelpunkt des Zuges, im zweiten Falle ist <m>O</m> kein Punkt
+            <!-- page 420 (PDF 110) -->
+            des Zuges. In beiden Fällen schneidet also jede durch <m>O</m> hindurchgehende Gerade den Zug in einer geraden Anzahl von Punkten, d. h. der Zug ist paar. Wenn nur eine berührende Verzweigungsgerade des Zuges den Geraden von <m>U_{m-2} = 0</m> angehört, so ist <m>O</m> für den Zug ein einfacher Punkt und deshalb schneiden die durch <m>O</m> hindurchgehenden Geraden den Zug in 1 oder 3 Punkten (mit <m>O</m> einbegriffen), also der Zug ist unpaar<!-- No full stop printed after "unpaar", PDF 110. -->
+        </p>
+        <p>
+            Daraus folgt: wenn <m>o_1</m>, <m>o_2</m>, <m>o_3</m> drei nacheinander folgende reelle Verzweigungsgeraden sind, unter denen <m>o_2</m> den Geraden von <m>U_{m-2} = 0</m>, <m>o_1</m> und <m>o_3</m> den Geraden von <m>U_m = 0</m> angehören, oder eben umgekehrt, so berühren entweder die Verzweigungsgeraden <m>o_1</m> und <m>o_2</m>, oder die Verzweigungsgeraden <m>o_2</m> und <m>o_3</m> einen unpaaren Zug.
+        </p>
+        <p>
+            Wenn die <m>m - 2</m> reellen Verzweigungsgeraden von <m>U_{m-2} = 0</m> von <m>m - 2</m> reellen Verzweigungsgeraden von <m>U_m = 0</m> getrennt werden, so hat die Kurve <m>\overline{C}_m^{(m-2)}</m> <m>m - 2</m> unpaare Züge. Außerdem kann sie noch ein einfaches Oval haben, das <m>O</m> nicht enthält, wenn auch die zwei letzten Geraden von <m>U_m = 0</m> reell sind. Hingegen hat sie keinen anderen Zng<!-- "Zng" as printed (a turned u), PDF 110. -->, wenn diese zwei Geraden imaginär sind.
+        </p>
+        <p>
+            Weil jede reelle Gerade jeden unpaaren Zug wenigstens in einem Punkte trifft, schneidet jede reelle Gerade die so dargestellte Kurve <m>\overline{C}_m^{(m-2)}</m> in wenigstens <m>m - 2</m> Punkten. Diese Kurve <m>\overline{C}_m^{(m-2)}</m> hat also den Index <m>m - 2</m> und ist aus <m>m - 2</m> Zügen vom Index 1 zusammengesetzt, zu denen noch ein einfaches Oval hinzutreten kann.
+        </p>
+        <p>
+            Wir können leicht solche Kurven <m>\overline{C}_m^{(m-2)}</m> darstellen, deren Züge alle paar sind. In diesem Falle muß <m>m</m> gerade sein. Wir wollen z. B. <m>U_{m-2}</m> und <m>U_m</m> so wählen, daß die <m>\frac{m-2}{2}</m>, aus benachbarten reellen Verzweigungsgeraden bestehenden Geradenpaare von <m>U_{m-2} = 0</m> durch <m>\frac{m-2}{2}</m> ebenso aus benachbarten reellen Geraden bestehende Geradenpaare von <m>U_m = 0</m> getrennt werden. Damit <m>\overline{C}_m^{(m-2)}</m> die erwähnte Eigenschaft habe, ist nur noch nötig, daß ein Geradenpaar von <m>U_{m-2} = 0</m> die Tangenten eines Zuges sei. Wenn dies nicht der Fall ist, so hat jeder Zug, der eine berührende Verzweigungsgerade von <m>U_{m-2} = 0</m> hat, die andere berührende Verzweigungsgerade von <m>U_m = 0</m>.
+        </p>
+        <p>
+            Wenn wir <m>U_{m-2}</m> und <m>U_m</m> so gewählt haben, daß ihre reellen Geradenpaare die erwähnte Lage haben, so stellt eine von den Gleichungen
+            <md>
+                <mrow>U_{m-2}(x, y) \cdot z^2 + U_m(x, y) = 0, \quad U_{m-2}(x, y) \cdot z^2 - U_m(x, y) = 0</mrow>
+            </md>
+            eine Kurve <m>\overline{C}_m^{(m-2)}</m>, die <m>p = m - 2</m> paare Züge hat, dar, während die andere die Gleichung einer Kurve <m>\overline{C}_m^{(m-2)}</m> mit <m>p</m> unpaaren Zügen ist. Außer diesen Zügen tritt noch ein paarer Zug auf, wenn die letzten zwei Verzweigungsgeraden von <m>U_m = 0</m> auch reell sind, in anderem Falle aber nicht<!-- No full stop printed after "nicht", PDF 110. -->
+        </p>
+        <!-- page 421 (PDF 111) -->
+        <p>
+            Durch ähnlichen Gedankengang können wir sehr verschiedene <m>\overline{C}_m^{(m-2)}</m> Kurven darstellen, bei denen die Anzahl und die Anordnung der paaren und unpaaren Züge sehr mannigfaltig ist.
+        </p>
+        <p>
+            Die Gleichung von der Form <xref ref="sz-nagy-1916-eq-1"/> kann auch solche <m>C_m^{(m-2)}</m> Kurven darstellen, bei denen die Tangenten des Punktes <m>O</m> nicht alle verschieden sind und noch einfache Doppelpunkte außer <m>O</m> auftreten. So stellt die Gleichung
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="sz-nagy-1916-eq-3" number="yes">U_{m-2-2d_1}(x, y) \cdot V_{d_1}^2(x, y) \cdot z^2 + U_{m-2d_2}(x, y) \cdot V_{d_2}^2(x, y) = 0</mrow>
+            </md>
+            eine Kurve <m>C_m^{(m-2)}</m> vom Geschlechte <m>p = m - 2 - (d_1 + d_2) = m - 2 - d</m> dar. In der Gleichung sollen <m>U_{m-2-2d_1}</m>, <m>U_{m-2d_2}</m>, <m>V_{d_1}</m> und <m>V_{d_2}</m> ganze homogene Funktionen von <m>x</m> und <m>y</m> vom Grade <m>m - 2 - 2d_1</m>, <m>m - 2d_2</m>, <m>d_1</m> bzw. <m>d_2</m> und die durch sie dargestellten Geraden alle voneinander und von den übrigen verschieden sein.
+        </p>
+        <p>
+            Jetzt spielen die Geraden von <m>U_{m-2-2d_1} = 0</m> und <m>U_{m-2d_2} = 0</m> die Rollen, welche die Geraden von <m>U_{m-2} = 0</m> und <m>U_m = 0</m> im Falle
+            <md>
+                <mrow>d = d_1 + d_2 = 0</mrow>
+            </md>
+            gespielt haben. Die linearen Faktoren der Gleichung
+            <!-- Original: (4) -->
+            <md>
+                <mrow xml:id="sz-nagy-1916-eq-4" number="yes">U_{m-2-2d_1}(x, y) \cdot U_{m-2d_2}(x, y) = 0</mrow>
+            </md>
+            stellen die Gleichungen der Verzweigungsgeraden dar. Die linearen Faktoren von <m>U_{m-2-2d_1} = 0</m> sind die Gleichungen der in <m>O</m> berührenden Verzweigungsgeraden. Die Berührungspunkte der von <m>U_{m-2d_2}</m> dargestellten Verzweigungsgeraden liegen auf der Achse <m>z = 0</m>.
+        </p>
+        <p>
+            Wenn <m>V_{d_1}</m> nicht konstant ist, so gibt es unter den durch <m>O</m> hindurchgehenden unpaaren oder paaren Zügen auch solche, die in <m>O</m> höhere Singularität haben. Wir können uns von ihrer Entstehung einen Begriff verschaffen, wenn wir das Quadrat eines linearen Faktors von <m>V_{d_1}^2(x, y)</m> als Grenze von zwei zueinander sehr nahe liegenden Verzweigungsgeraden von <m>U_{m-2} = 0</m> betrachten. Die höhere Singularität entsteht also in <m>O</m> derart, daß wir eine Verzweigungsgerade von <m>U_{m-2} = 0</m> eines Zuges in eine benachbarte Verzweigungsgerade des nächstliegenden Zuges fallen lassen, die zweite Verzweigungsgerade des zweiten Zuges mit der nächstliegenden Verzweigungsgeraden des dritten Zuges zusammenfallen lassen, usw., vorausgesetzt, daß alle diese Verzweigungsgeraden zu den Strahlen von <m>U_{m-2} = 0</m> gehören. So erhalten wir einen einzigen Zug statt <m>2, 3, \ldots</m> Zügen. Wir wollen nun diesen Zug so auffassen, daß er in <m>O</m> außer seinem ursprünglichen einfachen oder Doppelpunkte noch <m>1, 2, \ldots</m> Doppelpunkte hat. Dementsprechend wollen wir die Geraden von <m>V_{d_1} = 0</m> auch als Doppelpunktsgeraden betrachten, die aus <m>O</m> zu den nach <m>O</m> fallenden Doppelpunkten gehen.
+        </p>
+        <!-- page 422 (PDF 112) -->
+        <p>
+            Die Gleichung <m>V_{d_2} = 0</m> ist die Gleichung der Doppelpunktsgeraden, die aus <m>O</m> zu den außer <m>O</m> liegenden Doppelpunkten gehen. Diese Doppelpunkte liegen auf der Achse <m>z = 0</m>.
+        </p>
+        <p>
+            Die Gleichung
+            <!-- Original: (5) -->
+            <md>
+                <mrow xml:id="sz-nagy-1916-eq-5" number="yes">V_{d_1}(x, y) \cdot V_{d_2}(x, y) = 0</mrow>
+            </md>
+            stellt die sämtlichen Doppelpunktsgeraden dar.
+        </p>
+        <p>
+            Wir können die Überlegungen, die wir bei einer Kurve <m>\overline{C}_m^{(m-2)}</m> gemacht haben, ohne Veränderung oder durch eine kleine Veränderung auch auf eine Kurve <xref ref="sz-nagy-1916-eq-3"/> anwenden. Durch die geeignete Wahl der Verzweigungsgeraden <xref ref="sz-nagy-1916-eq-4"/> können wir z. B. auch durch die Gleichung <xref ref="sz-nagy-1916-eq-3"/> eine Kurve <m>C_m^{(m-2)}</m> darstellen, die <m>p</m> paare oder <m>p</m> unpaare Züge hat, zu denen noch ein Zug hinzutritt, wenn er unpaar sein muß, oder hinzutreten kann, wenn er paar sein kann; usw.
+        </p>
+        <p>
+            Die <m>d</m> Doppelpunkte können auf den Zügen der Kurve <m>C_m^{(m-2)}</m> in verschiedener Art liegen. Wir können einen Zug darstellen, auf dem <m>d' \leq d</m> reelle Doppelpunkte liegen. In diesem Falle müssen wir die der Gleichung <xref ref="sz-nagy-1916-eq-5"/> entsprechenden Doppelpunktsgeraden so wählen, daß die <m>d'</m> Doppelpunktsgeraden zwischen zwei sich berührende Verzweigungsgeraden eines Zuges fallen.
+        </p>
+        <p>
+            In ähnlicher Weise können wir solche <m>C_m^{(m-2)}</m> Kurven darstellen, die auf einem Zuge <m>d_1</m>, auf einem zweiten <m>d_2</m>, auf einem dritten <m>d_3</m>, usw. reelle Doppelpunkte haben, wo
+            <md>
+                <mrow>d_1 + d_2 + d_3 + \cdots \leq d</mrow>
+            </md>
+            ist.
+        </p>
+        <p>
+            Wir nennen der Kürze halber den kleinsten paaren oder unpaaren Teil eines Zuges von einer Kurve <m>C_m^{(m-2)}</m>, der durch jede reelle Gerade außer in <m>O</m> noch in zwei oder null Punkten geschnitten wird, einen <em>paaren</em> bzw. <em>unpaaren Zweig</em> des Zuges. Von diesen Zweigen können wir uns leicht eine klare Vorstellung verschaffen, wenn wir die zusammenfallenden Geradenpaare von <m>V_{d_1}^2 \cdot V_{d_2}^2 = 0</m> als Grenzgeraden von zwei voneinander wenig verschiedenen Verzweigungsgeraden betrachten. So entspricht ein paarer oder unpaarer Zweig einer Kurve <m>C_m^{(m-2)}</m> einem paaren bzw. unpaaren Zuge einer Kurve <m>\overline{C}_m^{(m-2)}</m> ohne Doppelpunkte.
+        </p>
+        <p>
+            Wenn die Verzweigungsgeraden eines Zuges <m>o_1</m> und <m>o_2</m> sind und wenn die Doppelpunktsgeraden, die aus <m>O</m> zu den auf dem Zuge liegenden Doppelpunkten gehen, von <m>o_1</m> nach <m>o_2</m> der Reihe nach <m>\delta_1, \delta_2, \cdots, \delta_{d'}</m> (<m>d' \leq d</m>) sind, so ist der Zug aus so viel paaren Zweigen zusammengesetzt, wie vielmal zwei solche Geraden in der Reihe
+            <md>
+                <mrow>o_1, \delta_1, \delta_2, \cdots, \delta_{d'}, o_2</mrow>
+            </md>
+            folgen, die beide den Geraden von <m>U_{m-2-2d_1} \cdot V_{d_1} = 0</m> oder beide den Geraden
+            <!-- page 423 (PDF 113) -->
+            von <m>U_{m-2d_2} \cdot V_{d_2} = 0</m> angehören. Der Zug hat außerdem so viele unpaare Zweige, wie vielmal zwei solche Geraden in der Reihe nacheinander folgen, deren eine den Geraden von <m>U_{m-2-2d_1} \cdot V_{d_1} = 0</m>, die andere aber den Geraden von <m>U_{m-2d_2} \cdot V_{d_2} = 0</m> angehört. Die Anzahl der unpaaren Zweige eines paaren Zuges ist immer gerade.
+        </p>
+        <p>
+            Nach dem Obigen können wir den folgenden Satz aussprechen:
+        </p>
+        <!-- Original: unnumbered theorem, statement in italics with no heading, run into the paragraph after "aussprechen:". The parentheses "(mit einem (m - 2)-fachen Punkte)" and "(Statt eines ... auftreten.)" are set upright. -->
+        <theorem xml:id="sz-nagy-1916-thm-zweige">
+            <statement>
+                <p>
+                    für jede gerade Ordnung <m>m</m> existieren solche reelle ebene algebraische Kurven <m>C_m^{(m-2)}</m> vom Geschlechte <m>p = m - 2 - d</m> (mit einem <m>(m-2)</m>-fachen Punkte), deren erster Zug aus <m>d_1 + 1</m>, deren zweiter Zug aus <m>d_2 + 1</m>, deren letzter Zug aus <m>d_{p+1} + 1</m> paaren Zweigen zusammengesetzt ist. (Statt eines einzigen paaren Zweigpaares kann vielleicht ein Paar unpaarer Zweige auftreten.) Die Zahlen <m>d_i</m> sind ganz beliebige, nur der Gleichung
+                    <md>
+                        <mrow>d_1 + d_2 + \cdots + d_{p+1} = d</mrow>
+                    </md>
+                    genügende nicht negative ganze Zahlen.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Der Satz bleibt auch dann gültig, wenn, im Falle <m>d_{p+1} = 0</m>, der letzte Zug fehlt.
+        </p>
+        <p>
+            Auf Grund der vorigen Untersuchungen könnten wir leicht viel allgemeinere Sätze für Kurven <m>C_m^{(m-2)}</m> aussprechen, für welche Kurven die Anzahl der reellen Doppelpunkte, die Anordnung der paaren und unpaaren Züge und die Anordnung ihrer paaren und unpaaren Zweige sehr verschieden sein können.
+        </p>
+        <p>
+            Es wird aber in den folgenden Paragraphen nur über solche Kurven <m>C_m^{(m-2)}</m> gehandelt, welche die im letzten Satze erwähnten Eigenschaften haben.
+        </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="sz-nagy-1916-sec-2">
+        <title/>
+        <p>
+            In diesem Paragraphen wollen wir auf Grund der vorigen Auseinandersetzungen einige mögliche Relationen zwischen Ordnung, Geschlecht und Index einer reellen ebenen algebraischen Kurve und ihrer Züge zeigen.
+        </p>
+        <p>
+            Diese Zusammenhänge beweisen wir so, daß wir eine Kurve <m>C_m^{(m-2)}</m> durch eine Jonquièressche Transformation in eine geeignete andere Kurve übergehen lassen. Die Jonquièressche Transformation ist, wie bekannt, eine Cremonasche Transformation <m>q^{\text{ter}}</m> Ordnung, die einen <m>(q-1)</m>-fachen Fundamentalpunkt und <m>2(q-1)</m> einfache Fundamentalpunkte hat.
+        </p>
+        <p>
+            Im folgenden werden wir eine Jonquièressche Transformation <m>(m-1)^{\text{ter}}</m> Ordnung anwenden. Dies Transformation können wir aber, wie wir am Ende dieses Paragraphen zeigen werden, durch eine von niedrigerer Ordnung ersetzen.
+        </p>
+        <p>
+            Es sei <m>C_m^{(m-2)}</m> eine solche Kurve mit <m>p + 1</m> paaren Züge, deren Züge <mdash/> ausgenommen höchstens einen, der zwei unpaare Züge enthalten kann <mdash/>
+            <!-- page 424 (PDF 114) -->
+            aus nur paaren Zweigen zusammengesetzt sind. Für solche Kurven <m>C_m^{(m-2)}</m> gilt der letzte Satz des vorigen Paragraphen.
+        </p>
+        <p>
+            Es seien auf dem ersten Zuge <m>d_1</m>, auf dem zweiten <m>d_2</m>, usw., auf dem letzten, der nur paare Zweige enthalten soll (wenn er existiert), <m>d_{p+1}</m> reelle Doppelpunkte und es sei
+            <md>
+                <mrow>d_1 + d_2 + \cdots + d_{p+1} = d.</mrow>
+            </md>
+            Dann ist der erste Zug aus <m>d_1 + 1</m>, der zweite aus <m>d_2 + 1</m>, der letzte (wenn er existiert) aus <m>d_{p+1} + 1</m> paaren Zweigen zusammengesetzt. Ein Zug kann aber statt zwei paarer Zweige zwei unpaare Zweige enthalten.
+        </p>
+        <p>
+            Es seien <m>e_k</m> und <m>f_k</m> (<m>k = 1, 2, \cdots, p + 1</m>) beliebige nicht negative ganze Zahlen, die den Gleichungen
+            <!-- Original: (6), one number for two lines -->
+            <md>
+                <mrow xml:id="sz-nagy-1916-eq-6" number="yes">\begin{gathered} d_1 + 1 = e_1 + f_1,\ d_2 + 1 = e_2 + f_2,\ \cdots,\ d_p + 1 = e_p + f_p, \\ d_{p+1} = e_{p+1} + f_{p+1} \end{gathered}</mrow>
+            </md>
+            Genüge leisten. Wir fordern nur, daß die Zahl <m>f</m>, die sich auf den Zug mit zwei unpaaren Zweigen bezieht, <m>\geq 2</m> sei.
+        </p>
+        <p>
+            Wir legen den <m>(m-2)</m>-fachen Fundamentalpunkt des Jonquièresschen Netzes in den <m>(m-2)</m>-fachen Punkt <m>O</m> unserer Kurve <m>C_m^{(m-2)}</m>. Unter den <m>2(m-2)</m> einfachen Fundamentalpunkten legen wir <m>e_k</m> Punkte in das Innere von <m>e_k</m> paaren Zweigen des <m>k^{\text{ten}}</m> Zuges und <m>f_k</m> Punkte auf die übrigen paaren Zweige desselben Zuges, wenn aber der Zug zwei unpaare Zweige<!-- "Zweige": the final e is broken at the line end, PDF 114. --> hat, so legen wir auf einen unpaaren Zweig zwei Fundamentalpunkte, auf den anderen jedoch keinen. Wir wollen auch für <m>k = 1, 2, \cdots, p + 1</m> so verfahren. Die übrigbleibenden <m>m - 2</m> Fundamentalpunkte können wir beliebig auf den letzten, von Fundamentalpunkten freien paaren Zweig des letzten Zuges, wenn dieser Zug überhaupt existiert, oder auf einen paaren Zweig, auf dem ein Fundamentalpunkt liegt, oder auf einen unpaaren Zweig legen.
+        </p>
+        <p>
+            Wenn die Fundamentalpunkte in allgemeiner Lage so versetzt sind, dann führt die Jonquièressche Transformation unsere Kurve <m>C_m^{(m-2)}</m> in eine Kurve <m>n^{\text{ter}}</m> Ordnung über, wo <m>n</m> die Anzahl der veränderlichen Schnittpunkte ist, in denen die Kurve <m>C_m^{(m-2)}</m> durch die Kurven des transformierenden Netzes getroffen wird. Dementsprechend ist
+            <md>
+                <mrow>n = m(m-1) - (m-2)^2 - (f_1 + f_2 + \cdots + f_{p+1}) - (m-2) = 2m - 2 - f,</mrow>
+            </md>
+            wo, wie im Folgenden immer
+            <md>
+                <mrow>f = f_1 + f_2 + \cdots + f_p + f_{p+1}</mrow>
+            </md>
+            ist. Unsere Kurve <m>n^{\text{ter}}</m> Ordnung wird von einer beliebigen reellen Gerade in so viel reellen Punkten geschnitten, wie die Kurve <m>C_m^{(m-2)}</m> von der entsprechenden Kurve des Jonquièresschen Netzes außer in den Fundamentalpunkten getroffen wird. Eine reelle Kurve des Netzes schneidet
+            <!-- page 425 (PDF 115) -->
+            außer in den Fundamentalpunkten jeden paaren Zweig, dessen Inneres einen Fundamentalpunkt enthält, in wenigstens zwei reellen Punkten, weil die Kurve des Netzes unikursal ist und außerhalb des Zweiges noch reelle Punkte hat. Sie schneidet jeden paaren Zweig, auf dem eine ungerade Anzahl von Fundamentalpunkten liegt, noch in wenigstens einem Punkte und schneidet jeden unpaaren Zweig, der eine gerade Anzahl von Fundamentalpunkten enthält, weil die Kurve des Netzes ungerader Ordnung ist, noch wenigstens in einem Punkte. Hingegen wird ein paarer Zweig, auf dem eine gerade Anzahl von Fundamentalpunkten liegt, von der Kurve nicht notwendig in reellen Punkten geschnitten. Dies folgt aus dem Satze, daß zwei Züge sich in einer geraden oder ungeraden Anzahl von Punkten schneiden, je nachdem wenigstens der eine der beiden Züge ein paarer ist, oder beide unpaar.
+        </p>
+        <p>
+            Bezeichnen wir den Index der entsprechenden Züge mit <m>i_1, i_2, \cdots, i_{p+1}</m>, den Index der Kurven <m>n^{\text{ter}}</m> Ordnung mit <m>i</m>, dann ist
+            <md>
+                <mrow>i_1 \geq 2e_1 + f_1,\ i_2 \geq 2e_2 + f_2,\ \cdots,\ i_{p+1} \geq 2e_{p+1} + f_{p+1}</mrow>
+            </md>
+            und
+            <md>
+                <mrow>i \geq i_1 + i_2 + \cdots + i_{p+1} \amp \geq 2e_1 + f_1 + 2e_2 + f_2 + \cdots + 2e_{p+1} + f_{p+1}</mrow>
+                <mrow>\amp \geq 2(e_1 + f_1 + e_2 + f_2 + \cdots + e_{p+1} + f_{p+1}) - f</mrow>
+                <mrow>\amp \geq 2(m-2) - f = n - 2.</mrow>
+            </md>
+            Weil aber
+            <md>
+                <mrow>i \leq n - 2</mrow>
+            </md>
+            ist, ist darum
+            <!-- Original: (7) -->
+            <md>
+                <mrow xml:id="sz-nagy-1916-eq-7" number="yes">i = i_1 + i_2 + \cdots + i_{p+1} = n - 2</mrow>
+            </md>
+            und
+            <md>
+                <mrow>i_1 = 2e_1 + f_1,\ i_2 = 2e_2 + f_2,\ \cdots,\ i_{p+1} = 2e_{p+1} + f_{p+1}.</mrow>
+            </md>
+        </p>
+        <p>
+            Aus der Gleichung <xref ref="sz-nagy-1916-eq-7"/> ist der Index des ersten Zuges
+            <md>
+                <mrow>i_1 = n - 2 - (i_2 + i_3 + \cdots + i_{p+1}).</mrow>
+            </md>
+            Dieser Index nimmt bei unserer Kurve <m>n^{\text{ter}}</m> Ordnung den größten Wert an, wenn das subtrahierende Glied der rechten Seite am kleinsten ist, d. h. wenn
+            <md>
+                <mrow>i_2 = i_3 = \cdots = i_p = 1 \quad \text{und} \quad i_{p+1} = 0</mrow>
+            </md>
+            ist. In diesem Falle ist
+            <md>
+                <mrow>i_1 = n - 2 - (p-1) = n - 1 - p,</mrow>
+            </md>
+            angenommen, daß <m>p > 0</m> ist.
+        </p>
+        <p>
+            Für die Ordnungen <m>n_k</m> der Züge gelten offenbar die Relationen
+            <md>
+                <mrow>n_k \geq i_k + 2 \qquad (k = 1, 2, \cdots, p + 1).</mrow>
+            </md>
+            Hier können aber die Ungleichungszeichen nicht bestehen. Nehmen wir nämlich an, daß das Ungleichungszeichen für einen Zug bestehen könnte,
+            <!-- page 426 (PDF 116) -->
+            so wäre eine solche Gerade möglich, welche die Kurve <m>n^{\text{ter}}</m> Ordnung wenigstens in einer Anzahl von
+            <md>
+                <mrow>i_1 + i_2 + \cdots + i_{k-1} + n_k + i_{k+1} + \cdots + i_{p+1} > n</mrow>
+            </md>
+            reellen Punkten schneidet. Dies ist aber unmöglich, wenn die Kurve <m>n^{\text{ter}}</m> Ordnung, oder die ursprüngliche Kurve <m>C_m^{(m-2)}</m> irreduzibel ist.
+        </p>
+        <p>
+            Wir bemerken noch, daß der Index <m>i_{p+1}</m> auch Null sein kann, weil <m>e_{p+1} + f_{p+1} = d_{p+1}</m> verschwinden kann. Wenn <m>d_{p+1} = 0</m> ist, so ist der letzte Zug entweder ein einfaches Oval, oder er existiert nicht.
+        </p>
+        <p>
+            Auf Grund des letzten Satzes des vorigen Paragraphen können wir unsere Ergebnisse so zusammenfassen:
+        </p>
+        <!-- Original: unnumbered theorem, two paragraphs in italics with no heading. -->
+        <theorem xml:id="sz-nagy-1916-thm-eben">
+            <statement>
+                <p>
+                    Für jede Ordnung <m>n</m> existieren solche ebene algebraische Kurven vom Geschlechte <m>p</m> (<m>0 \leq p \leq n - 2</m>), die aus <m>p + 1</m> Zügen von den Indizes <m>i_1, i_2, \cdots, i_{p+1}</m> zusammengesetzt sind, wo die Indizes beliebige nur der Gleichung
+                    <md>
+                        <mrow>i_1 + i_2 + \cdots + i_{p+1} = n - 2</mrow>
+                    </md>
+                    genügende ganze positive Zahlen, unter denen ein Index auch Null sein kann, entweder weil der entsprechende Zug ein einfaches Oval, oder weil er überhaupt nicht existiert.
+                </p>
+                <p>
+                    Die Ordnungen der Züge sind in diesem Falle um Zwei größer, als ihre Indizes. Ein Zug kann auch vom Index <m>n - p - 1</m> sein und dann sind die übrigen Züge vom Index Eins, ausgenommen nur einen, welcher fehlen, oder vom Index Null sein kann.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Für das Geschlecht Eins ist unser Satz der folgende:
+        </p>
+        <!-- Original: unnumbered theorem, statement in italics with no heading. -->
+        <theorem xml:id="sz-nagy-1916-thm-geschlecht-1">
+            <statement>
+                <p>
+                    Für jede Ordnung <m>n</m> (<m>\geq 3</m>) gibt es solche Kurven vom Geschlechte Eins, die aus zwei Zügen mit den Indizes <m>i_1</m> und <m>i_2</m> zusammengesetzt sind, wo die Zahlen <m>i_1</m> und <m>i_2</m> nur der Gleichung
+                    <md>
+                        <mrow>i_1 + i_2 = n - 2</mrow>
+                    </md>
+                    genügende nicht negative ganze Zahlen sind. Der eine Index kann auch derart Null werden, daß der entsprechende Zug fehlt.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Dieser Satz enthält den Satz von Ch. A. Scott und sagt mehr aus, als dieser Satz.
+        </p>
+        <p>
+            Für Kurven vom Geschlechte Zwei ist unser Satz wie folgt:
+        </p>
+        <!-- Original: unnumbered theorem, statement in italics with no heading. -->
+        <theorem xml:id="sz-nagy-1916-thm-geschlecht-2">
+            <statement>
+                <p>
+                    Für jede Ordnung <m>n</m> (<m>\geq 4</m>) existieren Kurven vom Geschlechte Zwei, die aus Zügen von den der Gleichung
+                    <md>
+                        <mrow>i_1 + i_2 + i_3 = n - 2</mrow>
+                    </md>
+                    genügenden Indizes <m>i_1</m>, <m>i_2</m>, <m>i_3</m> zusammengesetzt sind, wo die Indizes sonst beliebige nicht negative ganze Zahlen, aber zwei von ihnen nicht auf einmal gleich Null sind.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Der Satz gilt auch dann, wenn ein Zug nicht existiert.
+        </p>
+        <!-- page 427 (PDF 117) -->
+        <!-- Original: unnumbered theorem, statement in italics with no heading. -->
+        <theorem xml:id="sz-nagy-1916-thm-speziell">
+            <statement>
+                <p>
+                    Speziell gibt es für jede Ordnung <m>n</m> (<m>\geq 4</m>) Kurven vom Geschlechte Zwei, die aus einem Zuge vom Index <m>n - 3</m> und einem vom Index Eins bestehen, zu denen noch ein einfaches Oval hinzutreten kann.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Der entsprechende Satz von Ch. A. Scott spricht nur die Existenz eines Zuges vom Index <m>n - 4</m> aus.
+        </p>
+        <p>
+            Es wäre nicht schwer unsere Sätze für den Fall zu verallgemeinern, wo die Kurve <m>n^{\text{ter}}</m> Ordnung vom Index <m>n - 4</m>, <m>n - 6</m> oder im allgemeinen <m>n - 2h \geq 0</m> statt <m>n - 2</m> ist.
+        </p>
+        <p>
+            Die Jonquièressche Transformation <m>(m-1)^{\text{ter}}</m> Ordnung können wir durch eine <m>(m-h)^{\text{ter}}</m> Ordnung ersetzen, deren <m>(m-h-1)</m>-facher Fundamentalpunkt im Punkt <m>O</m> von <m>C_m^{(m-2)}</m> liegt. Wir wollen die <m>2(m-h-1)</m> einfachen Fundamentalpunkte dieser Transformation so verlegen, wie bei der Transformation <m>(m-1)^{\text{ter}}</m> Ordnung, nur mit dem Unterschiede, daß wir im Falle, daß <m>m - h</m> gerade ist, auf den unpaaren Zweigen eine ungerade Anzahl von Fundamentalpunkten legen müssen. Wir müssen aber <m>h</m> so wählen, daß
+            <md>
+                <mrow>m - 2h \geq 0, \quad \text{d. h.} \quad h \leq \frac{m}{2}</mrow>
+            </md>
+            sei.
+        </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="sz-nagy-1916-sec-3">
+        <title/>
+        <p>
+            Wir wollen nun die Sätze des vorigen Paragraphen, die für die Indizes ebener algebraischer Kurven gültig sind, auf algebraische Raumkurven ausdehnen.
+        </p>
+        <p>
+            Es sei <m>C_m^{(m-2)}</m> wieder eine Kurve <m>m^{\text{ter}}</m> Ordnung, die nur <mdash/> höchstens zwei unpaare Zweige ausgenommen <mdash/> aus paaren Zweigen zusammengesetzt ist. Die Kurve <m>C_m^{(m-2)}</m> soll <m>d</m> voneinander verschiedene und nur reelle Doppelpunkte und <m>p + 1</m> Zweige haben. Wir verlangen aber jetzt, daß die <m>p + 1</m> Züge wirklich existieren.
+        </p>
+        <p>
+            Wir legen auf dem ersten Zuge <m>d_1</m>, auf dem zweiten <m>d_2</m>, auf dem letzten <m>d_{p+1}</m> Doppelpunkte. Die Zahlen <m>e_k</m> und <m>f_k</m> sollen dieselbe Bedeutung haben, wie vorher.
+        </p>
+        <p>
+            <!-- "Punkt 0": printed as an upright figure 0, not the italic O used for this point elsewhere, PDF 117. -->
+            Wir legen den <m>(m-2)</m>-fachen Fundamentalpunkt eines dreidimensionalen linearen Systems von Kurven in den Punkt 0. Das System soll außerdem noch <m>2(m-2) - 1</m> einfache Fundamentalpunkte haben. Die <m>m - 2</m> ersten Fundamentalpunkte sollen ganz so liegen, wie in dem vorigen Paragraphen, die übrigen <m>m - 3</m> Fundamentalpunkte sollen auf dem letzten von Fundamentalpunkten freien paaren Zweig, der jetzt reell ist, liegen.
+        </p>
+        <p>
+            Es sei
+            <!-- Original: (8) -->
+            <md>
+                <mrow xml:id="sz-nagy-1916-eq-8" number="yes">\lambda_0 \cdot \varphi_0(x, y, z) + \lambda_1 \cdot \varphi_1(x, y, z) + \lambda_2 \cdot \varphi_2(x, y, z) + \lambda_3 \cdot \varphi_3(x, y, z) = 0</mrow>
+            </md>
+            die Gleichung des linearen Systems von Kurven, wo <m>\varphi_0</m>, <m>\varphi_1</m>, <m>\varphi_2</m>, <m>\varphi_3</m> reelle
+            <!-- page 428 (PDF 118) -->
+            voneinander linear unabhängige unikursale Kurven <m>(m-1)^{\text{ter}}</m> Ordnung und <m>\lambda_0</m>, <m>\lambda_1</m>, <m>\lambda_2</m>, <m>\lambda_3</m> unabhängige Parameter sind.
+        </p>
+        <p>
+            Die birationale Transformation
+            <md>
+                <mrow>\frac{\xi_0}{\varphi_0(x, y, z)} = \frac{\xi_1}{\varphi_1(x, y, z)} = \frac{\xi_2}{\varphi_2(x, y, z)} = \frac{\xi_3}{\varphi_3(x, y, z)}</mrow>
+            </md>
+            führt die Kurve <m>C_m^{(m-2)}</m> in eine Raumkurve <m>n^{\text{ter}}</m> Ordnung über, wo
+            <md>
+                <mrow>n = m(m-1) - (m-2)^2 - (f_1 + f_2 + \cdots + f_{p+1}) - (m-3) = 2m - 1 - f</mrow>
+            </md>
+            ist.
+        </p>
+        <p>
+            Eine reelle Ebene schneidet die Raumkurve in so vielen reellen Punkten, wie die entsprechende unikursale Kurve <m>(m-1)^{\text{ter}}</m> Ordnung von dem linearen Kurvensystem die Kurve <m>C_m^{(m-2)}</m>. Eine Kurve des Systems schneidet jeden paaren Zweig der Kurve <m>C_m^{(m-2)}</m>, der einen Fundamentalpunkt im Innern enthält, wenigstens in zwei reellen Punkten, jeden paaren Zweig, auf dem eine ungerade Anzahl von Fundamentalpunkten liegt, oder jeden unpaaren Zweig, auf dem eine gerade Anzahl von Fundamentalpunkten liegt, wenigstens noch in einem reellen Punkte.
+        </p>
+        <p>
+            Es sei <m>i_k</m> der Index des <m>k^{\text{ten}}</m> Zuges der Raumkurve (<m>k = 1, 2, \cdots, p + 1</m>), dann ist
+            <md>
+                <mrow>i_1 \geq 2e_1 + f_1,\ i_2 \geq 2e_2 + f_2,\ \cdots,\ i_p \geq 2e_p + f_p,\ i_{p+1} \geq 2e_{p+1} + f_{p+1} + 1</mrow>
+            </md>
+            und
+            <!-- "+ f_2" after "2e_p" as printed (f_p would be expected), PDF 118. -->
+            <md>
+                <mrow>i \geq i_1 + i_2 + \cdots + i_{p+1} \amp \geq 2e_1 + f_1 + 2e_2 + f_2 + \cdots + 2e_p + f_2 + 2e_{p+1}</mrow>
+                <mrow>\amp \qquad + f_{p+1} + 1</mrow>
+                <mrow>\amp \geq 2m - 3 - f = n - 2.</mrow>
+            </md>
+            Weil aber immer
+            <md>
+                <mrow>i \leq n - 2</mrow>
+            </md>
+            ist, so ist auch
+            <md>
+                <mrow>\begin{gathered} i = n - 2,\ i_1 = 2e_1 + f_1,\ i_2 = 2e_2 + f_2,\ \cdots,\ i_p = 2e_p + f_p, \\ i_{p+1} = 2e_{p+1} + f_{p+1} + 1. \end{gathered}</mrow>
+            </md>
+        </p>
+        <p>
+            Die Ordnung eines Zuges ist um Zwei größer, als sein Index. Diesen Satz können wir ganz so beweisen, wie im vorigen Paragraphen.
+        </p>
+        <p>
+            Aus der Gleichung
+            <md>
+                <mrow>i_1 = n - 2 - (i_2 + i_3 + \cdots + i_{p+1})</mrow>
+            </md>
+            erhalten wir für den Maximalindex eines Zuges
+            <md>
+                <mrow>i_1 = n - 2 - p;</mrow>
+            </md>
+            dann sind aber
+            <md>
+                <mrow>i_2 = i_3 = \cdots = i_{p+1} = 1.</mrow>
+            </md>
+        </p>
+        <!-- page 429 (PDF 119) -->
+        <p>
+            Auf Grund des Vorigen können wir den folgenden Satz aussprechen:
+        </p>
+        <!-- Original: unnumbered theorem, statement in italics with no heading. -->
+        <theorem xml:id="sz-nagy-1916-thm-raum">
+            <statement>
+                <!-- "für jede Ordnung solche": no n printed after "Ordnung", PDF 119. -->
+                <p>
+                    Es gibt für jede Ordnung solche algebraische Raumkurven vom Geschlechte <m>p</m> (<m>0 \leq p \leq n - 3</m>), die aus <m>p + 1</m> Zügen von den Indizes <m>i_1, i_2, \cdots, i_{p+1}</m> zusammengesetzt sind, wo die Indizes beliebige nur der Gleichung
+                    <md>
+                        <mrow>i_1 + i_2 + \cdots + i_{p+1} = n - 2</mrow>
+                    </md>
+                    genügende, ganze positive Zahlen bedeuten können. Die Ordnungen der Züge sind in diesem Falle um zwei größer als ihre Indizes.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Wir können das lineare Kurvensystem <xref ref="sz-nagy-1916-eq-8"/> durch ein System von Kurven niedrigerer Ordnung ebenso, wie im vorigen Paragraphen ersetzen.
+        </p>
+    </section>
 </chapter>

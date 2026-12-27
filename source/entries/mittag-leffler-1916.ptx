@@ -1,8 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="mittag-leffler-1916" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Mathematischer Preis des Königs Gustav V.</title>
+    <!-- The original prints no byline under the heading; the notice is signed at its foot,
+         right-aligned, in bold italic: "G. Mittag-Leffler." The signature is given here as the author. -->
     <author>G. Mittag-Leffler</author>
+    <!-- page 452 (PDF 142) -->
     <p>
-        Not yet transcribed (printed pages 452).
+        Einem von verschiedenen Seiten dargelegten Wunsche gemäß und
+        anläßlich der obwaltenden Weltlage hat S. M. der König Gustav V beschlossen,
+        daß die Einreichungsfrist für diejenigen Arbeiten, welche zur
+        Konkurrenz um den von S. M. gestifteten mathematischen Preis angemeldet
+        werden, vom 31. Oktober 1916 bis zum 31. Oktober 1917 hinausgeschoben wird.
     </p>
 </chapter>

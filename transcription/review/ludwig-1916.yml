@@ -1,0 +1,10 @@
+entry: ludwig-1916
+decisions:
+  - pdf_page: 53
+    where: "§ 1, the whole page"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page sets no display: the determinants, the sums with limits and the fractions R_λ = O_λ/U_λ and O_λP/U_λP all stand within the run of the text (they only make their lines taller; the sum before 'bilden' continues the sentence). The transcription keeps them inline, which matches the page."
+summary: "The only finding, the checks' guess that PDF 53 lacks displays, is rejected: on the page every formula is inline, as transcribed. The Claude reviewer reported nothing, and the file is unchanged."

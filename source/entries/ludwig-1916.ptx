@@ -1,8 +1,648 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="ludwig-1916" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über eindeutige Umkehrbarkeit Abelscher Integrale</title>
+    <!-- Byline as printed: "Von Bernhard von Ludwig in Berlin." -->
     <author>Bernhard von Ludwig</author>
-    <p>
-        Not yet transcribed (printed pages 362-389).
-    </p>
+
+    <!-- page 362 (PDF 52) -->
+    <introduction>
+        <p>
+            Unter Zugrundelegung eines algebraischen Gebildes vom Geschlecht <m>p</m> für <m>y</m> als Funktion von <m>x</m> betrachten wir den allgemeinen Ansatz:
+            <!-- Original: (I) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-I">v_\lambda = \sum_{\varkappa=1}^{r} \int_{(c_\varkappa, d_\varkappa)}^{(x_\varkappa, y_\varkappa)} R_\lambda(x, y)\, dx \qquad (\lambda = 1, 2, \cdots r), \tag{I}</mrow>
+            </md>
+            worin die in beliebiger Anzahl <m>r</m> vorhandenen <m>R_\lambda(x, y)</m> rationale Funktionen von <m>x</m> und <m>y</m> bedeuten sollen, während von den <m>2r</m> Stellen <m>(c_\varkappa, d_\varkappa)</m> <m>(\varkappa = 1, 2, \cdots r)</m>; <m>(x_\varkappa, y_\varkappa)</m> <m>(\varkappa = 1, 2, \cdots r)</m> der Riemannschen Fläche die ersten <m>r</m> beliebig, aber fest gegeben, die übrigen dagegen unbegrenzt veränderlich sind. Die Integrationswege werden nur der Beschränkung unterworfen, daß sie bei je <m>r</m> zwischen denselben Grenzen genommenen Integralen übereinstimmen müssen.
+        </p>
+        <p>
+            Zweck dieser Arbeit ist, einige Beiträge zur Aufstellung der notwendigen und hinreichenden Bedingungen zu liefern, unter denen der Ansatz <xref ref="ludwig-1916-eq-I" text="custom">(I)</xref> eindeutig umkehrbar wird, derart, daß zu jedem System der <m>v_\lambda</m>, wofern diese Größen wirklich unabhängig voneinander gewählt sind, ein und nur ein System von Stellen <m>(x, y) = (\xi_\varkappa, \eta_\varkappa)</m> <m>(\varkappa = 1, 2, \cdots r)</m> gehört, mit denen die Stellen <m>(x_\varkappa, y_\varkappa)</m> in irgend einer Reihenfolge übereinstimmen müssen, um die Relationen <xref ref="ludwig-1916-eq-I" text="custom">(I)</xref> bei geeigneter Verfügung über die Integrationswege zu erfüllen.
+        </p>
+        <p>
+            Insoweit es sich um die Ermittelung hinreichender Bedingungen handelt, werde ich mich jener, von Clebsch und Gordan angewandten Methode bedienen, durch welche die Zurückführung allgemeinerer Umkehrprobleme auf das Jacobische mit Hilfe des Abelschen Theorems erstrebt wird.
+        </p>
+    </introduction>
+
+    <!-- page 363 (PDF 53) -->
+    <!-- Original: § 1. -->
+    <section xml:id="ludwig-1916-sec-1">
+        <title/>
+        <p>
+            Von vornherein ist klar, daß die <m>R_\lambda(x, y)</m> linear unabhängig voneinander sein müssen, da sonst, wie leicht ersichtlich, durch <xref ref="ludwig-1916-eq-I" text="custom">(I)</xref> auch eine Beziehung zwischen den Größen <m>v_\lambda</m> statuiert würde.
+        </p>
+        <p>
+            Umgekehrt ist leicht zu beweisen, daß bei linearer Unabhängigkeit der <m>R_\lambda(x, y)</m> die Funktionaldeterminante <m>\left| \frac{\partial v_\lambda}{\partial x_\varkappa} \right|_{(\varkappa, \lambda = 1, 2, \cdots r)} = |R_\lambda(x_\varkappa, y_\varkappa)|_{(\varkappa, \lambda = 1, 2, \cdots r)}</m> nicht identisch verschwinden kann, und daher die <m>v_\lambda</m> in der Tat als unabhängige Variable betrachtet werden dürfen. Wäre nämlich identisch <m>|R_\lambda(x, y)|_{(\varkappa, \lambda = 1, 2, \cdots r)} = 0</m>, so müßte nach Wahl <em>beliebig vieler</em> Stellen <m>(x, y) = (a_i, b_i)</m> <m>(i = 1, 2, \cdots m)</m> das Gleichungssystem <m>\sum_{\lambda=1}^{r} k_\lambda R_\lambda(a_i, b_i) = 0</m> <m>(i = 1, 2, \cdots m)</m> einen Rang <m>\varrho \leq r - 1</m> besitzen und daher hinsichtlich der <m>k_\lambda</m> <m>(\lambda = 1, 2, \cdots r)</m> stets in der Weise lösbar sein, daß nicht alle <m>k_\lambda</m> verschwinden; es ließen sich also algebraische Funktionen <m>\sum_{\lambda=1}^{r} k_\lambda R_\lambda(x, y)</m> bilden, die <em>beliebig viele</em> Nullstellen haben, und die folglich im Widerspruch zur vorausgesetzten linearen Unabhängigkeit der <m>R_\lambda(x, y)</m> identisch verschwinden müßten, da im entgegengesetzten Falle die Anzahl der Nullstellen von <m>\sum_{\lambda=1}^{r} k_\lambda R_\lambda(x, y)</m> durch die Anzahl der Unendlichkeitsstellen der <m>R_\lambda</m> unter Berücksichtigung der zugehörigen Ordnungszahlen von vornherein fest begrenzt ist.
+        </p>
+        <p>
+            Wir denken uns nun nach dem Vorgang von Dedekind und Weber die <m>R_\lambda(x, y)</m> symbolisch als Quotienten von <q>Polygonen</q> in der Form <m>R_\lambda = \frac{\mathfrak{O}_\lambda}{\mathfrak{U}_\lambda}</m> dargestellt, worin <m>\mathfrak{O}_\lambda</m> als das <q>Obereck</q> von <m>R_\lambda</m> das System aller Nullstellen von <m>R_\lambda</m>, und <m>\mathfrak{U}_\lambda</m> als das <q>Untereck</q> von <m>R_\lambda</m> das System aller Unendlichkeitsstellen von <m>R_\lambda</m> in der Weise bilden, daß die betreffenden Stellen genau so oft in <m>\mathfrak{O}_\lambda</m> resp. <m>\mathfrak{U}_\lambda</m> enthalten sind, wie die Ordnungszahl des Null- oder Unendlichwerdens von <m>R_\lambda</m> an diesen Stellen angibt. Bekanntlich müssen bei dieser Art der Zählung <m>\mathfrak{O}_\lambda</m> und <m>\mathfrak{U}_\lambda</m> gleich viele Stellen enthalten, oder, wie man sagt, den gleichen Grad besitzen. Die Gleichung für <m>R_\lambda</m> läßt sich dann durch ein beliebiges Polygon <m>\mathfrak{P}</m> in der Form <m>R_\lambda = \frac{\mathfrak{O}_\lambda \mathfrak{P}}{\mathfrak{U}_\lambda \mathfrak{P}}</m> erweitern, wenn man diese Beziehung durch die Festsetzung definiert, daß die Ordnungszahl der Entwicklung von <m>R_\lambda</m> an einer beliebigen Stelle <m>(x, y)</m> übereinstimmen muß mit der Differenz <m>m - n</m>, falls <m>(x, y)</m> in dem als Komplex von <m>\mathfrak{O}_\lambda</m> und <m>\mathfrak{P}</m> gebildeten Polygon <m>\mathfrak{O}_\lambda \mathfrak{P}</m> genau <m>m</m> mal und in dem analog gebildeten Polygon <m>\mathfrak{U}_\lambda \mathfrak{P}</m> genau <m>n</m> mal enthalten ist.
+            <!-- page 364 (PDF 54) -->
+            Offenbar läßt sich durch solche Erweiterung die Gleichung für <m>R_\lambda</m> auch auf die Form <m>R_\lambda = \frac{\mathfrak{M}_\lambda \mathfrak{U}_x \mathfrak{U}_x}{\mathfrak{N}_\lambda \mathfrak{Z}_x}</m> bringen, wo <m>\mathfrak{U}_x</m> als Untereck von <m>x</m> das System der unendlich fernen Punkte der Riemannschen Fläche bedeutet, während das <q>Verzweigungspolygon</q> <m>\mathfrak{Z}_x</m> alle Verzweigungspunkte und zwar jeden so oft enthält, als die Ordnung der betreffenden Verzweigung angibt. Indem man jeden Bestandteil eines Polygons als Teiler desselben auffaßt, kann man auch die Begriffe des größten gemeinsamen Divisors und kleinsten gemeinsamen Vielfachen auf beliebige Polygone anwenden. Bestimmt man demgemäß ein Polygon <m>\mathfrak{B}</m> als kleinstes gemeinsames Vielfaches der Polygone <m>\mathfrak{N}_\lambda</m> <m>(\lambda = 1, 2, \cdots r)</m>, die wir natürlich als relativ prim zu den zugehörigen <m>\mathfrak{M}_\lambda</m> voraussetzen, so geht die letzte Gleichung für <m>R_\lambda</m>, wenn <m>\mathfrak{B} = \mathfrak{B}_\lambda \mathfrak{N}_\lambda</m> ist und <m>\mathfrak{B}_\lambda \mathfrak{M}_\lambda = \mathfrak{A}_\lambda</m> gesetzt wird über in
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-1" number="yes">R_\lambda = \frac{\mathfrak{A}_\lambda \mathfrak{U}_x \mathfrak{U}_x}{\mathfrak{B} \mathfrak{Z}_x} \qquad (\lambda = 1, 2, \cdots r).</mrow>
+            </md>
+            Beliebig gegebene rationale Funktionen <m>R_\lambda(x, y)</m> <m>(\lambda = 1, 2, \cdots r)</m> <q>gehören</q> also im Sinne der Gleichungen <xref ref="ludwig-1916-eq-1"/> zu einem ganz bestimmten Polygon <m>\mathfrak{B}</m>, und diese Zugehörigkeit ist, wie aus der Integration hervorgeht, auch dadurch charakterisiert, daß die in <xref ref="ludwig-1916-eq-I" text="custom">(I)</xref> auftretenden Integrale
+            <md>
+                <mrow>\int_{(c_\varkappa, d_\varkappa)}^{(x_\varkappa, y_\varkappa)} R_\lambda(x, y)\, dx,</mrow>
+            </md>
+            wenn <m>\mathfrak{B}</m> die Stellen <m>(\alpha_\varrho, \beta_\varrho)</m> <m>(\varrho = 1, 2, \cdots l)</m> je <m>n_\varrho</m> mal enthält, was durch die symbolische Gleichung
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-2" number="yes">\mathfrak{B} = (\alpha_1, \beta_1)^{n_1} (\alpha_2, \beta_2)^{n_2} \cdots (\alpha_l, \beta_l)^{n_l}</mrow>
+            </md>
+            ausgedrückt werden möge, nur an den Stellen <m>(x_\varkappa, y_\varkappa) = (\alpha_\varrho, \beta_\varrho)</m> unendlich werden können und zwar höchstens <m>(n_\varrho - 1)^{\text{ter}}</m> Ordnung, resp., falls <m>n_\varrho = 1</m> ist, rein logarithmisch, und daß andererseits auch mindestens eins unter den genannten Integralen existiert, welches an der Stelle <m>(\alpha_\varrho, \beta_\varrho)</m> wirklich das eben angegebene Verhalten zeigt, denn aus der Herleitung folgt unmittelbar, daß die <m>r + 1</m> Polygone <m>\mathfrak{A}_1, \mathfrak{A}_2, \cdots \mathfrak{A}_r, \mathfrak{B}</m> keinen gemeinsamen Teiler haben, daß also mindestens ein <m>\mathfrak{A}_\lambda</m> existiert, in welchem die Stelle <m>(\alpha_\varrho, \beta_\varrho)</m> nicht enthalten ist.
+        </p>
+        <p>
+            Ihren eigentlichen Wert dokumentieren die Gleichungen <xref ref="ludwig-1916-eq-1"/> indessen erst dann, wenn man den Begriff der Polygone <m>\mathfrak{P}</m> für birationale Transformationen, durch welche die Riemannsche Fläche bekanntlich in eine andere solche Fläche von gleichem Geschlecht übergeht, in der Weise erweitert, daß man die durch eine derartige Transformation eineindeutig aufeinander bezogenen Punkte der verschiedenen Flächen für die Zusammensetzung von <m>\mathfrak{P}</m> als identisch betrachtet, also unter <m>\mathfrak{P}</m> auch das Aggregat
+            <!-- page 365 (PDF 55) -->
+            der ebenso oft gezählten transformierten Punkte versteht. Liegt nun irgend eine birationale Transformation vor, welche die Riemannsche <m>(x, y)</m>-Fläche auf eine Riemannsche <m>(z, s)</m>-Fläche bezieht, und durch die also das System <xref ref="ludwig-1916-eq-I" text="custom">(I)</xref> in ein analoges System
+            <!-- Original: (II) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-II">v_\lambda = \sum_{\varkappa=1}^{r} \int_{(\gamma_\varkappa, \delta_\varkappa)}^{(z_\varkappa, s_\varkappa)} S_\lambda(z, s)\, dz \qquad (\lambda = 1, 2, \cdots r) \tag{II}</mrow>
+            </md>
+            übergeht, so lehrt die Theorie der Abelschen Integrale, daß, entsprechend den Gleichungen <xref ref="ludwig-1916-eq-1"/>, für die neuen Integranden <m>S_\lambda = R_\lambda \frac{dx}{dz}</m> die Gleichungen
+            <!-- Original: (3) -->
+            <!-- The subscripts of U and Z in (3) are tiny; read as z (the new independent variable), PDF 55. -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-3" number="yes">S_\lambda = \frac{\mathfrak{A}_\lambda \mathfrak{U}_z \mathfrak{U}_z}{\mathfrak{B} \mathfrak{Z}_z} \qquad (\lambda = 1, 2, \cdots r)</mrow>
+            </md>
+            bestehen, daß also die für die Integranden charakteristischen Polygone <m>\mathfrak{B}</m> und <m>\mathfrak{A}_\lambda</m> bei birationalen Transformationen völlig ungeändert bleiben. Solche Transformationen lassen sich aber, wie gleichfalls aus der Theorie der Abelschen Integrale bekannt ist, stets derart bestimmen, daß die Stellen eines beliebig gewählten Polygons <m>\mathfrak{B}</m> in der neuen Riemannschen Fläche weder im Unendlichen liegen noch Verzweigungsstellen sind, und daß überdies im Unendlichen selbst keine Verzweigung mehr stattfindet. Da nun das System <xref ref="ludwig-1916-eq-I" text="custom">(I)</xref> offenbar dann und nur dann eindeutig umkehrbar ist, wenn dies mit dem System <xref ref="ludwig-1916-eq-II" text="custom">(II)</xref> der Fall ist, da also birationale Transformationen für unser Problem ganz unwesentlich sind, so können wir <mdash/> und dies soll in dieser Arbeit durchweg geschehen <mdash/> ohne Beschränkung der Allgemeinheit von vornherein voraussetzen, daß in den Gleichungen <xref ref="ludwig-1916-eq-1"/> <m>\mathfrak{B}</m> sowohl zu <m>\mathfrak{Z}_x</m> als auch zu <m>\mathfrak{U}_x</m> und ferner <m>\mathfrak{Z}_x</m> zu <m>\mathfrak{U}_x</m> relativ prim sind.
+        </p>
+        <p>
+            Ebenso unwesentlich wie birationale Transformationen erweisen sich für uns auch lineare Substitutionen, denen die Integranden unterworfen werden, wofern nur die Substitutionsdeterminante von Null verschieden ist. Setzt man nämlich
+            <!-- Original: (4) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-4" number="yes">\varphi_\lambda(x, y) = \sum_{i=1}^{r} C_{\lambda i} R_i(x, y) \qquad (\lambda = 1, 2, \cdots r)</mrow>
+            </md>
+            unter der Voraussetzung, daß die aus den Konstanten <m>C_{\lambda i}</m> gebildete Determinante <m>|C_{\lambda i}|_{(\lambda, i = 1, 2, \cdots r)} \neq 0</m> ist und bildet für die <m>\varphi_\lambda</m> als neuen Integranden den zu <xref ref="ludwig-1916-eq-I" text="custom">(I)</xref> analogen Ansatz
+            <!-- Original: (III) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-III">u_\lambda = \sum_{\varkappa=1}^{r} \int_{(c_\varkappa, d_\varkappa)}^{(x_\varkappa, y_\varkappa)} \varphi_\lambda(x, y)\, dx \qquad (\lambda = 1, 2, \cdots r) \tag{III}</mrow>
+            </md>
+            <!-- page 366 (PDF 56) -->
+            so hängen, wie sofort zu sehen, <xref ref="ludwig-1916-eq-I" text="custom">(I)</xref> und <xref ref="ludwig-1916-eq-III" text="custom">(III)</xref> durch die umkehrbaren linearen Relationen
+            <!-- Original: (5) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-5" number="yes">u_\lambda = \sum_{i=1}^{r} C_{\lambda i} v_i \qquad (\lambda = 1, 2, \cdots r)</mrow>
+            </md>
+            zusammen, d. h. die <m>v_i</m> sind den <m>R_i(x, y)</m> kogredient, so daß auch die eindeutige Umkehrbarkeit der Ansätze <xref ref="ludwig-1916-eq-I" text="custom">(I)</xref> und <xref ref="ludwig-1916-eq-III" text="custom">(III)</xref> sich wechselseitig bedingt. Hierbei gehören, wie sich aus <xref ref="ludwig-1916-eq-4"/> durch Integration ergibt, die Integranden <m>\varphi_\lambda</m> gleichfalls zum Polygon <m>\mathfrak{B}</m>, und die den Gleichungen <xref ref="ludwig-1916-eq-1"/> analog gebildeten Gleichungen für diese Integranden haben daher die Form
+            <!-- Original: (6) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-6" number="yes">\varphi_\lambda = \frac{\mathfrak{A}_\lambda' \mathfrak{U}_x \mathfrak{U}_x}{\mathfrak{B} \mathfrak{Z}_x} \qquad (\lambda = 1, 2, \cdots r),</mrow>
+            </md>
+            worin auch für die Polygone <m>\mathfrak{A}_\lambda'</m> gilt, daß <m>\mathfrak{A}_1', \mathfrak{A}_2', \cdots \mathfrak{A}_r', \mathfrak{B}</m> keinen gemeinsamen Teiler besitzen.
+        </p>
+        <p>
+            Für den Grad <m>b</m> des Polygons <m>\mathfrak{B}</m> ergibt sich aus <xref ref="ludwig-1916-eq-2"/> der Wert
+            <md>
+                <mrow>b = \sum_{\varrho=1}^{l} n_\varrho,</mrow>
+            </md>
+            und elementare Beziehungen aus der Theorie der algebraischen Funktionen lehren, daß vermöge <xref ref="ludwig-1916-eq-1"/> und <xref ref="ludwig-1916-eq-6"/> für die Gradzahlen <m>a_\lambda</m>, <m>a_\lambda'</m> von resp. <m>\mathfrak{A}_\lambda</m> und <m>\mathfrak{A}_\lambda'</m> die Gleichungen
+            <!-- Original: (7) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-7" number="yes">a_\lambda = a_\lambda' = b + 2(p - 1) \qquad (\lambda = 1, 2, \cdots r)</mrow>
+            </md>
+            gelten. Da ferner nach dem Riemann-Rochschen Satze genau <m>b + p - 1</m> linear unabhängige Integranden existieren, welche zum Polygon <m>\mathfrak{B}</m> gehören<!-- Original: footnote *), PDF 56 --><fn xml:id="ludwig-1916-fn-1">Von dem bekannten Ausnahmefall <m>b = 0</m> können wir absehen, da derselbe durch die Bemerkungen und Ergebnisse des folgenden Paragraphen seine vollständige Erledigung findet.</fn>, so erhalten wir als eine erste einschränkende Bedingung für die im Ansatz <xref ref="ludwig-1916-eq-I" text="custom">(I)</xref> auftretende Anzahl <m>r</m> die Relation <m>r \leq b + p - 1</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="ludwig-1916-sec-2">
+        <title/>
+        <p>
+            Der Fall <m>r = p</m> hat nun durch meine frühere Abhandlung <articletitle>Über die Nothwendigkeit der Beschränkung des Jacobischen Umkehrproblems auf Abelsche Integrale erster Gattung</articletitle> (Inauguraldissertation, Halle 1900) seine vollständige Erledigung in dem Sinne gefunden, daß der Ansatz <xref ref="ludwig-1916-eq-I" text="custom">(I)</xref> für <m>r = p</m> dann und nur dann eindeutig umkehrbar ist, wenn für die Funktionen <m>R_\lambda(x, y)</m> irgend <m>p</m> linear unabhängige Integranden 1. Gattung gewählt werden. In einem beträchtlichen Teil der dort angestellten Über<!-- page 367 (PDF 57) -->legungen habe ich dabei von der speziellen Bedeutung der Zahl <m>p</m> gar keinen Gebrauch gemacht, so daß mehrere Einzelresultate ohne weiteres auf ein beliebiges <m>r</m> übertragen werden können. Es gelten demgemäß ganz allgemein z. B. die folgenden notwendigen Bedingungen für die eindeutige Umkehrbarkeit des Ansatzes <xref ref="ludwig-1916-eq-I" text="custom">(I)</xref>:
+        </p>
+        <p>
+            An jeder Verzweigungsstelle muß wenigstens eine der Funktionen <m>R_\lambda(x, y)</m> <m>(\lambda = 1, 2, \cdots r)</m> mindestens mit der Ordnungszahl der betreffenden Verzweigung unendlich groß werden (a. a. O. S. 28).
+        </p>
+        <p>
+            Für jede unendlich ferne Stelle <m>(x = \infty)</m> der Riemannschen Fläche muß es unter den Funktionen <m>R_\lambda(x, y)</m> mindestens eine geben, welche an dieser Stelle, falls sie dort überhaupt verschwindet, höchstens 2. Ordnung Null wird (a. a. O. S. 36).<!-- A speck between "a." and "O." on PDF 57; not a mark of the text. -->
+        </p>
+        <p>
+            An jeder im Endlichen gelegenen Stelle muß, auch wenn dort keine Verzweigung stattfindet, mindestens eine der Funktionen <m>R_\lambda(x, y)</m> von Null verschieden sein. (Im Falle <m>r = 1</m> darf also der Integrand im Endlichen überhaupt keine Nullstellen besitzen) (a. a. O. S. 28).
+        </p>
+        <p>
+            Diese drei Sätze und die weitere, vermöge <xref ref="ludwig-1916-eq-1"/> und <xref ref="ludwig-1916-eq-2"/> aus unseren früheren Bemerkungen (<m>\mathfrak{A}_1, \mathfrak{A}_2, \cdots \mathfrak{A}_r, \mathfrak{B}</m> haben keinen gemeinsamen Teiler, und es können <m>\mathfrak{B}</m> zu <m>\mathfrak{U}_x</m>, <m>\mathfrak{B}</m> zu <m>\mathfrak{Z}_x</m> und <m>\mathfrak{U}_x</m> zu <m>\mathfrak{Z}_x</m> als relativ prim vorausgesetzt werden) folgende Tatsache, wonach an jeder in <m>\mathfrak{B}</m> enthaltenen Stelle <m>(\alpha_\varrho, \beta_\varrho)</m> mindestens eine der Funktionen <m>R_\lambda(x, y)</m> die Maximalordnungszahl <m>n_\varrho</m> des Unendlichwerdens an dieser Stelle wirklich besitzt, lassen sich, wie leicht ersichtlich dahin zusammenfassen, daß es wegen der geforderten eindeutigen Umkehrbarkeit von <xref ref="ludwig-1916-eq-I" text="custom">(I)</xref> möglich sein muß, die Konstanten <m>C_{\lambda i}</m> für die lineare Substitution <xref ref="ludwig-1916-eq-4"/> so zu bestimmen, daß in jeder der für die Funktionen <m>\varphi_\lambda(x, y)</m> <m>(\lambda = 1, 2, \cdots r)</m> geltenden Gleichungen <xref ref="ludwig-1916-eq-6"/> je zwei der vier Polygone <m>\mathfrak{A}_\lambda'</m>, <m>\mathfrak{B}</m>, <m>\mathfrak{U}_x</m>, <m>\mathfrak{Z}_x</m> relativ prim zueinander sind, und daß überdies <m>\mathfrak{A}_1', \mathfrak{A}_2', \cdots \mathfrak{A}_r'</m> keinen gemeinsamen Teiler besitzen.
+        </p>
+        <p>
+            Hiermit ist offenbar eine bedeutende Vereinfachung gewonnen, denn, wenn man wollte, könnte man sich ja, wie aus dem im vorigen Paragraphen Gesagten hervorgeht, die <m>\varphi_\lambda(x, y)</m> von vornherein an Stelle der <m>R_\lambda(x, y)</m> als Integranden des Ansatzes <xref ref="ludwig-1916-eq-I" text="custom">(I)</xref> für die weiteren Untersuchungen eingeführt denken.
+        </p>
+        <p>
+            Unser letztes Resultat lehrt unmittelbar, daß die <m>\mathfrak{A}_\lambda'</m> vermöge <xref ref="ludwig-1916-eq-6"/> das Aggregat der im Endlichen gelegenen Nullstellen der <m>\varphi_\lambda(x, y)</m> bilden. Da nun durch die Wahl der <m>C_{\lambda i}</m> noch das Weitere erreicht werden kann, daß die sämtlichen <m>\tau_\lambda</m> im Endlichen gelegenen Nullstellen <m>(a_i^{(\lambda)}, b_i^{(\lambda)})</m> <m>(i = 1, 2, \cdots \tau_\lambda)</m> von <m>\varphi_\lambda(x, y)</m> lauter Nullstellen 1. Ordnung sind (a. a. O. S. 43), so stimmt <m>\tau_\lambda</m> offenbar mit dem Grad <m>a_\lambda'</m> von <m>\mathfrak{A}_\lambda'</m> überein, so daß die Gleichungen <xref ref="ludwig-1916-eq-7"/> hier übergehen in
+            <!-- Original: (8) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-8" number="yes">\tau_\lambda = b + 2(p - 1) \qquad (\lambda = 1, 2, \cdots r).</mrow>
+            </md>
+        </p>
+        <!-- page 368 (PDF 58) -->
+        <p>
+            Genau so wie in der zitierten Abhandlung (a. a. O. S. 92 und 93) folgt auch für ein ganz beliebiges <m>r</m>, daß die Annahme <m>\tau_\lambda \gt 2(r - 1)</m> mit der eindeutigen Umkehrbarkeit von <xref ref="ludwig-1916-eq-I" text="custom">(I)</xref> unvereinbar ist (für <m>r = 1</m> deckt sich diese Behauptung schon mit unserer obigen Feststellung, wonach in diesem Falle der Integrand im Endlichen überhaupt nicht verschwinden darf), wodurch wir vermöge <xref ref="ludwig-1916-eq-8"/> die Relation <m>r \geq \frac{b}{2} + p</m> erhalten. Als eine notwendige Bedingung für die eindeutige Umkehrbarkeit von <xref ref="ludwig-1916-eq-I" text="custom">(I)</xref> ergibt sich also weiterhin, daß
+            <!-- Original: (9) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-9" number="yes">b + p - 1 \geq r \geq \frac{b}{2} + p</mrow>
+            </md>
+            sein muß, eine Beziehung, die für den Fall <m>r = 1</m>, <m>p \geq 1</m> sofort das interessante Korollar liefert, daß dann <m>b = 0</m> und <m>p = 1</m> sein muß, d. h.: <em>wenn man nur ein Integral allein in Betracht zieht, so sind von allen Abelschen Integralen die elliptischen Integrale 1. Gattung die einzigen eindeutig umkehrbaren</em>.
+        </p>
+        <p>
+            Aus <xref ref="ludwig-1916-eq-8"/> und <xref ref="ludwig-1916-eq-9"/> folgt <m>\tau_\lambda \geq r - 1 + p</m>; für alle Fälle <m>p \geq 1</m> muß also <m>\tau_\lambda \geq r</m> sein. Betrachtet man demgemäß z. B. die ersten <m>r</m> Nullstellen <m>(a_\varkappa^{(\lambda)}, b_\varkappa^{(\lambda)})</m> <m>(\varkappa = 1, 2, \cdots r)</m> von <m>\varphi_\lambda(x, y)</m>, so ergibt sich aus
+            <md>
+                <mrow>\varphi_\lambda(a_\varkappa^{(\lambda)}, b_\varkappa^{(\lambda)}) = \sum_{i=1}^{r} C_{\lambda i} R_i(a_\varkappa^{(\lambda)}, b_\varkappa^{(\lambda)}) = 0 \qquad (\varkappa = 1, 2, \cdots r)</mrow>
+            </md>
+            daß die Determinante <m>|R_i(a_\varkappa^{(\lambda)}, b_\varkappa^{(\lambda)})|_{(i, \varkappa = 1, 2, \cdots r)}</m> verschwinden muß, und man übersieht unmittelbar, daß die Matrix
+            <md>
+                <mrow>\left\{ \begin{matrix} R_1(a_1^{(\lambda)}, b_1^{(\lambda)}), \amp R_1(a_2^{(\lambda)}, b_2^{(\lambda)}), \amp \cdots \amp R_1(a_{\tau_\lambda}^{(\lambda)}, b_{\tau_\lambda}^{(\lambda)}) \\ R_2(a_1^{(\lambda)}, b_1^{(\lambda)}), \amp R_2(a_2^{(\lambda)}, b_2^{(\lambda)}), \amp \cdots \amp R_2(a_{\tau_\lambda}^{(\lambda)}, b_{\tau_\lambda}^{(\lambda)}) \\ \cdots \amp \cdots \amp \cdots \amp \cdots \\ R_r(a_1^{(\lambda)}, b_1^{(\lambda)}), \amp R_r(a_2^{(\lambda)}, b_2^{(\lambda)}), \amp \cdots \amp R_r(a_{\tau_\lambda}^{(\lambda)}, b_{\tau_\lambda}^{(\lambda)}) \end{matrix} \right\}</mrow>
+            </md>
+            höchstens den Rang <m>r - 1</m> haben kann. Ich habe nun früher (a. a. O. S. 43, 46 ff.; die Zahl <m>p</m> kann auch hierbei durch ein beliebiges <m>r</m> ersetzt werden) gezeigt, daß man die <m>C_{\lambda i}</m> ohne die Erfüllung der übrigen Bedingungen preiszugeben auch so wählen kann, daß die aus den ersten <m>r - 1</m> Zeilen und <m>r - 1</m> Kolonnen der Matrix gebildete Determinante von Null verschieden ist. Gesetzt nun, diese Wahl sei so getroffen, so lehrt eine einfache Stetigkeitsbetrachtung (indem man z. B. die <m>C_{\lambda i}</m> als Funktionen einer Variablen <m>t</m> betrachtet, welche für ein bestimmtes <m>t = t_0</m> die gewählten Werte annehmen, und für die Wahl anderer <m>t</m>-Werte ein genügend kleines Gebiet um <m>t_0</m> abgrenzt usw.), daß man durch eine geringe
+            <!-- page 369 (PDF 59) -->
+            Variation der <m>C_{\lambda i}</m> auch bewirken kann, daß unter Erfüllung aller übrigen Bedingungen sämtliche Determinanten <m>(r - 1)^{\text{ten}}</m> Grades, die aus obiger Matrix gebildet werden können, von Null verschieden sind.
+        </p>
+        <p>
+            Man kann daher für jeden Wert <m>\varrho = 1, 2, \cdots \tau_\lambda - (r - 1)</m> stets <m>r - 1</m> Größen <m>k_{\varrho i}^{(\lambda)}</m> <m>(i = 1, 2, \cdots r - 1)</m> eindeutig durch die <m>r</m> nicht homogenen linearen Gleichungen
+            <!-- Original: (10) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-10" number="yes">\sum_{i=1}^{r-1} k_{\varrho i}^{(\lambda)} R_\mu\left(a_i^{(\lambda)}, b_i^{(\lambda)}\right) = - R_\mu\left(a_{r-1+\varrho}^{(\lambda)}, b_{r-1+\varrho}^{(\lambda)}\right) \qquad (\mu = 1, 2, \cdots r)</mrow>
+            </md>
+            definieren, denn hierin hat sowohl das Koeffizientensystem der linken Seiten als auch das durch Hinzunahme der rechten Seiten sich ergebende vollständige Koeffizientensystem den Rang <m>r - 1</m>, der also mit der Anzahl der Unbekannten übereinstimmt. Setzt man dann, wenn <m>(a, b)</m> irgend eine Stelle der Riemannschen Fläche bedeutet, zur Abkürzung
+            <md>
+                <mrow>\left( \frac{d\varphi_\lambda(x, y)}{dx} \right)_{(x, y) = (a, b)} = \varphi_\lambda'(a, b),</mrow>
+            </md>
+            so ergibt sich in genau derselben Weise, wie ich es für analoge Bedingungen in meiner früheren Abhandlung (a. a. O. S. 82<ndash/>88) gezeigt habe, daß der Ansatz <xref ref="ludwig-1916-eq-I" text="custom">(I)</xref> nur dann eindeutig umkehrbar sein kann, wenn die Relationen
+            <!-- Original: (11) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-11" number="yes">\sum_{i=1}^{r-1} k_{\varrho i}^{(\lambda)} k_{\sigma i}^{(\lambda)} \varphi_\lambda'\left(a_i^{(\lambda)}, b_i^{(\lambda)}\right) = \begin{cases} - \varphi_\lambda'\left(a_{r-1+\varrho}^{(\lambda)}, b_{r-1+\varrho}^{(\lambda)}\right), \amp \varrho = \sigma \\ 0, \amp \varrho \neq \sigma \end{cases}</mrow>
+                <mrow>(\varrho, \sigma = 1, 2, \cdots \tau_\lambda - (r - 1))</mrow>
+            </md>
+            erfüllt sind.
+        </p>
+        <p>
+            Die Forderungen, welche an die gewählten <m>C_{\lambda i}</m> gestellt werden müssen, laufen sämtlich darauf hinaus, daß gewisse Relationen seitens der <m>C_{\lambda i}</m> <em>nicht</em> erfüllt werden. Da wir nun die Wahl in der verlangten Weise treffen konnten, so läßt sich offenbar um jedes der gewählten <m>C_{\lambda i}</m> ein kleines Gebiet abgrenzen, derart, daß die Werte der <m>C_{\lambda i}</m> diesen Gebieten nunmehr ganz willkürlich entnommen werden dürfen.
+        </p>
+        <!-- The summary below is set in italics with no heading (PDF 59-60); marked up as a theorem. The parenthesis "(der Fall b = 1 ...)" in item 1 is upright in the print. -->
+        <theorem xml:id="ludwig-1916-thm-necessary">
+            <statement>
+                <p>
+                    Es haben sich also bisher die folgenden notwendigen Bedingungen für die eindeutige Umkehrbarkeit des Ansatzes <xref ref="ludwig-1916-eq-I" text="custom">(I)</xref> ergeben:
+                    <ol marker="1.">
+                        <li xml:id="ludwig-1916-cond-1">
+                            Es muß in allen Fällen <m>r \geq p</m> sein, und zwar ist erforderlich, daß, je nachdem <m>b = 0</m>, oder <m>b \geq 2</m> ist, in bezug auf <m>r</m> die Gleichung <m>r = p</m>, oder die Relation <m>b + p - 1 \geq r \geq \frac{b}{2} + p</m> besteht (der Fall <m>b = 1</m> kommt ja überhaupt nicht in Betracht, da es logarithmisch unendlich werdende Integrale mit nur einer Unendlichkeitsstelle bekanntlich nicht gibt);
+                        </li>
+                        <!-- page 370 (PDF 60) -->
+                        <li xml:id="ludwig-1916-cond-2">
+                            für unabhängig voneinander gewählte Konstante <m>C_{\lambda i}</m> <m>(i, \lambda = 1, 2, \cdots r)</m> müssen die durch <xref ref="ludwig-1916-eq-4"/> definierten Funktionen <m>\varphi_\lambda(x, y)</m> den symbolischen Gleichungen <xref ref="ludwig-1916-eq-6"/> genügen, worin je zwei der vier Polygone <m>\mathfrak{A}_\lambda'</m>, <m>\mathfrak{B}</m>, <m>\mathfrak{U}_x</m>, <m>\mathfrak{Z}_x</m> relativ prim zueinander sind, während <m>\mathfrak{A}_1', \mathfrak{A}_2', \cdots \mathfrak{A}_r'</m> keinen gemeinsamen Teiler besitzen;
+                        </li>
+                        <li xml:id="ludwig-1916-cond-3">
+                            für unabhängige Werte <m>C_{\lambda i}</m> haben die <m>\varphi_\lambda(x, y)</m> im Endlichen genau <m>\tau_\lambda = b + 2(p - 1)</m> einfache Nullstellen <m>(a_i^{(\lambda)}, b_i^{(\lambda)})</m> <m>(i = 1, 2, \cdots \tau_\lambda)</m>, zwischen denen die Relationen <xref ref="ludwig-1916-eq-11"/> bestehen müssen, wenn die Größen <m>k_{\varrho i}^{(\lambda)} \begin{pmatrix} \varrho = 1, 2, \cdots \tau_\lambda - (r - 1) \\ i = 1, 2, \cdots r - 1 \end{pmatrix}</m> durch die Gleichungen <xref ref="ludwig-1916-eq-10"/> definiert werden.
+                        </li>
+                    </ol>
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="ludwig-1916-sec-3">
+        <title/>
+        <!-- The italic words of this sentence (PDF 60) state a result inside running prose, with upright asides; kept as emphasis in the paragraph. -->
+        <p>
+            <em>In den speziellen Fällen, wo <m>r</m> seinen Minimalwert <m>\frac{b}{2} + p</m> hat,</em> und wo demnach <m>\tau_\lambda = 2(r - 1)</m> ist, <em>lassen sich die Relationen</em> <xref ref="ludwig-1916-eq-11"/> in der früher von mir dargelegten Weise (a. a. O. S. 89, 90, 91) <em>auf die einfache Form</em>
+            <!-- Original: (12) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-12" number="yes">\sum_{i=1}^{2(r-1)} \frac{R_\mu\left(a_i^{(\lambda)}, b_i^{(\lambda)}\right) R_\nu\left(a_i^{(\lambda)}, b_i^{(\lambda)}\right)}{\varphi_\lambda'\left(a_i^{(\lambda)}, b_i^{(\lambda)}\right)} = 0 \qquad (\mu, \nu = 1, 2, \cdots r)</mrow>
+            </md>
+            <em>bringen</em>. Da nun hierbei, wie wir sahen, die <m>C_{\lambda i}</m> in
+            <md>
+                <mrow>\varphi_\lambda'(a_i^{(\lambda)}, b_i^{(\lambda)}) = \sum_{i=1}^{r} C_{\lambda i} R_i'(a_i^{(\lambda)}, b_i^{(\lambda)})</mrow>
+            </md>
+            unabhängig voneinander sind, so würde sich jede der Gleichungen <xref ref="ludwig-1916-eq-12"/> unmittelbar in mehrere, die <m>C_{\lambda i}</m> nicht mehr enthaltende Relationen zerlegen lassen, wenn die Stellen <m>(a_i^{(\lambda)}, b_i^{(\lambda)})</m> nicht selbst wieder Funktionen der <m>C_{\lambda i}</m> wären. Es muß daher erst eine Elimination dieser Stellen bewirkt werden, was in überraschend einfacher Weise mit Hilfe des Residuensatzes gelingt. Wendet man nämlich diesen Satz auf die Funktion
+            <md>
+                <mrow>F(x, y) = \frac{R_\mu(x, y) R_\nu(x, y)}{\varphi_\lambda(x, y)}</mrow>
+            </md>
+            an, so folgt, da wegen <xref ref="ludwig-1916-eq-1"/> und <xref ref="ludwig-1916-eq-6"/> die symbolische Gleichung
+            <md>
+                <mrow>\frac{R_\mu R_\nu}{\varphi_\lambda} = \frac{\mathfrak{A}_\mu \mathfrak{A}_\nu \mathfrak{U}_x \mathfrak{U}_x}{\mathfrak{A}_\lambda' \mathfrak{B} \mathfrak{Z}_x}</mrow>
+            </md>
+            besteht, und deshalb <m>F(x, y)</m> Residuen nur an den Stellen von <m>\mathfrak{B}</m> und <m>\mathfrak{A}_\lambda'</m> besitzen kann, daß in leicht verständlicher Bezeichnungsweise
+            <!-- page 371 (PDF 61) -->
+            <md>
+                <mrow>\sum_{(\mathfrak{A}_\lambda')} \operatorname{Resid} F(x, y) + \sum_{(\mathfrak{B})} \operatorname{Resid} F(x, y) = 0</mrow>
+            </md>
+            sein muß. Nun ist, wie sofort zu sehen, <m>\sum_{(\mathfrak{A}_\lambda')} \operatorname{Resid} F(x, y)</m> mit der linken Seite der betreffenden Gleichung <xref ref="ludwig-1916-eq-12"/> identisch, <em>woraus sich wegen dieser Gleichung das Resultat</em>
+            <md>
+                <mrow>\sum_{(\mathfrak{B})} \operatorname{Resid} \frac{R_\mu(x, y) R_\nu(x, y)}{\varphi_\lambda(x, y)} = 0</mrow>
+            </md>
+            <em>ergibt</em>. An den Stellen <m>(\alpha_\varrho, \beta_\varrho)</m> von <m>\mathfrak{B}</m> gelten aber wegen <xref ref="ludwig-1916-eq-2"/> Entwicklungen von der Form
+            <!-- As printed: the second factor of each expansion is (x - a_rho), with a Latin a, where the first factor has alpha (PDF 61, read at 600 dpi). -->
+            <md>
+                <mrow>\left\{ \begin{aligned} \amp R_i(x, y) = (x - \alpha_\varrho)^{-n_\varrho} \sum_{\varkappa=0}^{\infty} c_{i\varkappa}^{(\varrho)} (x - a_\varrho)^\varkappa \qquad (i = 1, 2, \cdots r), \\ \amp \varphi_\lambda(x, y) = (x - \alpha_\varrho)^{-n_\varrho} \sum_{\varkappa=0}^{\infty} \left( \sum_{i=1}^{r} C_{\lambda i} c_{i\varkappa}^{(\varrho)} \right) (x - a_\varrho)^\varkappa. \end{aligned} \right.</mrow>
+            </md>
+            Hierin sind die Koeffizienten <m>c_{i\varkappa}^{(\varrho)}</m> wohlbestimmte Konstanten, und wir wissen, daß <m>\sum_{i=1}^{r} C_{\lambda i} c_{i0}^{(\varrho)} \neq 0</m> sein muß. Deshalb ist auch <m>\frac{1}{\varphi_\lambda(x, y)}</m> in der Umgebung von <m>(\alpha_\varrho, \beta_\varrho)</m> in der Form
+            <md>
+                <mrow>\frac{1}{\varphi_\lambda(x, y)} = (x - \alpha_\varrho)^{n_\varrho} \sum_{\varkappa=0}^{\infty} \lambda_\varkappa^{(\varrho)} (x - \alpha_\varrho)^\varkappa</mrow>
+            </md>
+            darstellbar, und eine einfache Rechnung lehrt, daß hierin für die Koeffizienten <m>\lambda_\varkappa^{(\varrho)}</m> die Beziehungen
+            <!-- Original: (13) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-13" number="yes">\left\{ \begin{aligned} \amp \lambda_0^{(\varrho)} = \frac{1}{\sum_{i=1}^{r} C_{\lambda i} c_{i0}^{(\varrho)}}, \\ \amp \lambda_\varkappa^{(\varrho)} = \sum_{\sigma=1}^{\varkappa} \frac{(-1)^\sigma}{\left( \sum_{i=1}^{r} C_{\lambda i} c_{i0}^{(\varrho)} \right)^{\sigma+1}} \sum_{(\varkappa_1, \varkappa_2, \cdots \varkappa_\sigma)} \left[ \left( \sum_{i=1}^{r} C_{\lambda i} c_{i\varkappa_1}^{(\varrho)} \right) \left( \sum_{i=1}^{r} C_{\lambda i} c_{i\varkappa_2}^{(\varrho)} \right) \cdots \right. \\ \amp \qquad\qquad \left. \cdots \left( \sum_{i=1}^{r} C_{\lambda i} c_{i\varkappa_\sigma}^{(\varrho)} \right) \right] \qquad (\varkappa = 1, 2, \cdots) \end{aligned} \right.</mrow>
+            </md>
+            bestehen, vorausgesetzt, daß wir in <m>\sum_{(\varkappa_1, \varkappa_2, \cdots \varkappa_\sigma)}</m> die Summation auf alle diejenigen Werte <m>\varkappa_1, \varkappa_2, \cdots \varkappa_\sigma = 1, 2, \cdots</m> erstrecken, welche die Gleichung
+            <md>
+                <mrow>\varkappa_1 + \varkappa_2 + \cdots + \varkappa_\sigma = \varkappa</mrow>
+            </md>
+            <!-- page 372 (PDF 62) -->
+            erfüllen. Es besitzt dann, wie leicht zu sehen, <m>F(x, y)</m> an der Stelle <m>(\alpha_\varrho, \beta_\varrho)</m> das Residuum
+            <md>
+                <mrow>\sum_{\tau=0}^{n_\varrho - 1} \sum_{\varkappa=0}^{\tau} c_{\mu\varkappa}^{(\varrho)} c_{\nu, \tau-\varkappa}^{(\varrho)} \lambda_{n_\varrho - 1 - \tau}^{(\varrho)},</mrow>
+            </md>
+            und vermöge <xref ref="ludwig-1916-eq-2"/> geht daher die Gleichung <m>\sum_{(\mathfrak{B})} \operatorname{Resid} F(x, y) = 0</m> über in
+            <md>
+                <mrow>\sum_{\varrho=1}^{l} \sum_{\tau=0}^{n_\varrho - 1} \sum_{\varkappa=0}^{\tau} c_{\mu\varkappa}^{(\varrho)} c_{\nu, \tau-\varkappa}^{(\varrho)} \lambda_{n_\varrho - 1 - \tau}^{(\varrho)} = 0.</mrow>
+            </md>
+            <em>Diese für <m>\mu, \nu = 1, 2, \cdots r</m> zu spezialisierenden Gleichungen nehmen aber in Verbindung mit</em> <xref ref="ludwig-1916-eq-13"/>, <em>wenn man mit den Nennern heraufmultipliziert, die Form <m>G_{\mu\nu}(C_{\lambda 1}, C_{\lambda 2}, \cdots C_{\lambda r}) = 0</m> an, worin <m>G_{\mu\nu}</m> eine ganze rationale Funktion der angegebenen Argumente bedeutet</em>. Da nun diese Argumente unabhängig voneinander sind, so muß von jedem aus ihnen gebildeten Terme, welcher in der letzten Gleichung vorkommt, der Koeffizient verschwinden, so daß <m>G_{\mu\nu} = 0</m> <em>in der Tat in eine Reihe von Relationen zerfällt, welche die <m>C_{\lambda i}</m> nicht mehr enthalten</em>. Die Aufstellung dieser Relationen, <em>deren jede eine notwendige Bedingung für die eindeutige Umkehrbarkeit des Ansatzes</em> <xref ref="ludwig-1916-eq-I" text="custom">(I)</xref> <em>im Falle <m>r = \frac{b}{2} + p</m> bildet</em>, soll wegen Weitläufigkeit der Rechnung hier nicht durchgeführt werden. Eine Schwierigkeit prinzipieller Natur kann bei dieser Durchführung nicht mehr auftreten, und erleichtert wird sie jedenfalls, wenn man die selbstverständlichen Beziehungen
+            <md>
+                <mrow>\sum_{\varrho=1}^{l} c_{\mu, n_\varrho - 1}^{(\varrho)} = 0 \quad \text{und} \quad \sum_{\varrho=1}^{l} c_{\nu, n_\varrho - 1}^{(\varrho)} = 0</mrow>
+            </md>
+            hinzunimmt, die sich aus <m>\sum_{(\mathfrak{B})} \operatorname{Resid} R_i(x, y) = 0</m> für <m>i = \mu, \nu</m> ergeben.
+        </p>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="ludwig-1916-sec-4">
+        <title/>
+        <p>
+            Ich will jetzt zeigen, daß die sogenannte Hauptdeterminante
+            <md>
+                <mrow>D(R_1, R_2, \cdots R_r) = \begin{vmatrix} R_1, \amp R_2, \amp \cdots R_r \\ R_1', \amp R_2', \amp \cdots R_r' \\ \cdots \amp \cdots \amp \cdots \\ R_1^{(r-1)}, \amp R_2^{(r-1)}, \amp \cdots R_r^{(r-1)} \end{vmatrix}</mrow>
+            </md>
+            der <m>r</m> Funktionen <m>R_\lambda = R_\lambda(x, y)</m> <m>(\lambda = 1, 2, \cdots r)</m>, welche in der Theorie der linearen Differentialgleichungen eine so große Rolle spielt, auch für unser Problem von Bedeutung ist, und zwar insofern, als ihre Nullstellen weitere
+            <!-- page 373 (PDF 63) -->
+            notwendige Bedingungen der eindeutigen Umkehrbarkeit von <xref ref="ludwig-1916-eq-I" text="custom">(I)</xref> für ganz beliebige <m>r</m> liefern. Es sei nämlich <m>(x, y) = (a, b)</m> eine Nullstelle dieser Hauptdeterminante, welche ja nicht identisch verschwinden kann, da die <m>R_\lambda(x, y)</m>, wie wir sahen, linear unabhängig sein müssen, so geht <xref ref="ludwig-1916-eq-I" text="custom">(I)</xref> bei Entwicklung der rechts stehenden Integrale in der Umgebung von
+            <md>
+                <mrow>(x_\varkappa, y_\varkappa) = (a, b) \qquad (\varkappa = 1, 2, \cdots r),</mrow>
+            </md>
+            wenn wir der Einfachheit halber voraussetzen, daß <m>(a, b)</m> in keinem der drei Polygone <m>\mathfrak{Z}_x</m>, <m>\mathfrak{U}_x</m>, <m>\mathfrak{B}</m> enthalten ist, nach dem Taylorschen Satze, wie leicht ersichtlich, über in
+            <!-- Original: (IV) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-IV">v_\lambda - C_\lambda = \sum_{i=1}^{\infty} \frac{1}{i!} R_\lambda^{(i-1)}(a, b) \left[ \sum_{\varkappa=1}^{r} (x_\varkappa - a)^i \right] \qquad (\lambda = 1, 2, \cdots r), \tag{IV}</mrow>
+            </md>
+            worin die <m>C_\lambda</m>, nachdem über die Integrationskurven bis in die Umgebung der Stelle <m>(a, b)</m> in irgend einer Weise verfügt ist, wohlbestimmte Größen bedeuten, die sich durch Zusammenfassung der Integrationskonstanten ergeben. Die Form von <xref ref="ludwig-1916-eq-IV" text="custom">(IV)</xref> drängt offenbar dazu, die <m>r</m> Potenzsummen <m>s_i = \sum_{\varkappa=1}^{r} (x_\varkappa - a)^i</m> <m>(i = 1, 2, \cdots r)</m> an Stelle von <m>x_\varkappa</m> <m>(\varkappa = 1, 2, \cdots r)</m> als Variable einzuführen, da sich bekanntlich alle übrigen in <xref ref="ludwig-1916-eq-IV" text="custom">(IV)</xref> auftretenden Potenzsummen <m>\sum_{\varkappa=1}^{r} (x_\varkappa - a)^i</m> <m>(i = r + 1, r + 2, \cdots)</m> als ganze rationale Funktionen von <m>s_i</m> <m>(i = 1, 2, \cdots r)</m> darstellen lassen, so daß die rechten Seiten von <xref ref="ludwig-1916-eq-IV" text="custom">(IV)</xref> auch hinsichtlich dieser neuen Variablen eindeutig und nach dem Taylorschen Satze entwickelbar sein müssen. Auf diesen Satz brauchen wir aber hier, um z. B. das Aggregat der Terme <m>2^{\text{ter}}</m> Dimension in <m>s_1, s_2, \cdots s_r</m> zu bestimmen, nicht ausdrücklich zu rekurrieren, denn, da, wie sofort gezeigt werden soll, solche Terme nur in einer endlichen Anzahl von Gliedern in <xref ref="ludwig-1916-eq-IV" text="custom">(IV)</xref>, nämlich nur in den <m>r</m> Gliedern
+            <md>
+                <mrow>\frac{1}{i!} R_\lambda^{(i-1)}(a, b) \left[ \sum_{\varkappa=1}^{r} (x_\varkappa - a)^i \right] \qquad (i = r + 1, r + 2, \cdots 2r)</mrow>
+            </md>
+            auftreten können, wenn man sich alle Potenzsummen durch <m>s_1, s_2, \cdots s_r</m> ausgedrückt denkt, so ist es offenbar angängig, das fragliche Aggregat durch Einsammlung der betreffenden Terme in diesen Gliedern direkt aus <xref ref="ludwig-1916-eq-IV" text="custom">(IV)</xref> zu bilden. Dazu nämlich, daß ein Term von der Form <m>A_{\mu\nu}^{(i)} s_\mu s_\nu</m>, worin <m>A_{\mu\nu}^{(i)}</m> den entsprechenden numerischen Koeffizienten bedeutet, in
+            <md>
+                <mrow>\sum_{\varkappa=1}^{r} (x_\varkappa - a)^i \qquad (i = r + 1, r + 2, \cdots)</mrow>
+            </md>
+            <!-- page 374 (PDF 64) -->
+            auftreten kann, ist notwendig, daß sich aus <m>1, 2, \cdots r</m> zwei Zahlen <m>\mu</m>, <m>\nu</m> wählen lassen, für welche <m>\mu + \nu = i</m> ist, da ja <m>s_\mu</m> und <m>s_\nu</m> hinsichtlich der <m>x_\varkappa - a</m> die Dimension <m>\mu</m> resp. <m>\nu</m> besitzen. Mithin muß, damit diese Wahl getroffen werden kann, tatsächlich <m>i \leq 2r</m> sein, und man überzeugt sich leicht, daß für jedes <m>i = r + 1, r + 2, \cdots 2r</m> genau die <m>2r - i + 1</m> Wertepaare <m>\mu = \sigma</m>, <m>\nu = i - \sigma</m> <m>(\sigma = r, r - 1, \cdots i - r)</m> die gestellte Bedingung erfüllen. Hierbei ist jedoch zu bedenken, daß die Produkte <m>s_\mu s_\nu</m> und <m>s_\nu s_\mu</m> nicht voneinander verschieden sind, und daß man daher, wenn <m>\alpha_{\mu\nu}^{(i)}</m> den aus der Algebra als bekannt anzusehenden Zahlenkoeffizienten des Gliedes mit <m>s_\mu s_\nu</m> in <m>\sum_{\varkappa=1}^{r} (x_\varkappa - a)^i</m> bedeutet, die Koeffizienten <m>A_{\mu\nu}^{(i)}</m> durch die Relationen
+            <!-- Original: (14) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-14" number="yes">\left\{ \begin{aligned} \amp \alpha_{\mu\nu}^{(i)} = 2A_{\mu\nu}^{(i)} = 2A_{\nu\mu}^{(i)}, \ \mu \neq \nu, \\ \amp \alpha_{\mu\nu}^{(i)} = A_{\mu\nu}^{(i)}, \ \mu = \nu \end{aligned} \right.</mrow>
+            </md>
+            zu definieren hat.
+        </p>
+        <p>
+            Unter dieser Voraussetzung folgt dann unmittelbar aus dem Vorstehenden, daß
+            <md>
+                <mrow>\sum_{i=r+1}^{2r} \sum_{\sigma=i-r}^{r} \frac{1}{i!} R_\lambda^{(i-1)}(a, b) A_{\sigma, i-\sigma}^{(i)} s_\sigma s_{i-\sigma}</mrow>
+            </md>
+            das gesuchte Aggregat der Terme <m>2^{\text{ter}}</m> Dimension hinsichtlich <m>s_1, s_2, \cdots s_r</m> bildet, und daß daher <xref ref="ludwig-1916-eq-IV" text="custom">(IV)</xref> durch die angewandte Substitution übergeht in
+            <!-- Original: (V) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-V">v_\lambda - C_\lambda = \sum_{\varrho=1}^{r} \frac{1}{\varrho!} R_\lambda^{(\varrho-1)}(a, b) s_\varrho + \sum_{i=r+1}^{2r} \sum_{\sigma=i-r}^{r} \frac{1}{i!} R_\lambda^{(i-1)}(a, b) A_{\sigma, i-\sigma}^{(i)} s_\sigma s_{i-\sigma} + P_\lambda \tag{V}</mrow>
+                <mrow>(\lambda = 1, 2, \cdots r),</mrow>
+            </md>
+            worin die <m>P_\lambda</m> Potenzreihen sind, welche, mit den Gliedern <m>3^{\text{ter}}</m> Dimension beginnend, nach ganzen positiven Potenzen von <m>s_1, s_2, \cdots s_r</m> fortschreiten.
+        </p>
+        <p>
+            Wir hatten nun angenommen, es sei
+            <md>
+                <mrow>[D(R_1, R_2, \cdots R_r)]_{(x, y) = (a, b)} = 0</mrow>
+            </md>
+            und setzen weiter voraus, daß die Hauptdeterminante <m>D(R_1, R_2, \cdots R_{r-1})</m> der ersten <m>r - 1</m> Funktionen an der Stelle <m>(x, y) = (a, b)</m> von Null verschieden ist. Es gilt also auch für die Determinanten
+            <md>
+                <mrow>\left| \frac{1}{\varrho!} R_\lambda^{(\varrho-1)}(a, b) \right|_{(\lambda, \varrho = 1, 2, \cdots r)} \quad \text{und} \quad \left| \frac{1}{\varrho!} R_\lambda^{(\varrho-1)}(a, b) \right|_{(\lambda, \varrho = 1, 2, \cdots r-1)}</mrow>
+            </md>
+            daß die erste verschwindet, die zweite dagegen nicht Null ist.
+        </p>
+        <!-- page 375 (PDF 65) -->
+        <p>
+            Folglich sind die <m>r</m> linearen Funktionen
+            <md>
+                <mrow>\sum_{\varrho=1}^{r} \frac{1}{\varrho!} R_\lambda^{(\varrho-1)}(a, b) s_\varrho \qquad (\lambda = 1, 2, \cdots r)</mrow>
+            </md>
+            linear abhängig voneinander, und es muß insbesondere eine Beziehung von der Form
+            <!-- Original: (15) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-15" number="yes">\sum_{\varrho=1}^{r} \frac{1}{\varrho!} R_r^{(\varrho-1)}(a, b) s_\varrho = \sum_{\tau=1}^{r-1} k_\tau \sum_{\varrho=1}^{r} \frac{1}{\varrho!} R_\tau^{(\varrho-1)}(a, b) s_\varrho</mrow>
+            </md>
+            bestehen, wobei sich für die Konstanten <m>k_\tau</m>, indem man hierin rechts und links die Koeffizienten von <m>s_\varrho</m> <m>(\varrho = 1, 2, \cdots r - 1)</m> vergleicht, sofort die Gleichungen <m>\sum_{\tau=1}^{r-1} R_\tau^{(\varrho-1)}(a, b) k_\tau = R_r^{(\varrho-1)}(a, b)</m> <m>(\varrho = 1, 2, \cdots r - 1)</m>, also die Werte
+            <!-- Original: (16) -->
+            <!-- As printed: no comma between R_r and R_{tau+1} in the numerator; the subscript tau+1 is small and read as tau by the sense (PDF 65). -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-16" number="yes">k_\tau = \left[ \frac{D(R_1, R_2, \cdots, R_{\tau-1}, R_r R_{\tau+1}, \cdots R_{r-1})}{D(R_1, R_2, \cdots R_{r-1})} \right]_{(x, y) = (a, b)} \qquad (\tau = 1, 2, \cdots r - 1)</mrow>
+            </md>
+            ergeben. Die Relation <xref ref="ludwig-1916-eq-15"/> gestattet es, die rechte Seite von <xref ref="ludwig-1916-eq-V" text="custom">(V)</xref> durch eine lineare Substitution auf eine Form zu bringen, in der die erste Potenz einer Variablen verschwunden ist.
+        </p>
+        <p>
+            Setzen wir nämlich gemäß <xref ref="ludwig-1916-eq-15"/>
+            <!-- Original: (17) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-17" number="yes">\left\{ \begin{aligned} \amp u_\lambda = \sum_{\varrho=1}^{r} \frac{1}{\varrho!} R_\lambda^{(\varrho-1)}(a, b) s_\varrho \qquad (\lambda = 1, 2, \cdots r - 1), \\ \amp u_r = s_r, \end{aligned} \right.</mrow>
+            </md>
+            worin die Substitutionsdeterminante offenbar den Wert
+            <md>
+                <mrow>\left| \frac{1}{\varrho!} R_\lambda^{(\varrho-1)}(a, b) \right|_{(\lambda, \varrho = 1, 2, \cdots r-1)} \neq 0</mrow>
+            </md>
+            hat, so ergibt sich eindeutig eine Umkehrung
+            <!-- Original: (18) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-18" number="yes">s_\varrho = \sum_{\lambda=1}^{r} a_{\varrho\lambda} u_\lambda \qquad (\varrho = 1, 2, \cdots r),</mrow>
+            </md>
+            worin wegen der letzten Gleichung <xref ref="ludwig-1916-eq-17"/> d. h. wegen <m>s_r = u_r</m> insbesondere <m>a_{rr} = 1</m> ist, während die Konstanten <m>a_{1r}, a_{2r}, \cdots a_{r-1, r}</m> auf die es uns in <xref ref="ludwig-1916-eq-18"/> allein ankommt, am einfachsten auf folgende Art gefunden werden: Die ersten <m>r - 1</m> Gleichungen <xref ref="ludwig-1916-eq-17"/> lassen sich wegen <m>s_r = u_r</m> in der Form
+            <md>
+                <mrow>u_i = \sum_{\varrho=1}^{r-1} \frac{1}{\varrho!} R_i^{(\varrho-1)}(a, b) s_\varrho + \frac{1}{r!} R_i^{(r-1)}(a, b) u_r \qquad (i = 1, 2, \cdots r - 1)</mrow>
+            </md>
+            <!-- page 376 (PDF 66) -->
+            schreiben, und hiervon geht die rechte Seite mit Hilfe von <xref ref="ludwig-1916-eq-18"/> über in
+            <md>
+                <mrow>\sum_{\lambda=1}^{r-1} \left[ \sum_{\varrho=1}^{r-1} \frac{1}{\varrho!} R_i^{(\varrho-1)}(a, b) a_{\varrho\lambda} \right] u_\lambda + \left[ \sum_{\varrho=1}^{r-1} \frac{1}{\varrho!} R_i^{(\varrho-1)}(a, b) a_{\varrho r} + \frac{1}{r!} R_i^{(r-1)}(a, b) \right] u_r.</mrow>
+            </md>
+            Subtrahiert man also von diesem Ausdruck <m>u_i</m>, so muß die Differenz für jeden Wert <m>i = 1, 2, \cdots r - 1</m> verschwinden. Da aber die <m>u_1, u_2, \cdots u_r</m> wegen <xref ref="ludwig-1916-eq-17"/> und <xref ref="ludwig-1916-eq-18"/> unabhängig voneinander sind, so können diese linearen Beziehungen zwischen ihnen nur bestehen, wenn die Koeffizienten einzeln Null sind. Wir setzen demgemäß die Koeffizienten von <m>u_r</m> gleich Null und sehen nunmehr, daß die gesuchten Größen <m>a_{\varrho r}</m> eindeutig durch die Gleichungen
+            <!-- Original: (19) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-19" number="yes">\left\{ \begin{aligned} \amp \sum_{\varrho=1}^{r-1} \frac{1}{\varrho!} R_i^{(\varrho-1)}(a, b) a_{\varrho r} = - \frac{1}{r!} R_i^{(r-1)}(a, b) \qquad (i = 1, 2, \cdots r - 1) \\ \amp \qquad\qquad a_{rr} = 1 \end{aligned} \right.</mrow>
+            </md>
+            definiert werden, denn die Auflösungsdeterminante ist, wie wir wissen, von Null verschieden. Aus <xref ref="ludwig-1916-eq-15"/> folgt
+            <md>
+                <mrow>\sum_{\varrho=1}^{r} \frac{1}{\varrho!} R_r^{(\varrho-1)}(a, b) s_\varrho = \sum_{\tau=1}^{r-1} k_\tau u_\tau.</mrow>
+            </md>
+            Mithin erhalten wir, wenn wir jetzt die Substitution <xref ref="ludwig-1916-eq-17"/>, <xref ref="ludwig-1916-eq-18"/> auf <xref ref="ludwig-1916-eq-V" text="custom">(V)</xref> wirklich anwenden und dabei von den Gliedern <m>2^{\text{ter}}</m> Dimension speziell das Glied mit <m>u_r^2</m> hervortreten lassen, ohne jede Schwierigkeit das Resultat
+            <!-- Original: (VI) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-VI">v_\lambda - C_\lambda = c_{\lambda 1} u_1 + c_{\lambda 2} u_2 + \cdots + c_{\lambda, r-1} u_{r-1} + c_{\lambda r} u_r^2 + G_\lambda(u_1, u_2, \cdots u_r) \tag{VI}</mrow>
+                <mrow>(\lambda = 1, 2, \ldots r),</mrow>
+            </md>
+            worin die Koeffizienten <m>c_{\lambda\varrho}</m> definiert sind durch
+            <!-- Original: (20) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-20" number="yes">\left\{ \begin{aligned} \amp c_{\lambda\varrho} = \begin{cases} 1, \amp \lambda = \varrho \\ 0, \amp \lambda \neq \varrho \end{cases} \amp\amp (\lambda, \varrho = 1, 2, \cdots r - 1), \\ \amp c_{r\varrho} = k_\varrho \amp\amp (\varrho = 1, 2, \cdots r - 1), \\ \amp c_{\lambda r} = \sum_{i=r+1}^{2r} \sum_{\sigma=i-r}^{r} \frac{1}{i!} R_\lambda^{(i-1)}(a, b) A_{\sigma, i-\sigma}^{(i)} a_{\sigma r} a_{i-\sigma, r} \amp\amp (\lambda = 1, 2, \cdots r), \end{aligned} \right.</mrow>
+            </md>
+            während die Ausdrücke <m>G_\lambda(u_1, u_2, \cdots u_r)</m> nach ganzen positiven Potenzen von <m>u_1, u_2, \cdots u_r</m> fortschreitende Potenzreihen darstellen, deren Glieder wenigstens von der <m>2^{\text{ten}}</m> Dimension hinsichtlich dieser Größen sind, wobei <m>u_r</m> in den von <m>u_1, u_2, \cdots u_{r-1}</m> unabhängigen Gliedern mindestens in der
+            <!-- page 377 (PDF 67) -->
+            <m>3^{\text{ten}}</m> Potenz auftritt. Gesetzt nun, es hätte die Determinante <m>|c_{\lambda\varrho}|_{(\lambda, \varrho = 1, 2, \cdots r)}</m> einen von Null verschiedenen Wert, so würde sich aus einem von mir früher bewiesenen ganz allgemeinen Satze (a. a. O. S. 16, 17) ergeben, daß zu unabhängig voneinander gewählten Werten <m>v_1, v_2, \cdots v_r</m> zwei verschiedene Wertsysteme für <m>u_1, u_2, \cdots u_r</m> und folglich wegen <xref ref="ludwig-1916-eq-17"/> und <xref ref="ludwig-1916-eq-18"/> auch zwei verschiedene Wertsysteme für <m>s_1, s_2, \cdots s_r</m> gehören, welche die Gleichungen <xref ref="ludwig-1916-eq-VI" text="custom">(VI)</xref> resp. <xref ref="ludwig-1916-eq-V" text="custom">(V)</xref> befriedigen. Da aber die <m>s</m> die ersten <m>r</m> Potenzsummen von <m>x_1 - a, x_2 - a, \cdots x_r - a</m> sind, so gehören zu zwei verschiedenen Systemen von <m>s_1, s_2, \cdots s_r</m> zwei Systeme von <m>x_1, x_2, \cdots x_r</m>, welche auch abgesehen von der Reihenfolge der Elemente wesentlich voneinander verschieden sind. Da diese nun die Gleichungen <xref ref="ludwig-1916-eq-IV" text="custom">(IV)</xref> und folglich mit Hinzunahme entsprechender <m>y</m>-Werte gemäß der für <m>y</m> an der Stelle <m>(a, b)</m> geltenden Entwicklung auch den Ansatz <xref ref="ludwig-1916-eq-I" text="custom">(I)</xref> für unabhängige <m>v_\lambda</m> befriedigen, so resultiert ein Widerspruch zu der geforderten eindeutigen Umkehrbarkeit. Die Annahme <m>|c_{\lambda\varrho}|_{(\lambda, \varrho = 1, 2, \cdots r)} = 0</m><!-- As printed: "= 0" (read at 600 dpi: no vertical stroke), though the sense calls for the not-equal sign, PDF 67. --> ist mithin ausgeschlossen, diese Determinante muß also verschwinden, was, wenn man in ihr von der letzten Zeile alle vorhergehenden, nachdem man sie resp. mit <m>k_1, k_2, \cdots k_{r-1}</m> multipliziert hat, abzieht, wegen <xref ref="ludwig-1916-eq-20"/> sofort <em>die Gleichung</em>
+            <!-- Original: (21) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-21" number="yes">\sum_{\tau=1}^{r-1} k_\tau \left[ \sum_{i=r+1}^{2r} \sum_{\sigma=i-r}^{r} \frac{1}{i!} R_\tau^{(i-1)}(a, b) A_{\sigma, i-\sigma}^{(i)} a_{\sigma r} a_{i-\sigma, r} \right]</mrow>
+                <mrow>\qquad = \sum_{i=r+1}^{2r} \sum_{\sigma=i-r}^{r} \frac{1}{i!} R_r^{(i-1)}(a, b) A_{\sigma, i-\sigma}^{(i)} a_{\sigma r} a_{i-\sigma, r}</mrow>
+            </md>
+            <em>als eine weitere notwendige Bedingung für die eindeutige Umkehrbarkeit des Ansatzes</em> <xref ref="ludwig-1916-eq-I" text="custom">(I)</xref> <em>ergibt. Hierin bedeutet also <m>(a, b)</m> eine Nullstelle der Hauptdeterminante <m>D(R_1, R_2, \cdots R_r)</m>, während die Größen <m>k_\tau</m>, <m>A_{\sigma, i-\sigma}^{(i)}</m>, <m>a_{\sigma r}</m>, <m>a_{i-\sigma, r}</m> resp. durch</em> <xref ref="ludwig-1916-eq-16"/>, <xref ref="ludwig-1916-eq-14"/> <em>und</em> <xref ref="ludwig-1916-eq-19"/> <em>definiert sind</em>.
+        </p>
+        <p>
+            Man sieht also, daß die Ermittelung notwendiger Bedingungen der eindeutigen Umkehrbarkeit einen Weg bilden kann, der zur Entdeckung wesentlich neuer Eigenschaften gewisser Integrale führt, denn selbstverständlich gilt jeder Satz, der sich hierbei als ein notwendiger herausstellt, ohne weiteres für alle Systeme von Integranden, von denen (wie z. B. von den Integranden 1. Gattung) schon bekannt ist, daß sie ein eindeutig lösbares Umkehrproblem konstituieren.
+        </p>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="ludwig-1916-sec-5">
+        <title/>
+        <p>
+            Um nun endlich auch zu <em>hinreichenden</em> Bedingungen für die Eindeutigkeit der Umkehrung von <xref ref="ludwig-1916-eq-I" text="custom">(I)</xref> zu gelangen, sollen hinsichtlich der
+            <!-- page 378 (PDF 68) -->
+            dort auftretenden Integrale <m>\int_{(c_\varkappa, d_\varkappa)}^{(x_\varkappa, y_\varkappa)} R_\lambda(x, y)\, dx</m> zunächst gewisse einschränkende Voraussetzungen gemacht werden. In dieser Beziehung legt die Tatsache, daß sich jedes beliebige Abelsche Integral linear durch Elementarintegrale und Integrale <m>1^{\text{ter}}</m> Gattung darstellen läßt, den Gedanken nahe, die Untersuchung mit solchen Integralen zu beginnen. Es sei also <m>J_\lambda(x, y)</m> <m>(\lambda = 1, 2, \cdots p)</m>, ein vollständiges System von linear unabhängigen Integralen <m>1^{\text{ter}}</m> Gattung; es sei ferner
+            <md>
+                <mrow>E_{\mathrm{II}}^{(\nu)}(x, y; \alpha, \beta) \qquad (\nu = 0, 1, 2, \ldots)</mrow>
+            </md>
+            ein Elementarintegral <m>2^{\text{ter}}</m> Gattung von der Ordnung <m>\nu</m>, an dessen Unendlichkeitsstelle <m>(\alpha, \beta)</m> eine Entwicklung von der Form
+            <md>
+                <mrow>E_{\mathrm{II}}^{(\nu)} = \frac{C}{(x - \alpha)^{\nu+1}} + P(x - \alpha)</mrow>
+            </md>
+            gilt, wo <m>P</m> eine gewöhnliche Potenzreihe bedeutet, und es sei
+            <md>
+                <mrow>E_{\mathrm{III}}(x, y; \alpha^{(1)}, \beta^{(1)}; \alpha^{(2)}, \beta^{(2)})</mrow>
+            </md>
+            ein Elementarintegral <m>3^{\text{ter}}</m> Gattung mit den Unendlichkeitsstellen <m>(\alpha^{(1)}, \beta^{(1)})</m>, <m>(\alpha^{(2)}, \beta^{(2)})</m> und den dort bestehenden Entwicklungen
+            <md>
+                <mrow>E_{\mathrm{III}} = \left\{ \begin{aligned} - \amp c \log (x - \alpha^{(1)}) + P_1(x - \alpha^{(1)}), \\ \amp c \log (x - \alpha^{(2)}) + P_2(x - \alpha^{(2)}) \end{aligned} \right.</mrow>
+            </md>
+            worin von <m>P_1</m>, <m>P_2</m> dasselbe gilt wie von <m>P</m>. Daß hierbei die Unendlichkeitsstellen als im Endlichen gelegen und als verschieden von den Verzweigungsstellen vorausgesetzt werden, involviert nach <xref ref="ludwig-1916-sec-1" text="custom">§ 1</xref> keine Beeinträchtigung der Allgemeinheit, und ebensowenig wird diese dann beeinträchtigt, wenn für die Koeffizienten <m>C</m> und <m>c</m>, was nunmehr geschehen soll, die speziellen Werte <m>C = \nu!</m>, <m>c = 1</m> gewählt werden, denn durch Multiplizieren der Gleichungen <xref ref="ludwig-1916-eq-I" text="custom">(I)</xref> mit entsprechenden numerischen Faktoren, was für die Frage nach der eindeutigen Umkehrbarkeit offenbar völlig belanglos ist, läßt sich dies stets verifizieren. Wir untersuchen demnach als Spezialisierung von <xref ref="ludwig-1916-eq-I" text="custom">(I)</xref> den Ansatz
+            <!-- Original: (VII) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-VII">\left\{ \begin{aligned} v_\lambda \amp = \sum_{\varkappa=1}^{r} \int_{(c_\varkappa, d_\varkappa)}^{(x_\varkappa, y_\varkappa)} dJ_\lambda(x, y) \amp\amp (\lambda = 1, 2, \cdots p), \\ w_\varrho^{(\varrho_\mu)} \amp = \sum_{\varkappa=1}^{r} \int_{(c_\varkappa, d_\varkappa)}^{(x_\varkappa, y_\varkappa)} dE_{\mathrm{II}}^{(\varrho_\mu)}(x, y; \alpha_\varrho, \beta_\varrho) \amp\amp \begin{pmatrix} \varrho = 1, 2, \cdots l \\ \mu = 1, 2, \cdots m_\varrho \end{pmatrix}, \\ \omega_\sigma \amp = \sum_{\varkappa=1}^{r} \int_{(c_\varkappa, d_\varkappa)}^{(x_\varkappa, y_\varkappa)} dE_{\mathrm{III}}(x, y; \alpha_\sigma^{(1)}, \beta_\sigma^{(1)}; \alpha_\sigma^{(2)}, \beta_\sigma^{(2)}) \amp\amp \left( \sigma = 1, 2, \cdots r - \left(p + \sum_{\varrho=1}^{l} m_\varrho\right) \right). \end{aligned} \right. \tag{VII}</mrow>
+            </md>
+            <!-- page 379 (PDF 69) -->
+            Dabei ist gemäß der für das Polygon <m>\mathfrak{B}</m> geltenden Gleichung <xref ref="ludwig-1916-eq-2"/> zu postulieren, daß die Unendlichkeitsstellen <m>(\alpha_\sigma^{(1)}, \beta_\sigma^{(1)})</m>, <m>(\alpha_\sigma^{(2)}, \beta_\sigma^{(2)})</m> sämtlich dem System <m>(\alpha_1, \beta_1), (\alpha_2, \beta_2), \cdots (\alpha_l, \beta_l)</m> angehören, und daß für jedes <m>\varrho</m> unter den voneinander verschiedenen Zahlen <m>\varrho_1, \varrho_2, \cdots \varrho_{m_\varrho}</m> die Zahl <m>n_\varrho - 2</m> als Maximalwert wirklich vorkommt. Damit die lineare Unabhängigkeit der in <xref ref="ludwig-1916-eq-VII" text="custom">(VII)</xref> auftretenden Integranden gesichert ist, setzen wir ferner voraus, daß von allen Stellenpaaren <m>(\alpha_\sigma^{(1)}, \beta_\sigma^{(1)})</m>, <m>(\alpha_\sigma^{(2)}, \beta_\sigma^{(2)})</m><!-- The last superscript (2) is broken in the print, PDF 69. --> <m>(\sigma = 1, 2, \cdots)</m> die zweite Stelle in keinem der vorhergehenden Paare auftritt. Im Übrigen können innerhalb der durch diese Bedingungen statuierten Grenzen die Zahlen <m>m_\varrho</m>, <m>\varrho_\mu</m> als ganze positive Zahlen beliebig gewählt werden. Dasselbe gilt von der Anzahl der Integralsummen <m>\omega_\sigma</m>, welche, wenn etwa in <m>\mathfrak{B}</m> jede Stelle mehrfach auftritt, z. B. auch ganz verschwinden darf.
+        </p>
+        <p>
+            Wir denken uns jetzt <m>p</m> Stellen <m>(x, y) = (\gamma_i, \delta_i)</m> <m>(i = 1, 2, \cdots p)</m> willkürlich aber fest gewählt und nach der Theorie des Jacobischen Umkehrproblems die Stellen <m>(x, y) = (\xi_i, \eta_i)</m> <m>(i = 1, 2, \cdots p)</m> so bestimmt, daß
+            <!-- Original: (22) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-22" number="yes">- v_\lambda = \sum_{i=1}^{p} \int_{(\gamma_i, \delta_i)}^{(\xi_i, \eta_i)} dJ_\lambda(x, y) \qquad (\lambda = 1, 2, \cdots p)</mrow>
+            </md>
+            ist, wodurch die Integrationswege bis zu einem gewissen Grade mitbestimmt sind. Hierauf berechnen wir für dieselben Wege die Größen
+            <md>
+                <mrow>\bar{w}_\varrho^{(\varrho_\mu)} = \sum_{i=1}^{p} \int_{(\gamma_i, \delta_i)}^{(\xi_i, \eta_i)} dE_{\mathrm{II}}^{(\varrho_\mu)}(x, y; \alpha_\varrho, \beta_\varrho) \quad \text{und} \quad \bar{\omega}_\sigma = \sum_{i=1}^{p} \int_{(\gamma_i, \delta_i)}^{(\xi_i, \eta_i)} dE_{\mathrm{III}}(x, y; \alpha_\sigma^{(1)}, \beta_\sigma^{(1)}; \alpha_\sigma^{(2)}, \beta_\sigma^{(2)}).</mrow>
+            </md>
+            Ist nun <m>(x_\varkappa, y_\varkappa)</m> <m>(\varkappa = 1, 2, \cdots, r)</m> irgend ein Lösungssystem von <xref ref="ludwig-1916-eq-VII" text="custom">(VII)</xref>, so folgt, daß bei Festhaltung der hierdurch fixierten Integrationswege die Gleichungen
+            <!-- Original: (23), (24), (25) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-23" number="yes">\sum_{\varkappa=1}^{r} \int_{(c_\varkappa, d_\varkappa)}^{(x_\varkappa, y_\varkappa)} dJ_\lambda(x, y) + \sum_{i=1}^{p} \int_{(\gamma_i, \delta_i)}^{(\xi_i, \eta_i)} dJ_\lambda(x, y) = 0 \qquad (\lambda = 1, 2, \cdots p),</mrow>
+                <mrow xml:id="ludwig-1916-eq-24" number="yes">\sum_{\varkappa=1}^{r} \int_{(c_\varkappa, d_\varkappa)}^{(x_\varkappa, y_\varkappa)} dE_{\mathrm{II}}^{(\varrho_\mu)}(x, y; \alpha_\varrho, \beta_\varrho) + \sum_{i=1}^{p} \int_{(\gamma_i, \delta_i)}^{(\xi_i, \eta_i)} dE_{\mathrm{II}}^{(\varrho_\mu)}(x, y; \alpha_\varrho, \beta_\varrho) = w_\varrho^{(\varrho_\mu)} + \bar{w}_\varrho^{(\varrho_\mu)}</mrow>
+                <mrow>\qquad \begin{pmatrix} \varrho = 1, 2, \cdots l \\ \mu = 1, 2, \cdots m_\varrho \end{pmatrix},</mrow>
+                <mrow xml:id="ludwig-1916-eq-25" number="yes">\sum_{\varkappa=1}^{r} \int_{(c_\varkappa, d_\varkappa)}^{(x_\varkappa, y_\varkappa)} dE_{\mathrm{III}}(x, y; \alpha_\sigma^{(1)}, \beta_\sigma^{(1)}; \alpha_\sigma^{(2)}, \beta_\sigma^{(2)})</mrow>
+                <mrow>\qquad + \sum_{i=1}^{p} \int_{(\gamma_i, \delta_i)}^{(\xi_i, \eta_i)} dE_{\mathrm{III}}(x, y; \alpha_\sigma^{(1)}, \beta_\sigma^{(1)}; \alpha_\sigma^{(2)}, \beta_\sigma^{(2)}) = \omega_\sigma + \bar{\omega}_\sigma</mrow>
+                <mrow>\qquad \left( \sigma = 1, 2, \cdots, r - \left(p + \sum_{\varrho=1}^{l} m_\varrho\right) \right)</mrow>
+            </md>
+            <!-- page 380 (PDF 70) -->
+            bestehen. Nach dem Satz von der Umkehrung des Abelschen Theorems ergibt sich aus <xref ref="ludwig-1916-eq-23"/> die Existenz einer rationalen Funktion <m>R(x, y)</m> von <m>x</m> und <m>y</m>, welche an den Stellen <m>(x_\varkappa, y_\varkappa)</m> <m>(\varkappa = 1, 2, \cdots r)</m>, <m>(\xi_i, \eta_i)</m> <m>(i = 1, 2, \cdots p)</m> erster Ordnung verschwindet, an den Stellen <m>(c_\varkappa, d_\varkappa)</m> <m>(\varkappa = 1, 2, \cdots r)</m>, <m>(\gamma_i, \delta_i)</m> <m>(i = 1, 2, \cdots p)</m> erster Ordnung unendlich wird und sonst überall einen endlichen, von Null verschiedenen Wert besitzt. Wendet man nun das Abelsche Theorem unter Zugrundelegung dieser Funktion auf die linken Seiten von <xref ref="ludwig-1916-eq-24"/> und <xref ref="ludwig-1916-eq-25"/> an, so erhält man das System von <m>r - p</m> Relationen
+            <!-- Original: (26) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-26" number="yes">\left\{ \begin{aligned} \amp w_\varrho^{(\varrho_\mu)} + \bar{w}_\varrho^{(\varrho_\mu)} = - \left[ \frac{d^{\varrho_\mu}}{dx^{\varrho_\mu}} \frac{R'(x, y)}{R(x, y)} \right]_{(x, y) = (\alpha_\varrho, \beta_\varrho)} \amp\amp \begin{pmatrix} \varrho = 1, 2, \cdots l \\ \mu = 1, 2, \cdots m_\varrho \end{pmatrix}, \\ \amp \qquad e^{\omega_\sigma + \bar{\omega}_\sigma} = \frac{R(\alpha_\sigma^{(2)}, \beta_\sigma^{(2)})}{R(\alpha_\sigma^{(1)}, \beta_\sigma^{(1)})} \amp\amp \left( \sigma = 1, 2, \cdots r - \left(p + \sum_{\varrho=1}^{l} m_\varrho\right) \right), \end{aligned} \right.</mrow>
+            </md>
+            denn, da in <xref ref="ludwig-1916-eq-23"/> keine Periodizitätsmoduln hinzutreten, kann dies auch in <xref ref="ludwig-1916-eq-24"/> und <xref ref="ludwig-1916-eq-25"/> bei Anwendung des Abelschen Theorems nicht der Fall sein, weil dieses Hinzutreten nur von den Integrationswegen abhängt, von den Integranden aber bekanntlich unabhängig ist.
+        </p>
+        <p>
+            Wir sehen somit, daß nach Annahme willkürlicher Werte für <m>v_\lambda</m>, <m>w_\varrho^{(\varrho_\mu)}</m>, <m>\omega_\sigma</m> jedes Lösungssystem von <xref ref="ludwig-1916-eq-VII" text="custom">(VII)</xref> mit den von <m>(\xi_i, \eta_i)</m> <m>(i = 1, 2, \cdots p)</m> verschiedenen Nullstellen einer algebraischen Funktion <m>R(x, y)</m> übereinstimmen muß, welche folgende drei Bedingungen erfüllt:
+            <ol marker="1.">
+                <li xml:id="ludwig-1916-bed-1">Sie wird an den <m>r + p</m> Stellen <m>(c_\varkappa, d_\varkappa)</m> <m>(\varkappa = 1, 2, \cdots r)</m>, <m>(\gamma_i, \delta_i)</m> <m>(i = 1, 2, \cdots p)</m> erster Ordnung unendlich und hat sonst überall einen endlichen Wert.</li>
+                <li xml:id="ludwig-1916-bed-2">Sie verschwindet an den <m>p</m> Stellen <m>(\xi_i, \eta_i)</m> <m>(i = 1, 2, \cdots, p)</m>.</li>
+                <li xml:id="ludwig-1916-bed-3">Ihre Koeffizienten genügen den <m>r - p</m> Relationen <xref ref="ludwig-1916-eq-26"/>.</li>
+            </ol>
+        </p>
+        <p>
+            Jetzt sei umgekehrt <m>R(x, y)</m> eine algebraische Funktion, welche diese drei Bedingungen erfüllt, so folgt leicht mit Hilfe des Abelschen Theorems, daß ihre von <m>(\xi_i, \eta_i)</m> <m>(i = 1, 2, \cdots p)</m> verschiedenen Nullstellen <m>(x_\varkappa, y_\varkappa)</m> <m>(\varkappa = 1, 2, \cdots r)</m> bei entsprechender Wahl der Integrationswege auch wirklich eine Lösung der Gleichungen <xref ref="ludwig-1916-eq-VII" text="custom">(VII)</xref> bilden, und man übersieht sofort, daß diese Gleichungen genau so viele Lösungen besitzen als, abgesehen von einem konstanten Faktor, voneinander verschiedene Funktionen <m>R(x, y)</m> gebildet werden können, welche den angegebenen drei Bedingungen genügen.
+        </p>
+        <p>
+            Aus der Theorie der Abelschen Integrale ist nun bekannt, daß jede algebraische Funktion <m>R(x, y)</m>, die die erste der drei Bedingungen erfüllt, notwendig von der Form
+            <!-- Original: (27) -->
+            <!-- The Z of (27) is an upright sans-serif capital in the print, set as \mathsf{Z}. -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-27" number="yes">R(x, y) = C_1 \mathsf{Z}_1 + C_2 \mathsf{Z}_2 + \cdots + C_{r+p} \mathsf{Z}_{r+p} + C_{r+p+1}</mrow>
+            </md>
+            sein muß, wo <m>\mathsf{Z}_1, \mathsf{Z}_2, \cdots \mathsf{Z}_{r+p}</m> passend gewählte Normalintegrale zweiter
+            <!-- page 381 (PDF 71) -->
+            Gattung sind, während die <m>r + p + 1</m> Konstanten <m>C_1, C_2, \cdots C_{r+p+1}</m> an <m>p</m> homogene lineare Gleichungen gebunden sind, welche sich auf das notwendige Verschwinden der Periodizitätsmoduln beziehen, und welche wegen der Unabhängigkeit der ursprünglich gewählten Stellen <m>(\gamma_i, \delta_i)</m> <m>(i = 1, 2, \cdots p)</m> als linear unabhängig vorausgesetzt werden können. Zu diesen <m>p</m> Gleichungen treten wegen der zweiten Bedingung weitere <m>p</m> homogene lineare Gleichungen, die für unabhängige Werte der <m>v_\lambda</m> und der hieraus resultierenden Stellen <m>(\xi_i, \eta_i)</m> <m>(i = 1, 2, \cdots p)</m> ebenfalls voneinander und von den vorigen unabhängig sein müssen. Was endlich die Relationen <xref ref="ludwig-1916-eq-26"/> anbelangt, denen die Koeffizienten <m>C</m> wegen der dritten Bedingung außerdem noch genügen müssen, so sind dies für diese Koeffizienten <m>r - p</m> algebraische Relationen, welche für unabhängige Werte der <m>w_\varrho^{(\varrho_\mu)}</m> und <m>\omega_\sigma</m> sowohl von den früheren Gleichungen als auch untereinander unabhängig sind, da in jeder derselben eine solche aus den Größen <m>w_\varrho^{(\varrho_\mu)}</m>, <m>\omega_\sigma</m> auftritt, welche in den übrigen Gleichungen nicht enthalten ist. Wir haben also zur Bestimmung der allein in Betracht kommenden <m>r + p</m> Verhältnisse der Koeffizienten <m>C_1, C_2, \cdots C_{r+p+1}</m> <m>r + p</m> algebraische Relationen, also genau so viele algebraische Bedingungen wie Unbekannte, und nach unseren obigen Darlegungen ergibt sich hieraus sofort, <em>daß das System</em> <xref ref="ludwig-1916-eq-VII" text="custom">(VII)</xref> <em>im allgemeinen endlich vieldeutig umkehrbar ist</em>, aber mindestens in allen denjenigen Fällen eine eindeutige Umkehrbarkeit besitzen wird, in denen sich die <m>\sum_{\varrho=1}^{l} m_\varrho</m> ersten Gleichungen <xref ref="ludwig-1916-eq-26"/> auf ein ihnen äquivalentes System linearer Gleichungen reduzieren lassen, denn die übrigen Gleichungen <xref ref="ludwig-1916-eq-26"/> sind, wie unmittelbar ersichtlich, von vornherein schon linear und homogen in den Konstanten <m>C</m>. Eine solche Reduzierbarkeit tritt nun sicher z. B. dann ein, wenn in <xref ref="ludwig-1916-eq-VII" text="custom">(VII)</xref> für jedes <m>\varrho</m> die Beziehung <m>m_\varrho = n_\varrho - 1</m> besteht, so daß, weil es auf die Reihenfolge der Gleichungen <xref ref="ludwig-1916-eq-VII" text="custom">(VII)</xref> nicht ankommt, <m>\varrho_\mu = \mu - 1 = 0, 1, 2, \cdots n_\varrho - 2</m> gesetzt werden kann, denn da ganz allgemein, wie sich durch vollständige Induktion leicht verifizieren läßt,
+            <md>
+                <mrow>\frac{d^i}{dx^i} \left( \frac{R'}{R} \right) = \frac{\frac{d^{i+1} R}{dx^{i+1}}}{R} + G_i \left( \frac{R'}{R}, \frac{d}{dx} \left( \frac{R'}{R} \right), \frac{d^2}{dx^2} \left( \frac{R'}{R} \right), \cdots \frac{d^{i-1}}{dx^{i-1}} \left( \frac{R'}{R} \right) \right) \qquad (i = 1, 2, \cdots)</mrow>
+            </md>
+            ist, wo <m>G_i</m> eine ganze rationale Funktion der angegebenen Argumente bedeutet, so folgt aus der zuletzt gemachten Voraussetzung, daß die beliebig aus <xref ref="ludwig-1916-eq-26"/> herausgegriffene Gleichung
+            <!-- The subscript of beta in "(alpha_rho, beta_rho)" is faint in the print, PDF 71. -->
+            <md>
+                <mrow>w_\varrho^{(\varrho_\mu)} + \bar{w}_\varrho^{(\varrho_\mu)} = - \left[ \frac{d^{\varrho_\mu}}{dx^{\varrho_\mu}} \left( \frac{R'}{R} \right) \right]_{(x, y) = (\alpha_\varrho, \beta_\varrho)}</mrow>
+            </md>
+            <!-- page 382 (PDF 72) -->
+            mit Hinzunahme der übrigen Gleichungen übergeht in
+            <md>
+                <mrow>\left( \frac{d^{\varrho_\mu + 1} R}{dx^{\varrho_\mu + 1}} \right)_{(x, y) = (\alpha_\varrho, \beta_\varrho)} + R(\alpha_\varrho, \beta_\varrho) \Bigl[ G_{\varrho_\mu} \Bigl( - \bigl( w_\varrho^{(0)} + \bar{w}_\varrho^{(0)} \bigr), - \bigl( w_\varrho^{(1)} + \bar{w}_\varrho^{(1)} \bigr), \cdots</mrow>
+                <mrow>\qquad \cdots - \bigl( w_\varrho^{(\varrho_\mu - 1)} + \bar{w}_\varrho^{(\varrho_\mu - 1)} \bigr) \Bigr) + w_\varrho^{(\varrho_\mu)} + \bar{w}_\varrho^{(\varrho_\mu)} \Bigr] = 0,</mrow>
+            </md>
+            also wegen <xref ref="ludwig-1916-eq-27"/> in der Tat in eine lineare homogene Gleichung für <m>C_1, C_2, \cdots C_{r+p+1}</m>, wie wir behauptet hatten.
+        </p>
+        <p>
+            Daß die auf diesem Wege gewonnenen <m>r + p</m> homogenen linearen Gleichungen für <m>C_1, C_2, \cdots C_{r+p+1}</m> linear unabhängig voneinander sind, oder, was dasselbe, den Rang <m>r + p</m> besitzen und daher in bezug auf die <m>r + p</m> Verhältnisse der Größen <m>C_1, C_2, \cdots C_{r+p+1}</m> in der Tat eindeutig gelöst werden können, soll nunmehr noch durch eine Determinantenuntersuchung ausführlich bewiesen werden:
+        </p>
+        <p>
+            Versteht man allgemein unter <m>\mathsf{Z}(x, y; a, b)</m> das Normalintegral zweiter Gattung, welches an der Stelle <m>(x, y) = (a, b)</m> erster Ordnung unendlich wird, so ist die Relation <xref ref="ludwig-1916-eq-27"/>, wenn wir noch der bequemeren Schreibweise wegen <m>(\gamma_i, \delta_i) = (c_{r+i}, d_{r+i})</m> <m>(i = 1, 2, \cdots p)</m> setzen, gleichbedeutend mit
+            <md>
+                <mrow>R(x, y) = \sum_{\mu=1}^{r+p} C_\mu \mathsf{Z}(x, y; c_\mu, d_\mu) + C_{r+p+1}.</mrow>
+            </md>
+            Bezeichnet man also die Integranden der <m>p</m> Normalintegrale 1. Gattung mit <m>\psi_i(x, y)</m> <m>(i = 1, 2, \cdots p)</m>, so sind, damit das Verschwinden der Periodizitätsmoduln für <m>R(x, y)</m> gesichert wird, nach bekannten Sätzen zunächst die <m>p</m> Gleichungen
+            <!-- Original: (a) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-a">\sum_{\mu=1}^{r+p} C_\mu \psi_i(c_\mu, d_\mu) = 0 \qquad (i = 1, 2, \cdots p) \tag{a}</mrow>
+            </md>
+            seitens der <m>C</m> zu erfüllen; die nächsten <m>p</m> Gleichungen lauten
+            <!-- Original: (b) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-b">\sum_{\mu=1}^{r+p} C_\mu \mathsf{Z}(\xi_i, \eta_i; c_\mu, d_\mu) + C_{r+p+1} = 0 \qquad (i = 1, 2, \cdots p). \tag{b}</mrow>
+            </md>
+            Es folgen jetzt die <m>\sum_{\varrho=1}^{l} (n_\varrho - 1)</m> Gleichungen, welche, ursprünglich nicht linear, durch das angegebene Verfahren auf lineare Gleichungen reduziert werden konnten. Setzt man zur Abkürzung
+            <!-- page 383 (PDF 73) -->
+            <md>
+                <mrow>W_\varrho^{(\varrho_\mu)} = G_{\varrho_\mu} \Bigl( - \bigl( w_\varrho^{(0)} + \bar{w}_\varrho^{(0)} \bigr), - \bigl( w_\varrho^{(1)} + \bar{w}_\varrho^{(1)} \bigr), \cdots - \bigl( w_\varrho^{(\varrho_\mu - 1)} + \bar{w}_\varrho^{(\varrho_\mu - 1)} \bigr) \Bigr)</mrow>
+                <mrow>\qquad + w_\varrho^{(\varrho_\mu)} + \bar{w}_\varrho^{(\varrho_\mu)},</mrow>
+            </md>
+            so daß die Unabhängigkeit der <m>w_\varrho^{(\varrho_\mu)}</m> auch diejenige der <m>W_\varrho^{(\varrho_\mu)}</m> nach sich zieht, so sind dies die Gleichungen
+            <!-- Original: (c) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-c">\sum_{\mu=1}^{r+p} C_\mu \bigl[ W_\varrho^{(\varrho_\mu)} \mathsf{Z}(\alpha_\varrho, \beta_\varrho; c_\mu, d_\mu) + \mathsf{Z}^{(\varrho_\mu + 1)}(\alpha_\varrho, \beta_\varrho; c_\mu, d_\mu) \bigr] \tag{c}</mrow>
+                <mrow>\qquad + C_{r+p+1} W_\varrho^{(\varrho_\mu)} = 0 \qquad \begin{pmatrix} \varrho = 1, 2, \cdots l \\ \varrho_\mu = 0, 1, \cdots n_\varrho - 2 \end{pmatrix},</mrow>
+            </md>
+            <!-- The footnote mark *) is printed inside display (c), after its closing parenthesis; PreTeXt allows no footnote in mathematics, so the note hangs on the word after the display (PDF 73). -->
+            wobei<!-- Original: footnote *), PDF 73 --><fn xml:id="ludwig-1916-fn-2">Hierbei darf der Index <m>\mu</m> von <m>\varrho_\mu</m> nicht mit dem gleichlautenden Summationsbuchstaben verwechselt werden.</fn> unter <m>\mathsf{Z}^{(\varrho_\mu + 1)}(\alpha_\varrho, \beta_\varrho; c_\mu, d_\mu)</m> der Wert
+            <md>
+                <mrow>\left[ \frac{d^{\varrho_\mu + 1}}{dx^{\varrho_\mu + 1}} \mathsf{Z}(x, y; c_\mu, d_\mu) \right]_{(x, y) = (\alpha_\varrho, \beta_\varrho)}</mrow>
+            </md>
+            zu verstehen ist. Endlich haben wir noch die <m>r - \left( p + \sum_{\varrho=1}^{l} (n_\varrho - 1) \right)</m> letzten Gleichungen <xref ref="ludwig-1916-eq-26"/> hinzuzufügen, welche, wenn <m>e^{\omega_\sigma + \bar{\omega}_\sigma} = \Omega_\sigma</m> gesetzt wird, so daß wegen der <m>\omega_\sigma</m> auch die <m>\Omega_\sigma</m> unabhängige Größen sind, die Form
+            <!-- Original: (d) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-d">\sum_{\mu=1}^{r+p} C_\mu \bigl[ \Omega_\sigma \mathsf{Z}(\alpha_\sigma^{(1)}, \beta_\sigma^{(1)}; c_\mu, d_\mu) - \mathsf{Z}(\alpha_\sigma^{(2)}, \beta_\sigma^{(2)}; c_\mu, d_\mu) \bigr] + C_{r+p+1} (\Omega_\sigma - 1) = 0 \tag{d}</mrow>
+                <mrow>\qquad \left( \sigma = 1, 2, \cdots r - \left(p + \sum_{\varrho=1}^{l} (n_\varrho - 1)\right) \right)</mrow>
+            </md>
+            annehmen. Um nun zu zeigen, daß das aus <xref ref="ludwig-1916-eq-a" text="custom">(a)</xref>, <xref ref="ludwig-1916-eq-b" text="custom">(b)</xref>, <xref ref="ludwig-1916-eq-c" text="custom">(c)</xref>, <xref ref="ludwig-1916-eq-d" text="custom">(d)</xref> bestehende System von <m>r + p</m> linearen homogenen Gleichungen wirklich den Rang <m>r + p</m> besitzt, genügt es zu beweisen, daß etwa die aus den Koeffizienten von <m>C_1, C_2, \cdots C_{r+p}</m> gebildete Determinante <m>(r + p)^{\text{ten}}</m> Grades <m>D</m> für unabhängige Werte der <m>W_\varrho^{(\varrho_\mu)}</m>, <m>\Omega_\sigma</m> von Null verschieden ist. Eben wegen der Unabhängigkeit dieser Größen wird dies aber sicher der Fall sein, wenn bei Entwicklung von <m>D</m> nach Potenzen der <m>W_\varrho^{(\varrho_\mu)}</m>, <m>\Omega_\sigma</m> z. B. das von diesen Größen freie Glied <m>\Delta</m> nicht verschwindet. Nun ist aber auch <m>\Delta</m> eine
+            <!-- page 384 (PDF 74) -->
+            Determinante <m>(r + p)^{\text{ten}}</m> Grades, die wir uns in leicht verständlicher Bezeichnungsweise durch
+            <!-- As printed: the last range in Delta reads (n_rho - 2), where (d) has (n_rho - 1) (read at 600 dpi), PDF 74. -->
+            <md>
+                <mrow>\Delta = \left| \begin{matrix} \psi_i(c_\mu, d_\mu) \\ (i = 1, 2, \cdots, p), \\[4pt] \mathsf{Z}(\xi_i, \eta_i; c_\mu, d_\mu) \\ (i = 1, 2, \cdots p), \\[4pt] \mathsf{Z}^{(\varrho_\mu + 1)}(\alpha_\varrho, \beta_\varrho; c_\mu, d_\mu) \\ \begin{pmatrix} \varrho = 1, 2, \cdots l \\ \varrho_\mu = 0, 1, 2, \cdots n_\varrho - 2 \end{pmatrix}, \\[4pt] \mathsf{Z}(\alpha_\sigma^{(2)}, \beta_\sigma^{(2)}; c_\mu, d_\mu) \\ \left( \sigma = 1, 2, \cdots r - \left(p + \sum_{\varrho=1}^{l} (n_\varrho - 2)\right) \right) \end{matrix} \right|_{(\mu = 1, 2, \cdots r + p)}</mrow>
+            </md>
+            veranschaulichen können. Zu dem Nachweise, daß <m>\Delta</m> stets als von Null verschieden angenommen werden kann verhilft uns aber die Bemerkung, daß die unteren Integrationsgrenzen <m>(c_\varkappa, d_\varkappa)</m> <m>(\varkappa = 1, 2, \cdots r)</m>, obwohl wir sie in <xref ref="ludwig-1916-eq-I" text="custom">(I)</xref> (und in allen Spezialisierungen von <xref ref="ludwig-1916-eq-I" text="custom">(I)</xref>) als fest gegeben betrachtet haben, nachträglich unter Vermeidung gewisser singulärer Stellen beliebig variiert werden können, ohne daß an der durch den Ansatz <xref ref="ludwig-1916-eq-I" text="custom">(I)</xref> gestellten Aufgabe hierdurch auch nur das Geringste geändert würde, denn die Abänderung der <m>(c_\varkappa, d_\varkappa)</m> bewirkt nur, daß zu den Integralsummen gewisse Konstanten hinzutreten, welche, mit den unabhängigen <m>v_\lambda</m> vereinigt, offenbar völlig belanglos sind. Dasselbe gilt um so mehr von den Stellen <m>(\gamma_i, \delta_i) = (c_{r+i}, d_{r+i})</m> <m>(i = 1, 2, \cdots p)</m>, die wir ja von vornherein beliebig wählen konnten. Wir können also in <m>\Delta</m> die einzelnen Elemente als Funktionen von resp. <m>c_1, c_2, \cdots c_{r+p}</m> betrachten und haben nur noch zu zeigen, daß <m>\Delta</m> für unabhängige Werte dieser Größen nicht verschwindet.
+        </p>
+        <p>
+            Da man Normalintegrale 2. Gattung nach ihren Parametern (Unendlichkeitsstellen) beliebig oft differentiieren kann (die Ableitungen ergeben bekanntlich Normalintegrale 2. Gattung von entsprechend höherer Ordnung des Unendlichwerdens an den gleichen Unendlichkeitsstellen), so sind <m>\mathsf{Z}(\xi_i, \eta_i; c_\mu, d_\mu)</m> und <m>\mathsf{Z}(\alpha_\sigma^{(2)}, \beta_\sigma^{(2)}; c_\mu, d_\mu)</m> a fortiori als <em>stetige</em> Funktionen von <m>c_\mu</m> zu betrachten; dasselbe gilt auch von
+            <md>
+                <mrow>\mathsf{Z}^{(\varrho_\mu + 1)}(\alpha_\varrho, \beta_\varrho; c_\mu, d_\mu) = \left[ \frac{d^{\varrho_\mu + 1}}{dx^{\varrho_\mu + 1}} \mathsf{Z}(x, y; c_\mu, d_\mu) \right]_{(x, y) = (\alpha_\varrho, \beta_\varrho)},</mrow>
+            </md>
+            denn die Ableitungen <m>\frac{d^{\varrho_\mu + 1}}{dx^{\varrho_\mu + 1}} \mathsf{Z}(x, y; c_\mu, d_\mu)</m> sind rationale Funktionen von <m>x</m> und <m>y</m> und daher linear durch Normalintegrale 2. Gattung darstellbar,
+            <!-- page 385 (PDF 75) -->
+            unter denen sicher ein solches vorkommt, das an der Stelle <m>(c_\mu, d_\mu)</m> von entsprechend höherer Ordnung unendlich wird. Die <m>\psi_i(c_\mu, d_\mu)</m> endlich sind als algebraische Funktionen von <m>c_\mu</m> natürlich gleichfalls stetig in bezug auf dieses Argument. Es ist nun leicht einzusehen, daß die genannten <m>r + p</m> Funktionen als Funktionen von <m>c_\mu</m> linear unabhängig voneinander sind. Es folgt dies einerseits aus der linearen Unabhängigkeit der <m>p</m> Normalintegranden 1. Gattung <m>\psi_i(c_\mu, d_\mu)</m> <m>(i = 1, 2, \cdots p)</m> und andererseits daraus, daß die übrigen <m>r</m> Funktionen als Funktionen von <m>c_\mu</m> teils in ihren Unendlichkeitsstellen <m>(c_\mu, d_\mu) = (\xi_i, \eta_i)</m>, <m>(\alpha_\sigma^{(2)}, \beta_\sigma^{(2)})</m> voneinander abweichen (wegen Unabhängigkeit der <m>v_\lambda</m> in <xref ref="ludwig-1916-eq-VII" text="custom">(VII)</xref> können wir dafür sorgen, daß die nach dem Jacobischen Umkehrproblem bestimmten Stellen <m>(\xi_i, \eta_i)</m> <m>(i = 1, 2, \cdots p)</m> voneinander und von den <m>(\alpha_\sigma^{(2)}, \beta_\sigma^{(2)})</m> verschieden sind), teils an der gleichen Stelle <m>(c_\mu, d_\mu) = (\alpha_\varrho, \beta_\varrho)</m> verschieden hohe Ordnungen des Unendlichwerdens aufweisen. Jede wirkliche Linearverbindung dieser <m>r</m> Funktionen müßte also mindestens eine Unendlichkeitsstelle <m>(c_\mu, d_\mu)</m> haben, da ein gegenseitiges Sichaufheben der einzelnen unendlich großen Bestandteile nach dem eben Gesagten ausgeschlossen ist, und man übersieht sofort, daß jeder aus allen <m>r + p</m> Funktionen gebildete lineare Ausdruck in der Tat nur dann für beliebige Werte von <m>c_\mu</m> verschwinden kann, wenn alle Koeffizienten einzeln Null sind. Wir denken uns nun die <m>r + p</m> soeben als linear unabhängig nachgewiesenen Funktionen von <m>c_\mu</m> in irgend einer Reihenfolge mit <m>f_1(c_\mu), f_2(c_\mu), \cdots f_{r+p}(c_\mu)</m> bezeichnet, so daß abgesehen vom Vorzeichen <m>\Delta = |f_\nu(c_\mu)|_{(\nu, \mu = 1, 2, \cdots r + p)}</m> ist. Es ergibt sich dann tatsächlich als unmöglich, daß <m>\Delta</m> für unabhängige Werte der <m>c_\mu</m> <m>(\mu = 1, 2, \cdots r + p)</m> verschwindet, denn andernfalls würde bei Entwicklung nach der letzten Kolonne, wenn man <m>c_1, c_2, \cdots c_{r+p-1}</m> sich in willkürlicher Weise fixiert denkt und <m>c_{r+p}</m> als variabel betrachtet, die für <m>c_{r+p}</m> dann bestehende identische Gleichung <m>\sum_{\nu=1}^{r+p} \Delta_\nu f_\nu(c_{r+p}) = 0</m>, worin die <m>\Delta_\nu</m> die betreffenden Unterdeterminanten sind, das identische Verschwinden der Determinanten <m>(r + p - 1)^{\text{ten}}</m> Grades <m>\Delta_\nu</m> nach sich ziehen. Indem man nun die entsprechende Betrachtung mit den <m>\Delta_\nu</m> anstellt und in analoger Weise immer weiter fortschreitet, gelangt man zu identisch verschwindenden Unterdeterminanten von immer niedrigeren Graden und das Schlußergebnis ist, daß auch die <m>f_\nu(c_\mu)</m> selbst identisch verschwinden müßten, was der linearen Unabhängigkeit dieser Funktionen widerspricht.
+        </p>
+        <p>
+            Es lassen sich also sicher die <m>c_\mu</m> <m>(\mu = 1, 2, \cdots r + p)</m> so wählen, daß (für unabhängige <m>v_\lambda</m> <m>(\lambda = 1, 2, \cdots p)</m>) <m>\Delta \neq 0</m> ist, und hiermit ist nach Obigem der Beweis für die eindeutige Umkehrbarkeit des Ansatzes <xref ref="ludwig-1916-eq-VII" text="custom">(VII)</xref> unter den angegebenen Bedingungen vollständig erbracht:
+        </p>
+        <!-- page 386 (PDF 76) -->
+        <p>
+            <!-- "Die p Werte" as printed (PDF 76). -->
+            Die <m>p</m> Werte <m>\frac{C_\mu}{C_{r+p+1}}</m> <m>(\mu = 1, 2, \cdots r + p)</m> und mithin bis auf einen konstanten Faktor auch die durch <xref ref="ludwig-1916-eq-27"/> definierte Funktion <m>R(x, y)</m> sind eindeutig bestimmt, wobei der Einwand, für einige der <m>C_\mu</m> könne sich hierbei der Wert 0 ergeben, so daß <m>R(x, y)</m> nicht, wie es sein muß, an <em>sämtlichen</em> Stellen <m>(c_\varkappa, d_\varkappa)</m> <m>(\varkappa = 1, 2, \cdots r)</m>, <m>(\gamma_i, \delta_i)</m> <m>(i = 1, 2, \cdots p)</m> unendlich groß wird, hinfällig ist, denn dann würde aus unseren obigen Ausführungen folgen, daß der Ansatz <xref ref="ludwig-1916-eq-VII" text="custom">(VII)</xref> für unabhängige Werte <m>v_\lambda</m>, <m>w_\varrho^{(\varrho_\mu)}</m>, <m>\omega_\sigma</m> überhaupt keine Lösung besitzt, d. h. daß eine Beziehung zwischen diesen Größen und somit nach unseren Darlegungen am Anfang des <xref ref="ludwig-1916-sec-1" text="custom">§ 1</xref> eine lineare Abhängigkeit unter den Integranden von <xref ref="ludwig-1916-eq-VII" text="custom">(VII)</xref> bestehen muß. Daß aber diese Integranden tatsächlich linear unabhängig sind, ergibt sich genau so, wie für die in <m>\Delta</m> enthaltenen Funktionen <m>f_\nu(c_\mu)</m>.
+        </p>
+        <!-- The result below is set in italics with no heading (PDF 76); marked up as a theorem. It is cited later as "Theorem" (PDF 78) and "Satze" (PDF 79). -->
+        <theorem xml:id="ludwig-1916-thm-elementar">
+            <statement>
+                <p>
+                    Hinsichtlich der Umkehrung von Elementarintegralen haben wir also das bemerkenswerte Resultat abgeleitet, daß der Ansatz <xref ref="ludwig-1916-eq-VII" text="custom">(VII)</xref> mindestens in allen den Fällen, wo für jedes <m>\varrho = 1, 2, \cdots l</m> die Beziehung <m>m_\varrho = n_\varrho - 1</m> besteht (wobei <m>n_\varrho - 2</m> gemäß <xref ref="ludwig-1916-eq-2"/> die größte der Zahlen <m>\varrho_1, \varrho_2, \cdots \varrho_{m_\varrho}</m> darstellt) eindeutig umkehrbar sein muß.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Daß diese Umkehrung überdies einen wirklich analytischen Charakter besitzt, läßt sich am einfachsten auf Grund der für die rechten Seiten von <xref ref="ludwig-1916-eq-VII" text="custom">(VII)</xref> möglichen Potenzentwickelungen mit Hilfe des Jacobischen Satzes über die Umkehrung eines Systems von Potenzreihen mehrerer Variabler beweisen. In bezug auf die Art der Durchführung dieses Beweises kann auf die in den <pubtitle>Abhandlungen der Gesellschaft der Wissenschaften zu Göttingen</pubtitle> von 1881 enthaltene Arbeit von L. Fuchs verwiesen werden.
+        </p>
+    </section>
+
+    <!-- Original: § 6. -->
+    <section xml:id="ludwig-1916-sec-6">
+        <title/>
+        <p>
+            Von dem soeben bewiesenen Satze lassen sich interessante Anwendungen machen:
+        </p>
+        <p>
+            Betrachten wir z. B. den Fall <m>p = 0</m>, in welchem die Riemannsche Fläche bekanntlich durch birationale Transformationen auf die gewöhnliche komplexe Ebene reduziert werden kann, so bleiben alle unsere Schlüsse in Kraft, denn auch in diesem Falle gilt das Abelsche Theorem, und, wenn auch von einer Umkehrung dieses Theorems im gewöhnlichen Sinne hier nicht die Rede sein kann, da ja für <m>p = 0</m> überhaupt keine eigentlichen Integrale <m>1^{\text{ter}}</m> Gattung existieren, so tritt doch hier an Stelle dieser Umkehrung die triviale Tatsache, daß es für jedes beliebige <m>r</m> stets eine rationale Funktion <m>R(x)</m> von <m>x</m> gibt, deren Nullstellen <m>x = x_\varkappa</m> <m>(\varkappa = 1, 2, \cdots r)</m>, und deren Unendlichkeitsstellen <m>x = c_\varkappa</m> <m>(\varkappa = 1, 2, \cdots r)</m> sind,
+            <!-- page 387 (PDF 77) -->
+            was auch immer die <m>x_\varkappa</m> und <m>c_\varkappa</m> für Werte haben mögen. Die Elementarintegrale <m>2^{\text{ter}}</m> und <m>3^{\text{ter}}</m> Gattung sind hier einfach durch
+            <md>
+                <mrow>E_{\mathrm{II}}^{(\varrho_\mu)}(x, y; \alpha_\varrho, \beta_\varrho) = \text{Const.} + \frac{\varrho_\mu !}{(x - \alpha_\varrho)^{\varrho_\mu + 1}},</mrow>
+                <mrow>E_{\mathrm{III}}(x, y; \alpha_\sigma^{(1)}, \beta_\sigma^{(1)}; \alpha_\sigma^{(2)}, \beta_\sigma^{(2)}) = \text{Const.} + \log \frac{x - \alpha_\sigma^{(2)}}{x - \alpha_\sigma^{(1)}}</mrow>
+            </md>
+            zu definieren, so daß der Ansatz <xref ref="ludwig-1916-eq-VII" text="custom">(VII)</xref>, von welchem die <m>p</m> ersten Gleichungen hier natürlich in Fortfall kommen, beim Übergang zur Exponentialfunktion in den letzten Gleichungen die Form
+            <!-- Original: (VIII) -->
+            <!-- In both lines of (VIII) the sign before the second sum and before the product is the heavy bar this print uses for "=" (thicker than the minus signs inside the brackets), read as "=", PDF 77. -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-VIII">\left\{ \begin{aligned} \amp \frac{w_\varrho^{(\varrho_\mu)}}{\varrho_\mu !} + \sum_{\varkappa=1}^{r} \frac{1}{(c_\varkappa - \alpha_\varrho)^{\varrho_\mu + 1}} = \sum_{\varkappa=1}^{r} \frac{1}{(x_\varkappa - \alpha_\varrho)^{\varrho_\mu + 1}} \amp\amp \begin{pmatrix} \varrho = 1, 2, \cdots l \\ \mu = 1, 2, \cdots m_\varrho \end{pmatrix}, \\ \amp \qquad e^{\omega_\sigma + \log \prod_{\varkappa=1}^{r} \frac{c_\varkappa - \alpha_\sigma^{(2)}}{c_\varkappa - \alpha_\sigma^{(1)}}} = \prod_{\varkappa=1}^{r} \frac{x_\varkappa - \alpha_\sigma^{(2)}}{x_\varkappa - \alpha_\sigma^{(1)}} \amp\amp \left( \sigma = 1, 2, \cdots r - \sum_{\varrho=1}^{l} m_\varrho \right) \end{aligned} \right. \tag{VIII}</mrow>
+            </md>
+            annimmt. Verstehen wir allgemein unter <m>f_\varkappa(z)</m> die elementare symmetrische Funktion <m>\varkappa^{\text{ter}}</m> Dimension von beliebigen <m>r</m> Größen <m>z_1, z_2, \cdots z_r</m>, so lassen sich die in bezug auf <m>x_1, x_2, \cdots x_r</m> symmetrischen rechten Seiten von <xref ref="ludwig-1916-eq-VIII" text="custom">(VIII)</xref> den Elementen der Algebra zufolge ohne Schwierigkeit rational durch <m>f_\varkappa(x)</m> <m>(\varkappa = 1, 2, \cdots r)</m> darstellen, und unser Umkehrproblem läuft hier darauf hinaus, nach Wahl willkürlicher Werte für die linken Seiten von <xref ref="ludwig-1916-eq-VIII" text="custom">(VIII)</xref> diese <m>r</m> in <m>f_1(x), f_2(x), \cdots f_r(x)</m> rationalen Gleichungen aufzulösen. Aus den Darlegungen des vorigen Paragraphen wissen wir aber, daß jedes die Gleichungen <xref ref="ludwig-1916-eq-VIII" text="custom">(VIII)</xref> befriedigende System <m>x_1, x_2, \cdots x_r</m> sich als System der Nullstellen einer rationalen Funktion
+            <!-- Original: (28) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-28" number="yes">R(x) = \frac{C_1}{x - c_1} + \frac{C_2}{x - c_2} + \cdots + \frac{C_r}{x - c_r} + C_{r+1},</mrow>
+            </md>
+            die hier an Stelle der durch <xref ref="ludwig-1916-eq-27"/> definierten Funktion <m>R(x, y)</m> tritt, ergeben muß, wenn man die <m>r</m> Verhältnisse
+            <md>
+                <mrow>\frac{C_1}{C_{r+1}}, \frac{C_2}{C_{r+1}}, \cdots \frac{C_r}{C_{r+1}}</mrow>
+            </md>
+            aus den <m>r</m> Gleichungen
+            <!-- Original: (29) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-29" number="yes">\left\{ \begin{aligned} \amp w_\varrho^{(\varrho_\mu)} = - \left[ \frac{d^{\varrho_\mu}}{dx^{\varrho_\mu}} \frac{R'(x)}{R(x)} \right]_{x = \alpha_\varrho} \amp\amp \begin{pmatrix} \varrho = 1, 2, \cdots l \\ \mu = 1, 2, \cdots m_\varrho \end{pmatrix}, \\ \amp \qquad e^{\omega_\sigma} = \frac{R(\alpha_\sigma^{(2)})}{R(\alpha_\sigma^{(1)})} \amp\amp \left( \sigma = 1, 2, \cdots r - \sum_{\varrho=1}^{l} m_\varrho \right) \end{aligned} \right.</mrow>
+            </md>
+            bestimmt. Durch eine einfache Rechnung überzeugt man sich, daß für jedes
+            <!-- page 388 (PDF 78) -->
+            gemäß <xref ref="ludwig-1916-eq-28"/> durch <m>R(x) = 0</m> definierte System <m>x = x_1, x_2, \cdots x_r</m> die zugehörigen elementaren symmetrischen Funktionen als Gleichungskoeffizienten die Werte
+            <!-- Original: (30) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-30" number="yes">f_\varkappa(x) = f_\varkappa(c) - \sum_{i=1}^{r} \frac{C_i}{C_{r+1}} f_{\varkappa-1}^{(i)}(c) \qquad (\varkappa = 1, 2, \cdots r)</mrow>
+            </md>
+            haben müssen, worin <m>f_{\varkappa-1}^{(i)}(c)</m> die elementare symmetrische Funktion <m>(\varkappa - 1)^{\text{ter}}</m> Dimension der <m>r - 1</m> Größen <m>c_1, c_2, \cdots c_{i-1}, c_{i+1}, \cdots c_r</m> bedeutet, und wo <m>f_0^{(i)}(c) = 1</m> zu setzen ist. Aus unserem zuletzt bewiesenen Satze wissen wir, daß mindestens in den Fällen wo <m>m_\varrho = n_\varrho - 1</m> <m>(\varrho = 1, 2, \cdots l)</m> ist, wenn man unter <m>n_\varrho - 2</m> die größte der Zahlen <m>\varrho_1, \varrho_2, \cdots \varrho_{m_\varrho}</m> versteht, die Relationen <xref ref="ludwig-1916-eq-29"/> sich notwendig auf lineare Gleichungen reduzieren, aus denen die <m>\frac{C_i}{C_{r+1}}</m> <m>(i = 1, 2, \cdots r)</m> eindeutig zu bestimmen sind. Dann lassen sich also nicht allein die rechten Seiten von <xref ref="ludwig-1916-eq-VIII" text="custom">(VIII)</xref> rational durch die elementaren symmetrischen Funktionen <m>f_\varkappa(x)</m>, sondern auch umgekehrt die <m>f_\varkappa(x)</m> vermöge <xref ref="ludwig-1916-eq-30"/> durch die rechten Seiten von <xref ref="ludwig-1916-eq-VIII" text="custom">(VIII)</xref> rational ausdrücken, d. h. <em>die rechten Seiten von</em> <xref ref="ludwig-1916-eq-VIII" text="custom">(VIII)</xref> <em>bilden ein <q>Fundamentalsystem für symmetrische Funktionen</q></em>.
+        </p>
+        <p>
+            Wir kehren jetzt zu beliebigen Werten von <m>p</m> zurück und bilden unter Festhaltung an der für das Polygon <m>\mathfrak{B}</m> geltenden Gleichung <xref ref="ludwig-1916-eq-2"/> als Spezialisierung des Ansatzes <xref ref="ludwig-1916-eq-VII" text="custom">(VII)</xref> die Gleichungen
+            <!-- Original: (IX) -->
+            <md>
+                <mrow xml:id="ludwig-1916-eq-IX">\left\{ \begin{aligned} v_\lambda \amp = \sum_{\varkappa=1}^{r} \int_{(c_\varkappa, d_\varkappa)}^{(x_\varkappa, y_\varkappa)} dJ_\lambda(x, y) \amp\amp (\lambda = 1, 2, \cdots p), \\ w_\varrho^{(\varrho_\mu)} \amp = \sum_{\varkappa=1}^{r} \int_{(c_\varkappa, d_\varkappa)}^{(x_\varkappa, y_\varkappa)} dE_{\mathrm{II}}^{(\varrho_\mu)}(x, y; \alpha_\varrho, \beta_\varrho) \amp\amp \begin{pmatrix} \varrho = 1, 2, \cdots l \\ \varrho_\mu = 0, 1, 2, \cdots n_\varrho - 2 \end{pmatrix}, \\ \omega_\sigma \amp = \sum_{\varkappa=1}^{r} \int_{(c_\varkappa, d_\varkappa)}^{(x_\varkappa, y_\varkappa)} dE_{\mathrm{III}}(x, y; \alpha_1, \beta_1; \alpha_{\sigma+1}, \beta_{\sigma+1}) \amp\amp (\sigma = 1, 2, \cdots l - 1). \end{aligned} \right. \tag{IX}</mrow>
+            </md>
+            Mit Rücksicht darauf, daß das Polygon <m>\mathfrak{B}</m> den Grad <m>b = \sum_{\varrho=1}^{l} n_\varrho</m> besitzt, ergibt sich sofort, daß die Anzahl der Gleichungen <xref ref="ludwig-1916-eq-IX" text="custom">(IX)</xref> gleich <m>b + p - 1</m> ist, und daß folglich auch <m>r = b + p - 1</m> angenommen werden muß; d. h. <m>r</m> hat hier den gemäß <xref ref="ludwig-1916-eq-9"/> für diese Größe geltenden Maximalwert. Offenbar genügt der Ansatz <xref ref="ludwig-1916-eq-IX" text="custom">(IX)</xref> derjenigen Bedingung, durch deren Erfülltsein nach unserem am Ende des vorigen Paragraphen ausgesprochenen <xref ref="ludwig-1916-thm-elementar" text="custom">Theorem</xref> die eindeutige Umkehrbarkeit gewährleistet wird. Der Ansatz <xref ref="ludwig-1916-eq-IX" text="custom">(IX)</xref> ist also eindeutig umkehrbar, und da die <m>b + p - 1</m> Integranden dieses Ansatzes, dem Riemann-Rochschen Satze gemäß, ein vollständiges System von linear
+            <!-- page 389 (PDF 79) -->
+            unabhängigen Integranden bilden, die im Sinne der Gleichungen <xref ref="ludwig-1916-eq-1"/> zum Polygon <m>\mathfrak{B}</m> gehören, derart, daß alle anderen Integranden dieser Kategorie linear und homogen mit konstanten Koeffizienten durch die erstgenannten darstellbar sind, so können wir uns nunmehr von allen einschränkenden Voraussetzungen hinsichtlich der Beschaffenheit der im Ausgangssystem <xref ref="ludwig-1916-eq-I" text="custom">(I)</xref> auftretenden Integrale
+            <md>
+                <mrow>\int_{(c_\varkappa, d_\varkappa)}^{(x_\varkappa, y_\varkappa)} R_\lambda(x, y)\, dx \qquad (\lambda = 1, 2, \cdots r)</mrow>
+            </md>
+            völlig frei machen: Ist <m>r = b + p - 1</m>, bilden also die <m>R_\lambda(x, y)</m>, weil linear unabhängig, ein vollständiges System linear unabhängiger Integranden, die zum Polygon <m>\mathfrak{B}</m> gehören, so kann man von ihnen zu den Integranden von <xref ref="ludwig-1916-eq-IX" text="custom">(IX)</xref> durch eine lineare Substitution mit nicht verschwindender Substitutionsdeterminante übergehen, und es muß daher, da <xref ref="ludwig-1916-eq-IX" text="custom">(IX)</xref> eindeutig umkehrbar ist, nach unseren am Schlusse des <xref ref="ludwig-1916-sec-1" text="custom">§ 1</xref> gemachten Bemerkungen notwendig auch <xref ref="ludwig-1916-eq-I" text="custom">(I)</xref> eindeutig umkehrbar sein.
+        </p>
+        <!-- The result in the next paragraph is set in italics inside the sentence ("daß der" upright), PDF 79; kept as emphasis. -->
+        <p>
+            Wir sind also auf diesem Wege zu dem Ergebnis gelangt, daß der <em>Ansatz</em> <xref ref="ludwig-1916-eq-I" text="custom">(I)</xref> <em>in allen Fällen, wo <m>r</m> seinen Maximalwert <m>r = b + p - 1</m> besitzt, eindeutig umkehrbar ist</em>.
+        </p>
+        <p>
+            Diese hinreichende Bedingung ist aber keineswegs eine notwendige, was abgesehen von unseren früheren Ausführungen allein schon durch das sogenannte erweiterte Umkehrproblem von Clebsch und Gordan bewiesen wird, bei welchem <m>r</m> seinen niedrigsten Wert <m>\frac{b}{2} + p</m> besitzt, den es gemäß <xref ref="ludwig-1916-eq-9"/> überhaupt haben kann, damit die eindeutige Umkehrbarkeit nicht von vornherein ausgeschlossen ist.
+        </p>
+        <p>
+            Zum Schluß sei noch bemerkt, daß sich die eindeutige Lösbarkeit dieses Clebsch-Gordanschen Umkehrproblems, wie leicht ersichtlich, gleichfalls als unmittelbare Folgerung aus unserem am Ende des <xref ref="ludwig-1916-sec-5" text="custom">§ 5</xref> ausgesprochenen <xref ref="ludwig-1916-thm-elementar" text="custom">Satze</xref> über die Umkehrung von Elementarintegralen ergibt.
+        </p>
+    </section>
+
 </chapter>

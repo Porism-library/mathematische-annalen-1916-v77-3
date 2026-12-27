@@ -1,0 +1,10 @@
+entry: bauer-1916-2
+decisions:
+  - pdf_page: 48
+    where: "§ 2, sentence before display (1): 'beide in der Untergruppe ... enthalten sind'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "The page prints a plain Fraktur Q with no bar here, while 'sei eine Untergruppe' two lines up clearly has the bar. The transcription had quietly added the bar. It now reads \\mathfrak{Q} as printed, with a comment marking it as a probable misprint for the subgroup with the bar, the same way the missing bars on PDF 49 and 50 are handled."
+summary: "There was one finding and it was real: on PDF 48 the transcription had quietly added a bar over 𝔔. It now reads as printed, with a comment marking a probable misprint. Checked on the full page image only, because zooming in was not available."

@@ -1,8 +1,278 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="bauer-1916-2" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über zusammengesetzte Zahlkörper</title>
+    <!-- Byline as printed: "Von Michael Bauer in Budapest." -->
     <author>Michael Bauer</author>
-    <p>
-        Not yet transcribed (printed pages 357-361).
-    </p>
+
+    <!-- page 357 (PDF 47) -->
+    <!-- Original: 1. -->
+    <section xml:id="bauer-1916-2-sec-1">
+        <title/>
+        <p>
+            Es seien die Körper <m>G_1</m> bzw. <m>G_2</m> in einem Bereiche <m>\Gamma</m> relativ Galoissche Körper vom Grade <m>n_1</m> und <m>n_2</m>. Der zusammengesetzte Körper <m>G = k(G_1, G_2)</m> ist wieder ein relativ Galoisscher Körper, sein Grad werde durch <m>n</m> bezeichnet. Es sei ferner <m>\mathfrak{p}</m> eine Primgröße in <m>\Gamma</m>, es sollen in den betrachteten Körpern die folgenden Zerlegungen statthaben: in <m>G_1</m>
+            <md>
+                <mrow>\mathfrak{p} = (\mathfrak{p}_1' \mathfrak{p}_2' \cdots \mathfrak{p}_{e_1}')^{g_1}</mrow>
+            </md>
+            wo <m>\mathfrak{p}_i'</m> verschiedene Primideale vom Grade <m>f_1</m> sind, in <m>G_2</m>
+            <md>
+                <mrow>\mathfrak{p} = (\mathfrak{p}_1'' \mathfrak{p}_2'' \cdots \mathfrak{p}_{e_2}'')^{g_2}</mrow>
+            </md>
+            wo <m>\mathfrak{p}_i''</m> verschiedene Primideale vom Grade <m>f_2</m> bedeuten und endlich in <m>G</m><!-- This G is printed upright (roman), unlike the italic G elsewhere. -->
+            <md>
+                <mrow>\mathfrak{p} = (\mathfrak{P}_1 \mathfrak{P}_2 \cdots \mathfrak{P}_e)^{g},</mrow>
+            </md>
+            wo <m>\mathfrak{P}_i</m> verschiedene Primideale vom Grade <m>f</m> bezeichnen. Wir werden die folgenden Sätze beweisen.
+        </p>
+        <!-- Original: I. -->
+        <theorem xml:id="bauer-1916-2-satz-I">
+            <title>I</title>
+            <statement>
+                <p>
+                    Es bestehen die Relationen
+                    <md>
+                        <mrow>g \equiv 0 \ (\text{mod. } g_i) \qquad (i = 1, 2),</mrow>
+                        <mrow>g_1 g_2 \equiv 0 \ (\text{mod. } g),</mrow>
+                    </md>
+                    woraus
+                    <md>
+                        <mrow>g = \frac{g_1 g_2}{(g_1, g_2)}\, t</mrow>
+                    </md>
+                    folgt. In dieser Formel bedeutet <m>(g_1, g_2)</m> den größten gem. pos. Teiler von <m>g_1, g_2</m>, die Zahlen
+                    <md>
+                        <mrow>t, \frac{(g_1, g_2)}{t}</mrow>
+                    </md>
+                    sind positive ganze rationale Zahlen.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: I*. -->
+        <theorem xml:id="bauer-1916-2-satz-I-star">
+            <title>I*</title>
+            <statement>
+                <p>
+                    Es bestehen die Relationen
+                    <md>
+                        <mrow>f \equiv 0 \ (\text{mod. } f_i) \qquad (i = 1, 2),</mrow>
+                        <mrow>f_1 f_2 \frac{(g_1, g_2)}{t} \equiv 0 \ (\text{mod. } f).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 358 (PDF 48) -->
+        <p>
+            In dem speziellen Falle
+            <md>
+                <mrow>(g_1, g_2) = (f_1, f_2) = 1,</mrow>
+            </md>
+            folgen aus <xref ref="bauer-1916-2-satz-I" text="custom">I</xref>, <xref ref="bauer-1916-2-satz-I-star" text="custom">I*</xref>.
+            <md>
+                <mrow>g = g_1 g_2, \quad f = f_1 f_2.</mrow>
+            </md>
+            Dies tritt immer ein, wenn <m>n_1</m> relativ prim gegen <m>n_2</m> ist, in diesem Falle ist noch
+            <md>
+                <mrow>n = n_1 n_2.</mrow>
+            </md>
+            Hieraus und aus den Relationen
+            <md>
+                <mrow>n = efg, \quad n_i = e_i f_i g_i \qquad (i = 1, 2),</mrow>
+            </md>
+            folgt noch:
+            <md>
+                <mrow>e = e_1 e_2.</mrow>
+            </md>
+        </p>
+        <!-- Original: II. -->
+        <theorem xml:id="bauer-1916-2-satz-II">
+            <title>II</title>
+            <statement>
+                <p>
+                    Aus
+                    <md>
+                        <mrow>g_1 = g_2 = 1</mrow>
+                    </md>
+                    folgen
+                    <md>
+                        <mrow>g = 1, \quad f = \frac{f_1 f_2}{(f_1, f_2)}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: III. -->
+        <theorem xml:id="bauer-1916-2-satz-III">
+            <title>III</title>
+            <statement>
+                <p>
+                    Ist die Trägheitsgruppe von <m>\mathfrak{P}_i</m> eine zyklische Gruppe (was nach Hilbert<!-- Original: footnote *), PDF 48 --><fn xml:id="bauer-1916-2-fn-hilbert">Hilbert, <articletitle>Grundzüge einer Theorie des Galoisschen Zahlkörpers</articletitle>. <pubtitle>Gött. Nachr.</pubtitle> 1894, S. 224<ndash/>236. Da die Trägheitsgruppe eine invariante Untergruppe der Körpergruppe bildet, ist sie vom Index <m>i</m> unabhängig.</fn> der allgemeine Fall ist), dann wird
+                    <md>
+                        <mrow>g = \frac{g_1 g_2}{(g_1, g_2)}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Der Satz <xref ref="bauer-1916-2-satz-I" text="custom">I.</xref> ist durch Weber bewiesen worden<!-- Original: footnote **), PDF 48 --><fn xml:id="bauer-1916-2-fn-weber">H. Weber, <articletitle>Zur Theorie der zyklischen Zahlkörper</articletitle>. <pubtitle>Math. Ann.</pubtitle> 67, § 5 der Arbeit.</fn>, der Satz <xref ref="bauer-1916-2-satz-III" text="custom">III.</xref> kann <mdash/> wenigstens im Falle, daß <m>\Gamma</m> der Bereich der rationalen Zahlen ist <mdash/> aus den allgemeinen Untersuchungen, welche H. Hensel<!-- Original: footnote ***), PDF 48 --><fn xml:id="bauer-1916-2-fn-hensel">Im speziellen Falle <m>n = n_1 n_2</m> ist der Satz schon aus der ersten der genannten Abhandlungen ersichtlich. Hensel, <articletitle>Über Gattungen, welche durch Komposition aus zwei anderen Gattungen entstehen</articletitle>. <pubtitle>Journ. f. r. u. a. Math.</pubtitle> Bd. 105, S. 329<ndash/>344.</fn> über die Diskriminanten zusammengesetzter Gattungen in einer Reihe von Abhandlungen gegeben hat, gefolgert werden. Die übrigen Sätze <mdash/> so einfach sie sind <mdash/> scheinen nicht bekannt zu sein.
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="bauer-1916-2-sec-2">
+        <title/>
+        <p>
+            Vorerst machen wir eine allgemeine Bemerkung. Es sei <m>\mathfrak{Q}</m> eine beliebige endliche Gruppe von der Ordnung <m>q</m>, <m>\overline{\mathfrak{Q}}</m> sei eine Untergruppe von der Ordnung <m>\bar{q}</m>; es seien ferner <m>J_1</m>, <m>J_2</m> zwei invariante Untergruppen von <m>\mathfrak{Q}</m>, deren größter gemeinsamer Teiler die Einheit ist. Wenn <m>\mathfrak{A}_1</m> bzw. <m>\mathfrak{A}_2</m> Untergruppen von <m>J_1</m> bzw. <m>J_2</m> sind, deren Ordnungen gleich <m>\alpha_1</m> bzw. <m>\alpha_2</m> ausfallen, wenn außerdem noch <m>\mathfrak{A}_1</m>, <m>\mathfrak{A}_2</m> beide in der Untergruppe <m>\mathfrak{Q}</m><!-- Printed without a bar: plain Fraktur Q, though the sense needs the subgroup with the bar named two lines above; probable misprint, kept as printed (PDF 48). --> enthalten sind, dann besteht die Relation
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="bauer-1916-2-eq-1" number="yes">\bar{q} \equiv 0 \ (\text{mod. } \alpha_1 \alpha_2).</mrow>
+            </md>
+            <!-- page 359 (PDF 49) -->
+            Im Falle <m>(\alpha_1, \alpha_2) = 1</m>, ist die Behauptung trivial, im allgemeinen Falle bilde man die symb. Gruppenzerlegung:
+            <md>
+                <mrow>\overline{\mathfrak{Q}} = \mathfrak{A}_1 \overline{Q}_1 \mathfrak{A}_2 + \mathfrak{A}_1 \overline{Q}_2 \mathfrak{A}_2 + \cdots</mrow>
+            </md>
+            wo <m>\overline{Q}_i</m> die (mod. <m>\mathfrak{A}_1, \mathfrak{A}_2</m>) inkongruenten Repräsentanten der Elemente von <m>\mathfrak{Q}</m><!-- Printed without a bar: plain Fraktur Q, not the overlined subgroup of the display above (PDF 49). --> bezeichnen. Nach den Voraussetzungen sind die Gruppen
+            <md>
+                <mrow>\mathfrak{A}_1, \quad Q \mathfrak{A}_2 Q^{-1}</mrow>
+            </md>
+            wo <m>Q</m> ein beliebiges Element von <m>\mathfrak{Q}</m> bedeutet, teilerfremd; infolgedessen ist nach bekannten Sätzen die Anzahl der durch einen Komplex <m>\mathfrak{A}_1 Q \mathfrak{A}_2</m> erzeugten Elemente gleich <m>\alpha_1 \alpha_2</m>, woraus <xref ref="bauer-1916-2-eq-1"/> folgt.
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="bauer-1916-2-sec-3">
+        <title/>
+        <p>
+            Nun sei <m>\mathfrak{G}</m> die Gruppe des Körpers <m>G</m>; die Körper <m>G_1</m> bzw. <m>G_2</m> sollen zu den Untergruppen <m>\mathfrak{G}_1</m> bzw. <m>\mathfrak{G}_2</m> gehören. Nach bekannten Sätzen sind <m>\mathfrak{G}_1</m>, <m>\mathfrak{G}_2</m> teilerfremde invariante Untergruppen. Zu einem bestimmten <mdash/> aber beliebigen <mdash/> Primideal <m>\mathfrak{P}_i</m> sollen die Zerlegungsgruppe <m>\mathfrak{H}</m> und die Trägheitsgruppe <m>\overline{\mathfrak{H}}</m> gehören, deren Ordnungen bekanntlich <m>fg</m> bzw. <m>g</m> sind. Die Dedekindsche<!-- Original: footnote *), PDF 49 --><fn xml:id="bauer-1916-2-fn-dedekind">Dedekind, <articletitle>Zur Theorie der Ideale</articletitle>. <pubtitle>Gött. Nachr.</pubtitle> 1894, S. 272<ndash/>277.</fn> Regel, welche die Zerfällung einer Primgröße in einem beliebigen Unterkörper eines relativ Galoisschen Bereiches angibt, liefert in unserem speziellen Falle die Relationen:
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="bauer-1916-2-eq-2" number="yes">g = g_i a_i, \quad f_i = \frac{f a_i}{h_i} \qquad (i = 1, 2),</mrow>
+            </md>
+            wo die Zahlen <m>a_i</m> bzw. <m>h_i</m> die Ordnungen der größten gemeinsamen Teiler der Gruppen
+            <!-- Both pairs are printed (G_i, H) with no bar over either H, though the first pair is set in taller parentheses (PDF 49); kept as printed. -->
+            <md>
+                <mrow>(\mathfrak{G}_i, \mathfrak{H}) \text{ bzw. } (\mathfrak{G}_i, \mathfrak{H})</mrow>
+            </md>
+            bedeuten. Da <m>\mathfrak{G}_1</m>, <m>\mathfrak{G}_2</m> teilerfremde invariante Untergruppen sind, folgen aus der unter <xref ref="bauer-1916-2-sec-2" text="custom">2.</xref> gemachten Bemerkung die Relationen
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="bauer-1916-2-eq-3" number="yes">g \equiv 0 \ (\text{mod. } a_1 a_2), \quad fg \equiv 0 \ (\text{mod. } h_1 h_2).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="bauer-1916-2-sec-4">
+        <title/>
+        <p>
+            Aus <xref ref="bauer-1916-2-eq-2"/> und <xref ref="bauer-1916-2-eq-3"/> können <xref ref="bauer-1916-2-satz-I" text="custom">I.</xref>, <xref ref="bauer-1916-2-satz-I-star" text="custom">I*.</xref> leicht gefolgert werden. Es ist nämlich
+            <md>
+                <mrow>g \equiv 0 \ (\text{mod. } g_i) \qquad (i = 1, 2)</mrow>
+            </md>
+            ferner wird
+            <md>
+                <mrow>g_1 g_2 = g \frac{g}{a_1 a_2}</mrow>
+            </md>
+            infolgedessen ist
+            <md>
+                <mrow>g_1 g_2 \equiv 0 \ (\text{mod. } g).</mrow>
+            </md>
+            Aus der Bedeutung von <m>h_i</m> ergeben sich <m>\dfrac{h_i}{a_i}</m> als positive ganze rationale Zahlen, folglich ist
+            <md>
+                <mrow>f \equiv 0 \ (\text{mod. } f_i) \qquad (i = 1, 2).</mrow>
+            </md>
+            <!-- page 360 (PDF 50) -->
+            Man bekommt<!-- "bekommt": the second m and the t are broken in the print and show as "bekomn :". --> noch
+            <md>
+                <mrow>f_1 f_2 = \frac{f^2 a_1 a_2}{h_1 h_2} = \frac{f^2 g^2}{g_1 g_2 h_1 h_2} = f \frac{g_1 g_2 t}{(g_1, g_2)} \frac{fg}{h_1 h_2} \frac{1}{g_1 g_2},</mrow>
+                <mrow>f_1 f_2 \frac{(g_1, g_2)}{t} = f \frac{fg}{h_1 h_2},</mrow>
+            </md>
+            infolgedessen ist
+            <md>
+                <mrow>f_1 f_2 \frac{(g_1, g_2)}{t} \equiv 0 \ (\text{mod. } f).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="bauer-1916-2-sec-5">
+        <title/>
+        <p>
+            Aus dem Bisherigen folgt, daß <m>g</m> dann und nur dann gleich Eins ausfällt, wenn
+            <!-- Original: (4) -->
+            <md>
+                <mrow xml:id="bauer-1916-2-eq-4" number="yes">g_1 = g_2 = 1</mrow>
+            </md>
+            ist. Sei jetzt <xref ref="bauer-1916-2-eq-4"/> erfüllt, dann wird
+            <!-- Original: (4*) -->
+            <md>
+                <mrow xml:id="bauer-1916-2-eq-4-star">f_i = \frac{f}{h_i} \qquad (i = 1, 2). \tag{4*}</mrow>
+            </md>
+            Bekanntlich ist in diesem Falle die Gruppe <m>\mathfrak{H}</m><!-- Printed without a bar (PDF 50). --> eine zyklische Gruppe. Hieraus und aus der Tatsache, daß die größten gemeinsamen Teiler der Gruppen
+            <md>
+                <mrow>(\mathfrak{G}_i, \mathfrak{H}) \qquad (i = 1, 2),</mrow>
+            </md>
+            teilerfremd sind, folgt
+            <!-- Original: (4**) -->
+            <md>
+                <mrow xml:id="bauer-1916-2-eq-4-starstar">(h_1, h_2) = 1. \tag{4**}</mrow>
+            </md>
+            Nun ist
+            <md>
+                <mrow>f = \frac{f_1 f_2}{(f_1, f_2)}\, T</mrow>
+            </md>
+            wo <m>T</m> eine positive ganze rationale Zahl ist, woraus sich
+            <md>
+                <mrow>h_1 = \frac{f_2}{(f_1, f_2)}\, T, \quad h_2 = \frac{f_1}{(f_1, f_2)}\, T</mrow>
+            </md>
+            ergeben. Aus diesen Relationen folgen nach <xref ref="bauer-1916-2-eq-4-starstar" text="custom">(4**)</xref>
+            <md>
+                <mrow>T = 1, \quad f = \frac{f_1 f_2}{(f_1, f_2)}</mrow>
+            </md>
+            womit <xref ref="bauer-1916-2-satz-II" text="custom">II.</xref> bewiesen ist. Bildet die Gruppe <m>\overline{\mathfrak{H}}</m> eine zyklische Untergruppe der Körpergruppe, so schließt man ebenso
+            <md>
+                <mrow>g = \frac{g_1 g_2}{(g_1, g_2)}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="bauer-1916-2-sec-6">
+        <title/>
+        <p>
+            Sind die Zahlen <m>f, g, n</m> bekannt, so ergibt sich auch <m>e = \dfrac{n}{fg}</m>.<!-- The full stop after the fraction is set at mid-height (PDF 50). --> Über die Zahl <m>n</m> ist folgendes bekannt. Wenn der größte gemeinsame Teiler <m>\overline{G}</m> von <m>G_1</m>, <m>G_2</m> ein Körper <m>\nu^{\text{ten}}</m> Grades in bezug auf <m>\Gamma</m> ist, so hat man
+            <md>
+                <mrow>n = \frac{n_1 n_2}{\nu}.</mrow>
+            </md>
+            Ein einfacher Beweis kann aus der Betrachtung der teilerfremden invarianten Untergruppen <m>\mathfrak{G}_1</m>, <m>\mathfrak{G}_2</m> gegeben werden. Der Komplex
+            <md>
+                <mrow>\mathfrak{G}_1 \mathfrak{G}_2</mrow>
+            </md>
+            <!-- page 361 (PDF 51) -->
+            erzeugt eine Gruppe, ihre Ordnung ist nach bekannten Sätzen
+            <md>
+                <mrow>\frac{n}{n_1} \frac{n}{n_2} = \frac{n^2}{n_1 n_2}.</mrow>
+            </md>
+            Andererseits gehört der Körper <m>\overline{G}</m> zur Gruppe <m>\mathfrak{G}_1 \mathfrak{G}_2</m>, infolgedessen ist
+            <md>
+                <mrow>\frac{n}{\nu} = \frac{n^2}{n_1 n_2}, \quad n = \frac{n_1 n_2}{\nu}.</mrow>
+            </md>
+            Wir können noch beweisen, daß
+            <!-- Original: (5) -->
+            <md>
+                <mrow xml:id="bauer-1916-2-eq-5" number="yes">\nu e \equiv 0 \ (\text{mod. } e_1 e_2)</mrow>
+            </md>
+            ist. Aus
+            <md>
+                <mrow>1 = \frac{fg}{f_i g_i h_i}</mrow>
+            </md>
+            bekommt man
+            <!-- The footnote mark *) is printed inside the display, right after the fraction n/(n_i h_i); PreTeXt allows no footnote in a display, so the note hangs on the end of the display. -->
+            <md>
+                <mrow>\frac{e}{e_i} = \frac{n}{n_i h_i} \qquad (i = 1, 2),</mrow>
+            </md><!-- Original: footnote *), PDF 51 --><fn xml:id="bauer-1916-2-fn-hi">Aus der Bedeutung von <m>h_i</m> ergeben sich <m>\dfrac{n}{n_i h_i}</m> als positive ganze rationale Zahlen.</fn>
+            woraus
+            <md>
+                <mrow>\frac{e^2}{e_1 e_2} = \frac{n^2}{n_1 n_2 h_1 h_2} = \frac{n}{\nu h_1 h_2} = \frac{efg}{\nu h_1 h_2}</mrow>
+            </md>
+            folgen. Aus diesen Relationen ergibt sich nach <xref ref="bauer-1916-2-eq-3"/> die Formel <xref ref="bauer-1916-2-eq-5"/>.
+        </p>
+    </section>
 </chapter>

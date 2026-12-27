@@ -1,0 +1,17 @@
+entry: blumenthal-1916
+decisions:
+  - pdf_page: 86
+    where: "B., case 1), 'so bleibt als Rest ein Polynom in γ̄/ᾱ'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "At the largest zoom the small inline fraction shows γ̄ over α. The fraction rule sits right on top of the denominator, so a bar there would merge with it, and nothing on the page shows the bar is missing. The sentence needs γ̄/ᾱ: dividing by γ/α − γ̄/ᾱ, just displayed, leaves a remainder in γ̄/ᾱ. The transcription keeps γ̄/ᾱ and is unchanged."
+  - pdf_page: 88
+    where: "n = 2, display for R_4, second line, '(36 d_0 d_4 − d_2^2'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "At the largest zoom this subscript has the same thin shape as the d_4 in '26(36 d_0 d_4 − d_2^2)' on the next line. At 150 dpi a 4 and a 1 this small look almost alike. The same term printed on the next line and the weight-4 isobaric form both give d_4, so the transcription stands and is unchanged."
+summary: "The single reviewer's two low-confidence findings were checked at the largest zoom. Both are rejected: the bar in γ̄/ᾱ on page 86 and the subscript d_4 on page 88 match the page as far as the scan shows, and the mathematics needs both readings. The transcription is unchanged."

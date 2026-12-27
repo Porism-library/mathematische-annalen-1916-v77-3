@@ -1,8 +1,635 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="blumenthal-1916" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Einige Minimums-Sätze über trigonometrische und rationale Polynome</title>
+    <!-- Byline as printed: "Von Otto Blumenthal in Aachen, zur Zeit im Felde." -->
     <author>Otto Blumenthal</author>
-    <p>
-        Not yet transcribed (printed pages 390-403).
-    </p>
+
+    <!-- page 390 (PDF 80) -->
+    <introduction>
+        <p>
+            Das Hauptresultat dieser Note bezieht sich auf trigonometrische Polynome mit lauter reellen Nullstellen, die eine gewisse Minimums-Eigenschaft besitzen, und ist in Abschnitt <xref ref="blumenthal-1916-sec-a" text="custom">A</xref>. enthalten. In Abschnitt <xref ref="blumenthal-1916-sec-b" text="custom">B</xref>. wird daraus ein notwendiges Kriterium für rationale Polynome mit lauter reellen Nullstellen abgeleitet, das mir neu zu sein scheint.<fn xml:id="blumenthal-1916-fn-1">Ich habe allerdings keine Gelegenheit gehabt, Literatur einzusehen.</fn> Von dem Satze über trigonometrische Polynome läßt sich eine Anwendung auf die Lehre von den ganzen Funktionen machen, die ich weiterhin bearbeiten zu können hoffe.
+        </p>
+    </introduction>
+
+    <!-- Original: A. -->
+    <section xml:id="blumenthal-1916-sec-a">
+        <title>Trigonometrische Polynome mit lauter reellen Nullstellen</title>
+        <p>
+            Wir bezeichnen mit <m>T_n(x)</m> einen Ausdruck
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="blumenthal-1916-eq-1" number="yes">T_n(x) = A_0 + A_1 \cos x + B_1 \sin x + \cdots + A_n \cos nx + B_n \sin nx</mrow>
+            </md>
+            mit reellen Koeffizienten, für den
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="blumenthal-1916-eq-2" number="yes">A_0^2 + A_1^2 + B_1^2 + \cdots + A_n^2 + B_n^2 = 1.</mrow>
+            </md>
+            Die Veränderliche <m>x</m> wird stets im folgenden reell angenommen.
+        </p>
+        <p>
+            Es gelten die folgenden bekannten Hilfssätze, die ich zur Vollständigkeit mit einfachen Beweisen versehe.
+        </p>
+        <!-- Original: Hilfssatz 1. -->
+        <lemma xml:id="blumenthal-1916-hilfssatz-1">
+            <statement>
+                <p>
+                    Ein Polynom <m>T_n</m> hat im Periodenintervall <m>0 \leq x \lt 2\pi</m> höchstens <m>2n</m> Nullstellen.
+                </p>
+            </statement>
+        </lemma>
+        <p>
+            Drücken wir nämlich die cos und sin durch Exponentialfunktionen mit imaginärem Argument aus, und setzen <m>e^{ix} = E</m>, so wird
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="blumenthal-1916-eq-3" number="yes">T_n(x) = E^{-n} P_{2n}(E)</mrow>
+            </md>
+            wo <m>P_{2n}</m> ein rationales Polynom höchstens <m>(2n)^{\text{ten}}</m> Grades bedeutet. (Der
+            <!-- page 391 (PDF 81) -->
+            Grad ist niedriger, wenn <m>A_n = B_n = 0</m> ist.) Es gibt daher höchstens <m>2n</m> Werte <m>E</m> vom Betrage 1, für die <m>P_{2n}</m> verschwindet, und jedem dieser Werte entspricht genau eine Nullstelle von <m>T_n(x)</m> im Periodenintervall.
+        </p>
+        <!-- Original: Hilfssatz 2. -->
+        <lemma xml:id="blumenthal-1916-hilfssatz-2">
+            <statement>
+                <p>
+                    Es gibt ein und nur ein Polynom <m>T_n</m> mit vorgelegten <m>2n</m> Nullstellen im Periodenintervall.
+                </p>
+            </statement>
+        </lemma>
+        <p>
+            <!-- The last subscript is printed n (not 2n), here and in the list of points below, PDF 81. -->
+            Sind <m>\xi_1, \cdots, \xi_n</m> die verlangten Nullstellen, so ist, wie leicht zu sehen,
+            <!-- Original: (4) -->
+            <md>
+                <mrow xml:id="blumenthal-1916-eq-4" number="yes">T_n(x) = C \prod_{k=1}^{2n} \sin \frac{x - \xi_k}{2} = C' \prod_{k=1}^{2n} \Big( e^{-\frac{i\xi_k}{2}} e^{\frac{ix}{2}} - e^{\frac{i\xi_k}{2}} e^{-\frac{ix}{2}} \Big)</mrow>
+            </md>
+            ein Ausdruck der gewünschten Eigenschaften, wenn noch die Konstante so bestimmt wird, daß Bedingung <xref ref="blumenthal-1916-eq-2"/> erfüllt ist. Auf das in <m>C</m> noch willkürliche Vorzeichen kommt es für das folgende nicht an.
+        </p>
+        <p>
+            Ein zweites Polynom <m>T_n'</m> der gleichen Eigenschaften aber kann nicht existieren; denn wird
+            <!-- Original: (3') -->
+            <md>
+                <mrow xml:id="blumenthal-1916-eq-3p">T_n' = E^{-n} P_{2n}'(E) \tag{3'}</mrow>
+            </md>
+            gesetzt, so müssen nach <xref ref="blumenthal-1916-eq-3"/> <m>P_{2n}'</m> und <m>P_{2n}</m> bis auf einen konstanten Faktor übereinstimmen. Dieser Faktor ist aber <m>= 1</m>, wegen <xref ref="blumenthal-1916-eq-2"/>.
+        </p>
+        <!-- Original: Hilfssatz 3. -->
+        <lemma xml:id="blumenthal-1916-hilfssatz-3">
+            <statement>
+                <p>
+                    Die Polynome mit reellen Nullstellen bilden eine stetige, abgeschlossene Menge.
+                </p>
+            </statement>
+        </lemma>
+        <p>
+            Da nämlich das Periodenintervall als geschlossene Menge aufzufassen ist, bildet die Gesamtheit aller Systeme von <m>2n</m> verschiedenen oder gleichen Punkten
+            <md>
+                <mrow>\xi_1, \xi_2, \cdots, \xi_n</mrow>
+            </md>
+            des Intervalls eine abgeschlossene und stetige Menge. Jedem solchen System entspricht nach <xref ref="blumenthal-1916-eq-4"/> ein einziges Polynom <m>T_n</m>, das das System zu Nullstellen hat. Das Entsprechen ist stetig. Daher bilden auch die Polynome, bzw. die Systeme ihrer Koeffizienten, als stetiges eindeutiges Bild einer abgeschlossenen, stetigen Menge, eine Menge, die stetig und abgeschlossen ist.<fn xml:id="blumenthal-1916-fn-2">Die Hilfssätze gelten auch für Polynome mit komplexen Nullstellen. Die Beweise von <xref ref="blumenthal-1916-hilfssatz-1" text="custom">1.</xref> und <xref ref="blumenthal-1916-hilfssatz-2" text="custom">2.</xref> bestehen ungeändert, in <xref ref="blumenthal-1916-hilfssatz-3" text="custom">3.</xref> bedarf der Punkt <m>\infty</m> einer leichten ergänzenden Betrachtung.</fn>
+        </p>
+        <p>
+            Aus den Hilfssätzen <xref ref="blumenthal-1916-hilfssatz-1" text="custom">1.</xref> und <xref ref="blumenthal-1916-hilfssatz-3" text="custom">3.</xref> folgt eine Tatsache, die den Gegenstand unserer weiteren Betrachtungen bilden wird:
+        </p>
+        <!-- Original: unheaded statement in italics -->
+        <fact xml:id="blumenthal-1916-tatsache">
+            <statement>
+                <p>
+                    Im Bereiche der Polynome <m>T_n</m> mit <m>2n</m> reellen Nullstellen besitzt die Verbindung
+                    <md>
+                        <mrow>C_n^2 = A_n^2 + B_n^2</mrow>
+                    </md>
+                    ein von Null verschiedenes Minimum.
+                </p>
+            </statement>
+        </fact>
+        <p>
+            Denn die Menge der Werte <m>C_n^2</m> ist in dem Bereich endlich, stetig und abgeschlossen, besitzt also ein Minimum. Der Wert <m>C_n^2 = 0</m> gehört nicht
+            <!-- page 392 (PDF 82) -->
+            dem Bereiche an, denn <m>A_n = B_n = 0</m> liefert ein Polynom höchstens <m>(n-1)^{\text{ten}}</m> Grades, das höchstens <m>2n - 2</m> Nullstellen im Periodenintervall hat. Daher ist das Minimum sicher von Null verschieden.
+        </p>
+        <p>
+            Die Frage, die wir behandeln wollen, ist die nach dem <em>genauen Werte dieses Minimums</em>. Sie wird entschieden durch den Satz:
+        </p>
+        <!-- Original: unheaded statement in italics, introduced as "den Satz:" -->
+        <theorem xml:id="blumenthal-1916-satz">
+            <statement>
+                <p>
+                    Von allen Polynomen <m>T_n</m> hat
+                    <!-- Original: (5) -->
+                    <md>
+                        <mrow xml:id="blumenthal-1916-eq-5" number="yes">t_n(x) = C(1 + \cos x)^n</mrow>
+                    </md>
+                    <!-- Printed C_n, with no exponent, PDF 82. -->
+                    den kleinsten Wert <m>C_n</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Der Beweis ist ganz elementar.
+        </p>
+        <p>
+            Die trigonometrische Entwicklung von <m>t_n(x)</m> wird am einfachsten so ausgeführt:
+            <md>
+                <mrow>(1 + \cos x)^n \amp = 2^n \cos^{2n} \frac{x}{2} = 2^n \bigg( \frac{e^{\frac{ix}{2}} + e^{-\frac{ix}{2}}}{2} \bigg)^{2n}</mrow>
+                <mrow>\amp = \frac{1}{2^{n-1}} \bigg\{ \frac{1}{2} \binom{2n}{n} + \binom{2n}{n-1} \cos x + \binom{2n}{n-2} \cos 2x + \cdots + \cos nx \bigg\}.</mrow>
+            </md>
+            Wird
+            <!-- Original: (6) -->
+            <md>
+                <mrow xml:id="blumenthal-1916-eq-6" number="yes">\Gamma_n^2 = \frac{1}{\frac{1}{4} \binom{2n}{n}^2 + \binom{2n}{n-1}^2 + \cdots + \binom{2n}{1}^2 + 1}</mrow>
+            </md>
+            gesetzt, so ergibt sich also:
+            <!-- Original: (5') -->
+            <md>
+                <mrow xml:id="blumenthal-1916-eq-5p">t_n(x) = \Gamma_n \bigg\{ \frac{1}{2} \binom{2n}{n} + \binom{2n}{n-1} \cos x + \cdots + \cos nx \bigg\}. \tag{5'}</mrow>
+            </md>
+        </p>
+        <!-- Original: "Bemerkung:" (spaced), unnumbered -->
+        <remark xml:id="blumenthal-1916-bemerkung">
+            <p>
+                <m>t_n(x)</m> hat eine <m>2n</m>-fache Nullstelle am Punkte <m>x = \pi</m>. Wie leicht zu übersehen, besitzt jede Funktion <m>(1 + \cos(x - \xi))^n</m> bei beliebigem <m>\xi</m> den gleichen Wert <m>C_n</m>. Dieser ist also unabhängig von der Lage der <m>2n</m>-fachen Nullstelle. Diese Bemerkung gilt auch für die im folgenden betrachteten Funktionen.
+            </p>
+        </remark>
+        <p>
+            Zu unserem Beweise vergleichen wir die Entwicklung <xref ref="blumenthal-1916-eq-5p" text="custom">(5')</xref> mit der Entwicklung des allgemeinen <m>T_n</m> mit <m>2n</m> reellen Nullstellen auf Grund des Ausdrucks <xref ref="blumenthal-1916-eq-4"/>, den wir nur zur formalen Vereinfachung so schreiben wollen:
+            <md>
+                <mrow>T_n(x) = C \cos \frac{x - \xi_1}{2} \cos \frac{x - \xi_2}{2} \cdots \cos \frac{x - \xi_{2n}}{2} = C \prod_{k=1}^{2n} \cos \frac{x - \xi_k}{2},</mrow>
+            </md>
+            so daß also die Nullstellen bei <m>\xi_k + \pi</m> liegen.
+        </p>
+        <p>
+            <!-- page 393 (PDF 83) -->
+            Es ist
+            <!-- Original: (7) -->
+            <!-- The factors 1/2^n and 1/2^{n-1} are printed so, PDF 83. -->
+            <md>
+                <mrow xml:id="blumenthal-1916-eq-7" number="yes">\prod_{k=1}^{2n} \cos \frac{x - \xi_k}{2} \amp = \prod_{k=1}^{2n} \frac{e^{-\frac{i\xi_k}{2}} e^{\frac{ix}{2}} + e^{\frac{i\xi_k}{2}} e^{-\frac{ix}{2}}}{2}</mrow>
+                <mrow>\amp = \frac{1}{2^n} \Big[ \Big( e^{-\frac{i\sigma}{2}} e^{inx} + e^{\frac{i\sigma}{2}} e^{-inx} \Big)</mrow>
+                <mrow>\amp \qquad + \sum_k \Big( e^{-i \left( \frac{\sigma}{2} - \xi_k \right)} e^{i(n-1)x} + e^{i \left( \frac{\sigma}{2} - \xi_k \right)} e^{-i(n-1)x} \Big)</mrow>
+                <mrow>\amp \qquad + \sum_k \sum_l \Big( e^{-i \left( \frac{\sigma}{2} - \xi_k - \xi_l \right)} e^{i(n-2)x} + e^{i \left( \frac{\sigma}{2} - \xi_k - \xi_l \right)} e^{-i(n-2)x} \Big) + \cdots \Big]</mrow>
+                <mrow>\amp = \frac{1}{2^{n-1}} \Big[ \cos \Big( nx - \frac{\sigma}{2} \Big) + \sum_k \cos \Big( (n-1)x + \xi_k - \frac{\sigma}{2} \Big)</mrow>
+                <mrow>\amp \qquad + \sum_k \sum_l \cos \Big( (n-2)x + \xi_k + \xi_l - \frac{\sigma}{2} \Big) + \cdots \Big],</mrow>
+            </md>
+            wo die mehrfachen Summen in üblicher Weise über alle Kombinationen verschiedener Indizes zu erstrecken sind, und <m>\sigma = \sum_{k=1}^{2n} \xi_k</m> gesetzt ist. Eine Ausnahme macht nur das letzte Glied, welches den Faktor <m>\frac{1}{2}</m> erhält:
+            <md>
+                <mrow>\frac{1}{2} \sum_{k_1} \sum_{k_2} \cdots \sum_{k_n} \cos \Big( \xi_{k_1} + \xi_{k_2} + \cdots + \xi_{k_n} - \frac{\sigma}{2} \Big).</mrow>
+            </md>
+            Wir kommen auf die Entwicklung für <m>(1 + \cos x)^n</m> zurück, wenn <m>\xi_k = 0</m> gewählt wird.
+        </p>
+        <p>
+            Um den Koeffizienten <m>C</m> zu berechnen, bilden wir die Summe <m>Q</m> der Quadrate der Koeffizienten der cos und sin in der Entwicklung <xref ref="blumenthal-1916-eq-7"/>, wobei wir den Faktor <m>\frac{1}{2^{2(n-1)}}</m> der Kürze halber weglassen. <m>\frac{1}{\sqrt{Q}} = C</m> ist dann der gesuchte Koeffizient und gleichzeitig der Wert <m>C_n</m>. Es ist
+            <md>
+                <mrow>Q = 1 \amp + \bigg[ \Big( \sum_k \cos \Big( \xi_k - \frac{\sigma}{2} \Big) \Big)^2 + \Big( \sum_k \sin \Big( \xi_k - \frac{\sigma}{2} \Big) \Big)^2 \bigg]</mrow>
+                <mrow>\amp + \bigg[ \Big( \sum_k \sum_l \cos \Big( \xi_k + \xi_l - \frac{\sigma}{2} \Big) \Big)^2 + \Big( \sum_k \sum_l \sin \Big( \xi_k + \xi_l - \frac{\sigma}{2} \Big) \Big)^2 \bigg] + \cdots.</mrow>
+            </md>
+            Wir haben das Maximum von <m>Q</m> zu berechnen. Wir schätzen dazu jede einzelne der eckigen Klammern ab.
+        </p>
+        <p>
+            <!-- page 394 (PDF 84) -->
+            Dies geschieht durch Anwendung folgender Ungleichung:
+        </p>
+        <!-- Original: unheaded statement in italics -->
+        <lemma xml:id="blumenthal-1916-ungleichung">
+            <statement>
+                <p>
+                    Sind <m>p_1, p_2, \cdots, p_m</m> reelle Größen, so ist
+                    <md>
+                        <mrow>(p_1 + p_2 + \cdots + p_m)^2 \leq m(p_1^2 + p_2^2 + \cdots + p_m^2);</mrow>
+                    </md>
+                    das Gleichheitszeichen gilt nur, wenn alle <m>p</m> einander gleich sind.
+                </p>
+            </statement>
+        </lemma>
+        <!-- "Beweis" is printed as the first word of the sentence, not as a heading: plain paragraphs. -->
+        <p>
+            Beweis durch Schluß von <m>m - 1</m> auf <m>m</m>. Es ist
+            <md>
+                <mrow>\amp (p_1 + p_2 + \cdots + p_m)^2</mrow>
+                <mrow>\amp = (p_1 + p_2 + \cdots + p_{m-1})^2 + (2p_1p_m + 2p_2p_m + \cdots + 2p_{m-1}p_m) + p_m^2.</mrow>
+            </md>
+            Nun ist nach Voraussetzung
+            <md>
+                <mrow>(p_1 + p_2 + \cdots + p_{m-1})^2 \leq (m-1)(p_1^2 + p_2^2 + \cdots + p_{m-1}^2),</mrow>
+            </md>
+            ferner bekanntlich
+            <md>
+                <mrow>2p_ip_m \leq p_i^2 + p_m^2.</mrow>
+            </md>
+            Daher ergibt sich im ganzen die gewünschte Ungleichung.
+        </p>
+        <p>
+            Wenden wir sie auf eine der eckigen Klammern des Ausdrucks <m>Q</m> an, beispielsweise auf
+            <md>
+                <mrow>\Big( \sum_k \sum_l \cos \Big( \xi_k + \xi_l - \frac{\sigma}{2} \Big) \Big)^2 + \Big( \sum_k \sum_l \sin \Big( \xi_k + \xi_l - \frac{\sigma}{2} \Big) \Big)^2.</mrow>
+            </md>
+            Die Summe hat <m>\binom{2n}{2}</m> Glieder, ist daher
+            <md>
+                <mrow>\leq \binom{2n}{2} \sum_k \sum_l \Big( \cos^2 \Big( \xi_k + \xi_l - \frac{\sigma}{2} \Big) + \sin^2 \Big( \xi_k + \xi_l - \frac{\sigma}{2} \Big) \Big) \leq \binom{2n}{2}^2.</mrow>
+            </md>
+            Das Gleichheitszeichen tritt nur dann ein, wenn sämtliche cos und sin einander gleich sind, d. h. wenn alle <m>\xi_k</m> einander gleich sind. Das ist aber gerade der Fall der Funktion <m>(1 + \cos(x - \xi))^n</m>.
+        </p>
+        <p>
+            Damit ist der ausgesprochene Satz bewiesen. Es ist also für alle Polynome <m>T_n</m> mit <m>2n</m> reellen Nullstellen
+            <!-- Original: (8) -->
+            <md>
+                <mrow xml:id="blumenthal-1916-eq-8" number="yes">C_n \geq \Gamma_n,</mrow>
+            </md>
+            wo <m>\Gamma_n</m> durch Formel <xref ref="blumenthal-1916-eq-6"/> gegeben ist. Die Zahl <m>\frac{1}{\Gamma_n^2}</m> wird im folgenden auch mit <m>M_n</m> bezeichnet werden:
+            <!-- Original: (9) -->
+            <md>
+                <mrow xml:id="blumenthal-1916-eq-9" number="yes">M_n = \frac{1}{4} \binom{2n}{n}^2 + \binom{2n}{n-1}^2 + \cdots + \binom{2n}{1}^2 + 1.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: B. -->
+    <section xml:id="blumenthal-1916-sec-b">
+        <title>Anwendung auf rationale Polynome</title>
+        <p>
+            Wendet man die eben gebrauchten Methoden direkt auf rationale Polynome
+            <!-- Original: (10) -->
+            <md>
+                <mrow xml:id="blumenthal-1916-eq-10" number="yes">P(z) = d_0 z^n + d_1 z^{n-1} + \cdots + d_n</mrow>
+            </md>
+            an, so ergibt sich nur ein triviales Resultat:
+        </p>
+        <!-- page 395 (PDF 85) -->
+        <!-- Original: unheaded statement in italics -->
+        <theorem xml:id="blumenthal-1916-trivial">
+            <statement>
+                <p>
+                    Werden die reellen Koeffizienten so normiert, daß
+                    <!-- Original: (10') -->
+                    <md>
+                        <mrow xml:id="blumenthal-1916-eq-10p">d_0^2 + d_1^2 + \cdots + d_n^2 = 1 \tag{10'}</mrow>
+                    </md>
+                    ist, so haben unter allen Polynomen, welche <m>n</m> Nullstellen in dem Intervall <m>(-r, +r)</m> haben, die beiden an den Enden <m>n</m>-fach verschwindenden Polynome
+                    <md>
+                        <mrow>d_0 (z \pm r)^n</mrow>
+                    </md>
+                    den kleinsten Koeffizienten <m>d_0</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Es läßt sich aber aus unserem Resultat über trigonometrische Polynome auch ein interessanteres Ergebnis über rationale Polynome mit lauter reellen Nullstellen ableiten, in dem die Beschränkung der Nullstellen auf ein endliches Intervall <m>(-r, +r)</m> wegfällt.
+        </p>
+        <p>
+            Zu diesem Zwecke transformieren wir die reelle Achse in den Einheitskreis. Die allgemeinste Kreisverwandtschaft, die dies leistet, läßt sich schreiben
+            <!-- Original: (11) -->
+            <md>
+                <mrow xml:id="blumenthal-1916-eq-11" number="yes">z = \frac{\alpha z_1 + \bar{\alpha}}{\gamma z_1 + \bar{\gamma}},</mrow>
+            </md>
+            wo die überstrichenen Größen, wie überall in der Folge, konjugiert-komplexe bezeichnen. Wir wenden diese Transformation auf das Polynom <xref ref="blumenthal-1916-eq-10"/> an und setzen dabei dessen Grad als gerade, gleich <m>2n</m> voraus.<fn xml:id="blumenthal-1916-fn-3">Die Bedingung <xref ref="blumenthal-1916-eq-10p" text="custom">(10')</xref> wird dem Polynom <m>P_{2n}</m> <em>nicht</em> auferlegt.</fn> Polynome ungeraden Grades gehen in diese Form ein, wenn man <m>d_0 = 0</m> setzt. Führen wir <xref ref="blumenthal-1916-eq-11"/> in <xref ref="blumenthal-1916-eq-10"/> ein und bringen auf einen Nenner, so erhalten wir einen Zähler <m>\Pi_{2n}(z_1)</m> vom Grade <m>2n</m>:
+            <md>
+                <mrow>\Pi_{2n}(z_1) = e_0 z_1^{2n} + e_1 z_1^{2n-1} + \cdots + e_{n-1} z_1^{n+1} + e_n z_1^n</mrow>
+                <mrow>+ \bar{e}_{n-1} z_1^{n-1} + \cdots + \bar{e}_1 z_1 + \bar{e}_0.</mrow>
+            </md>
+            Hat <m>P_{2n}(z)</m> nur reelle Wurzeln, so liegen sämtliche Wurzeln von <m>\Pi_{2n}(z_1)</m> auf dem Einheitskreis. Dividieren wir <m>\Pi_{2n}</m> durch <m>z_1^n</m> und setzen <m>z_1 = e^{ix}</m>, <em>so entsteht ein trigonometrisches Polynom <m>T_n(x)</m>, das <m>2n</m> reelle Nullstellen hat. Auf dieses läßt sich dann der in</em> <xref ref="blumenthal-1916-sec-a" text="custom">A</xref>. <em>bewiesene Satz anwenden.</em>
+        </p>
+        <p>
+            Zur Ausführung bemerken wir zunächst, daß die Koeffizienten <m>A_k</m>, <m>B_k</m> dieses <m>T_n</m> folgende sind:
+            <md>
+                <mrow>A_0 = e_n; \ A_k = e_{n-k} + \bar{e}_{n-k}, \ B_k = i(e_{n-k} - \bar{e}_{n-k}) \quad (k = 1, 2, \cdots, n).</mrow>
+            </md>
+            Wir erhalten somit als Kriterium für lauter reelle Nullstellen
+            <md>
+                <mrow>\frac{4|e_0|^2}{4|e_0|^2 + 4|e_1|^2 + \cdots + 4|e_{n-1}|^2 + e_n^2} \geq \Gamma_n^2 = \frac{1}{M_n}</mrow>
+            </md>
+            oder
+            <!-- Original: (12) -->
+            <md>
+                <mrow xml:id="blumenthal-1916-eq-12" number="yes">4(M_n - 1)|e_0|^2 - 4|e_1|^2 - \cdots - 4|e_{n-1}|^2 - e_n^2 \geq 0.</mrow>
+            </md>
+            <em>Diese Bedingung</em> <xref ref="blumenthal-1916-eq-12"/> <em>muß für alle Werte <m>\alpha</m>, <m>\gamma</m> erfüllt sein.</em> Wir wollen den Ausdruck linker Hand in <xref ref="blumenthal-1916-eq-12"/> mit <m>Q_{2n}</m> bezeichnen und genauer untersuchen.
+        </p>
+        <p>
+            <!-- page 396 (PDF 86) -->
+            Die Größen <m>e_k</m> sind Formen <m>(2n)^{\text{ter}}</m> Dimension in den vier homogenen Veränderlichen <m>\alpha</m>, <m>\bar{\alpha}</m>, <m>\gamma</m>, <m>\bar{\gamma}</m>, deren Koeffizienten Vielfache der Koeffizienten <m>d_k</m> von <m>P_{2n}</m> sind. Diejenigen Glieder von <m>e_k</m>, die mit <m>d_l</m> multipliziert sind, sind von der Dimension <m>l</m> in <m>\gamma</m>, <m>\bar{\gamma}</m>. Ferner ist <m>e_k</m> homogen von der Dimension <m>2n - k</m> in den Größen <m>\alpha</m>, <m>\gamma</m>, homogen von der Dimension <m>k</m> in den überstrichenen Größen <m>\bar{\alpha}</m>, <m>\bar{\gamma}</m>.
+        </p>
+        <p>
+            Daraus folgt: Jede Norm <m>|e_k|^2</m> ist homogen von der Dimension <m>4n</m> in allen vier Größen <m>\alpha</m>, <m>\bar{\alpha}</m>, <m>\gamma</m>, <m>\bar{\gamma}</m>, sie ist außerdem homogen von der Dimension <m>2n</m> in dem nicht-überstrichenen und dem überstrichenen Größenpaar. Die Koeffizienten der einzelnen Potenzprodukte sind quadratische Formen der Koeffizienten <m>d_k</m>, und zwar hat der Koeffizient eines Potenzproduktes von Dimension <m>L</m> in <m>\gamma</m>, <m>\bar{\gamma}</m> genau das Gewicht <m>L</m>.
+        </p>
+        <p>
+            Die wichtigsten Eigenschaften der Funktion <m>Q_{2n}</m> aber ergeben sich durch folgende Überlegung: In <xref ref="blumenthal-1916-eq-12"/> gilt das Gleichheitszeichen, d. h. <m>Q_{2n}</m> verschwindet, dann und nur dann, wenn <m>\Pi_{2n}(z_1)</m> eine <m>2n</m>-fache Nullstelle hat. Denn dann hat <m>z_1^{-n} \Pi_{2n}(z_1)</m> die Gestalt <xref ref="blumenthal-1916-eq-5"/>: <m>C(1 + \cos(x - \xi))^n</m>. Dies tritt in zwei Fällen ein:
+        </p>
+        <p>
+            1) Wenn <m>\alpha</m> und <m>\gamma</m> in reellem Verhältnis stehen: <m>\alpha = A\gamma</m>, <m>\bar{\alpha} = A\bar{\gamma}</m>. Es ist der Fall, in dem die Substitution <xref ref="blumenthal-1916-eq-11"/> entartet. In diesem Falle ist also <m>Q_{2n} = 0</m>, und daraus wird geschlossen, daß <m>Q_{2n}</m> durch die Verbindung <m>\alpha\bar{\gamma} - \bar{\alpha}\gamma</m> teilbar ist. In der Tat, da <m>Q_{2n}</m> homogen vom gleichen Grade <m>2n</m> in <m>\alpha</m>, <m>\gamma</m> und <m>\bar{\alpha}</m>, <m>\bar{\gamma}</m> ist, läßt sich schreiben
+            <md>
+                <mrow>Q_{2n} = \alpha^{2n} \bar{\alpha}^{2n} p \Big( \frac{\gamma}{\alpha}, \frac{\bar{\gamma}}{\bar{\alpha}} \Big) \quad (p = \text{Polynom}).</mrow>
+            </md>
+            Ordnen wir <m>p</m> nach Potenzen von <m>\frac{\gamma}{\alpha}</m> und dividieren durch
+            <md>
+                <mrow>\alpha\bar{\gamma} - \bar{\alpha}\gamma = - \alpha\bar{\alpha} \Big( \frac{\gamma}{\alpha} - \frac{\bar{\gamma}}{\bar{\alpha}} \Big)</mrow>
+            </md>
+            durch, so bleibt als Rest ein Polynom in <m>\frac{\bar{\gamma}}{\bar{\alpha}}</m>, das für alle reellen Werte des Verhältnisses verschwindet, also identisch Null ist.
+        </p>
+        <p>
+            Weil aber <m>Q_{2n}</m> außerdem symmetrisch in den ungestrichenen und gestrichenen Größen ist, muß es sogar durch <m>(\alpha\bar{\gamma} - \bar{\alpha}\gamma)^2</m> oder <m>|\alpha\bar{\gamma} - \bar{\alpha}\gamma|^2</m> teilbar sein. Denn wenn <m>Q_{2n} = (\alpha\bar{\gamma} - \bar{\alpha}\gamma) q_{2n}</m> gesetzt wird, muß <m>q_{2n}</m> sein Zeichen wechseln, wenn ungestrichene und gestrichene Größen miteinander vertauscht werden, also verschwinden, wenn <m>\alpha</m> und <m>\gamma</m> reell sind. Da <m>q_{2n}</m> in ungestrichenen und gestrichenen Größen je homogen vom Grade <m>2n - 1</m> ist, lassen sich die vorhergehenden Überlegungen nochmals anwenden und zeigen, daß auch <m>q_{2n}</m> durch <m>\alpha\bar{\gamma} - \bar{\alpha}\gamma</m> teilbar ist.
+        </p>
+        <p>
+            Wir setzen also
+            <!-- Original: (13') -->
+            <md>
+                <mrow xml:id="blumenthal-1916-eq-13p">Q_{2n} = |\alpha\bar{\gamma} - \bar{\alpha}\gamma|^2 R_{2n} \tag{13'}</mrow>
+            </md>
+            <!-- page 397 (PDF 87) -->
+            und erhalten <em>unsere notwendige Bedingung für <m>2n</m> reelle Nullstellen von <m>P_{2n}(z)</m> in der endgültigen Gestalt</em>:
+            <!-- Original: (13) -->
+            <md>
+                <mrow xml:id="blumenthal-1916-eq-13" number="yes">R_{2n} \geq 0,</mrow>
+            </md>
+            wo <m>R_{2n}</m> eine Form der Ordnung <m>4n - 4</m>, je homogen von der Dimension <m>2n - 2</m> in ungestrichenen und gestrichenen Größen ist.
+        </p>
+        <p>
+            2) <m>R_{2n}</m> verschwindet identisch in <m>\alpha</m>, <m>\bar{\alpha}</m>, <m>\gamma</m>, <m>\bar{\gamma}</m>, wenn <m>P_{2n} = (z + a)^{2n}</m> ist. Daraus ergibt sich die Bedeutung der als Koeffizienten der Potenzprodukte in <m>R_{2n}</m> auftretenden quadratischen Formen der <m>d_k</m>. Diese müssen nämlich im Falle der genannten Funktionen <m>(z + a)^{2n}</m> sämtlich verschwinden. Man erhält solche Formen, wenn man zwischen zwei Produkten <m>d_kd_l</m>,
+            <md>
+                <mrow>d_k = \binom{2n}{k} a^k,</mrow>
+            </md>
+            den Parameter <m>a</m> eliminiert. Es bestätigt sich so, daß die quadratischen Formen isobar sind. Die Form vom kleinsten Gewicht ist
+            <md>
+                <mrow>q_2 = \binom{2n}{1}^2 d_0 d_2 - \binom{2n}{2} d_1^2</mrow>
+            </md>
+            und hat das Gewicht 2. Wir fragen nach der Anzahl <m>N_L</m> der Formen <m>q_L</m> vom Gewicht <m>L</m>. Es ist <m>N_L = N_{2n-L}</m>. Für gerade <m>L = 2L'</m> <m>(L \leq n)</m> erhält man alle linear unabhängigen <m>q_L</m>, wenn man <m>d_0 d_L</m> der Reihe nach mit
+            <md>
+                <mrow>d_1 d_{L-1}, \ d_2 d_{L-2}, \ \cdots, \ d_{L'}^2</mrow>
+            </md>
+            kombiniert, es gibt also <m>N_L = L' = \frac{L}{2}</m> Formen. Für ungerade <m>L = 2L' + 1</m> hat man <m>d_0 d_L</m>
+            <md>
+                <mrow>d_1 d_{L-1}, \ d_2 d_{L-2}, \ \cdots, \ d_{L'} d_{L'+1}</mrow>
+            </md>
+            zu kombinieren und erhält <m>N_L = L' = \frac{L-1}{2}</m> linear unabhängige Formen.
+        </p>
+        <p>
+            Die Formen <m>q_L</m> sind in <m>R_{2n}</m> mit Potenzprodukten multipliziert, die von der Dimension <m>L - 2</m> in <m>\gamma</m>, <m>\bar{\gamma}</m> sind. Die Zahl der linear unabhängigen reellen (also in <m>\gamma</m>, <m>\bar{\gamma}</m> symmetrischen) Summen solcher Potenzprodukte ist genau <m>N_L</m>. Ein vollständiges System linear-unabhängiger Summen ist nämlich für <m>L \leq 2n</m>
+            <md>
+                <mrow>\alpha^{2n-2-\lambda} \bar{\alpha}^{2n-L+\lambda} \gamma^{\lambda} \bar{\gamma}^{L-2-\lambda} + \alpha^{2n-L+\lambda} \bar{\alpha}^{2n-2-\lambda} \gamma^{L-2-\lambda} \bar{\gamma}^{\lambda}</mrow>
+                <mrow>\Big( 0 \leq \lambda \leq \frac{L-2}{2} \Big);</mrow>
+            </md>
+            für <m>L \gt 2n</m> erhält man das System durch Vertauschung von <m>\alpha</m> und <m>\gamma</m>.
+        </p>
+        <p>
+            Die Gesamtzahl der in <m>R_{2n}</m> auftretenden reellen Potenzsummen ist <m>n(2n - 1)</m>.
+        </p>
+        <p>
+            Durch diese Überlegungen ist die Form des Ausdrucks <m>R_{2n}</m> genau festgelegt. Es handelt sich zu seiner völligen Berechnung nur noch um die Bestimmung der Zahlenfaktoren, mittels deren die als Koeffizienten
+            <!-- page 398 (PDF 88) -->
+            der symmetrischen Potenzsummen auftretenden quadratischen Formen aus den <m>q_L</m> zusammengesetzt sind. Die Anzahl dieser Koeffizienten ist
+            <md>
+                <mrow>4(1 + \cdots + (n-1)^2) + n^2;</mrow>
+            </md>
+            wegen des gleichen Baus der Glieder der Dimensionen <m>L</m> und <m>2n - 2 - L</m> müssen aber einzeln bestimmt werden nur
+            <md>
+                <mrow>2(1 + \cdots + (n-1)^2) + n^2 = \frac{(2n-1)n(n-1)}{3} + n^2 = \frac{n(2n^2 + 1)}{3}.</mrow>
+            </md>
+            <!-- "Ausdrck" as printed (for "Ausdruck"), PDF 88. -->
+            Man bestimmt sie am einfachsten, indem man in den Ausdrck <xref ref="blumenthal-1916-eq-13p" text="custom">(13')</xref> für <m>Q_{2n}</m> das dem Bau nach bekannte <m>R_{2n}</m> mit unbestimmten Koeffizienten einträgt und geeignete Potenzprodukte des entstandenen Ausdrucks mit denjenigen von <xref ref="blumenthal-1916-eq-12"/> vergleicht. Ihr formelmäßiger Ausdruck ist unübersichtlich. Ich gebe die Resultate für die drei niedersten Gradzahlen:
+            <md>
+                <mrow>n = 1</mrow>
+            </md>
+            <md>
+                <mrow>R_2 = d_1^2 - 4 d_0 d_2.</mrow>
+            </md>
+            <md>
+                <mrow>n = 2</mrow>
+            </md>
+            <!-- Line 2: the bracket opened by "(36 d_0 d_4" is closed by the brace alone, as printed, PDF 88. -->
+            <md>
+                <mrow>R_4 = \amp - 7(8 d_0 d_2 - 3 d_1^2) \alpha^2 \bar{\alpha}^2 - 14(6 d_0 d_3 - d_1 d_2) \alpha\bar{\alpha} (\alpha\bar{\gamma} + \bar{\alpha}\gamma)</mrow>
+                <mrow>\amp - \{ 4(16 d_0 d_4 - d_1 d_3) + (36 d_0 d_4 - d_2^2 \} (\alpha^2 \bar{\gamma}^2 + \bar{\alpha}^2 \gamma^2)</mrow>
+                <mrow>\amp \qquad + \{ 50(16 d_0 d_4 - d_1 d_3) - 26(36 d_0 d_4 - d_2^2) \} \alpha\bar{\alpha}\gamma\bar{\gamma}</mrow>
+                <mrow>\amp - 14(6 d_1 d_4 - d_2 d_3)(\alpha\bar{\gamma} + \bar{\alpha}\gamma) \gamma\bar{\gamma} - 7(8 d_2 d_4 - 3 d_3^2) \gamma^2 \bar{\gamma}^2.</mrow>
+            </md>
+            <md>
+                <mrow>n = 3</mrow>
+            </md>
+            <!-- Line 2: "α ᾱ^2" before (α^2γ̄^2 + ᾱ^2γ^2) as printed; line 7: q_5', q_5'' in the term with 1052, 364, as printed, PDF 88. -->
+            <md>
+                <mrow>R_6 = \amp - 39 q_2 \alpha^4 \bar{\alpha}^4 - 128 q_3 \alpha^3 \bar{\alpha}^3 (\alpha\bar{\gamma} + \bar{\alpha}\gamma)</mrow>
+                <mrow>\amp - \{ 82 q_4' + 40 q_4'' \} \alpha \bar{\alpha}^2 (\alpha^2 \bar{\gamma}^2 + \bar{\alpha}^2 \gamma^2) + \{ 588 q_4' - 528 q_4'' \} \alpha^3 \bar{\alpha}^3 \gamma\bar{\gamma}</mrow>
+                <mrow>\amp - \{ 28 q_5' + 20 q_5'' \} \alpha\bar{\alpha} (\alpha^3 \bar{\gamma}^3 + \bar{\alpha}^3 \gamma^3) + \{ 1052 q_5' - 364 q_5'' \} \alpha^2 \bar{\alpha}^2 \gamma\bar{\gamma} (\alpha\bar{\gamma} + \bar{\alpha}\gamma)</mrow>
+                <mrow>\amp - \{ 4 q_6' + 4 q_6'' + q_6''' \} (\alpha^4 \bar{\gamma}^4 + \bar{\alpha}^4 \gamma^4)</mrow>
+                <mrow>\amp + \{ 1296 q_6' - 120 q_6'' - 47 q_6''' \} \alpha\bar{\alpha}\gamma\bar{\gamma} (\alpha^2 \bar{\gamma}^2 + \bar{\alpha}^2 \gamma^2)</mrow>
+                <mrow>\amp + \{ 2196 q_6' + 648 q_6'' - 444 q_6''' \} \alpha^2 \bar{\alpha}^2 \gamma^2 \bar{\gamma}^2</mrow>
+                <mrow>\amp - \{ 28 q_7' + 20 q_7'' \} (\alpha^3 \bar{\gamma}^3 + \bar{\alpha}^3 \gamma^3) \gamma\bar{\gamma} + \{ 1052 q_5' - 364 q_5'' \} \alpha\bar{\alpha} \gamma^2 \bar{\gamma}^2 (\alpha\bar{\gamma} + \bar{\alpha}\gamma)</mrow>
+                <mrow>\amp - \{ 82 q_8' + 40 q_8'' \} (\alpha^2 \bar{\gamma}^2 + \bar{\alpha}^2 \gamma^2) \gamma^2 \bar{\gamma}^2 + \{ 588 q_8' - 528 q_8'' \} \alpha\bar{\alpha} \gamma^3 \bar{\gamma}^3</mrow>
+                <mrow>\amp - 128 q_9 (\alpha\bar{\gamma} + \bar{\alpha}\gamma) \gamma^3 \bar{\gamma}^3 - 39 q_{10} \gamma^4 \bar{\gamma}^4;</mrow>
+            </md>
+            <md>
+                <mrow>q_2 = 12 d_0 d_2 - 5 d_1^2; \ q_3 = 9 d_0 d_3 - 2 d_1 d_2; \ q_4' = 8 d_0 d_4 - d_1 d_3, \ q_4'' = 15 d_0 d_4 - d_2^2;</mrow>
+                <mrow>q_5' = 15 d_0 d_5 - d_1 d_4, \ q_5'' = 50 d_0 d_5 - d_2 d_3;</mrow>
+                <mrow>q_6' = 36 d_0 d_6 - d_1 d_5, \ q_6'' = 325 d_0 d_6 - d_2 d_4, \ q_6''' = 400 d_0 d_6 - d_3^2;</mrow>
+                <mrow>q_7' = 15 d_1 d_6 - d_2 d_5, \ q_7'' = 50 d_1 d_6 - d_3 d_4;</mrow>
+                <mrow>q_8' = 8 d_2 d_6 - d_3 d_5, \ q_8'' = 15 d_2 d_6 - d_4^2; \ q_9 = 9 d_3 d_6 - 2 d_4 d_5; \ q_{10} = 12 d_4 d_6 - 5 d_5^2.</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- page 399 (PDF 89) -->
+            <!-- "Ein Sonderfall." is set spaced, as a run-in phrase of the paragraph. -->
+            Ein Sonderfall. Nimmt man <m>|\alpha|</m> groß gegen <m>|\gamma|</m>, so wird in <m>R_{2n}</m> das erste Glied (mit <m>\alpha^{2n-2} \bar{\alpha}^{2n-2}</m>) das Vorzeichen bestimmen. Der Koeffizient dieses Gliedes ist
+            <md>
+                <mrow>C q_2 = C \Big[ \binom{2n}{1}^2 d_0 d_2 - \binom{2n}{2} d_1^2 \Big].</mrow>
+            </md>
+            Es ist leicht zu sehen, daß der Zahlenfaktor <m>C</m> immer negativ ist. In der Tat muß <m>\binom{2n}{2} C</m> gleich dem Koeffizienten der mit <m>d_1^2 \alpha^{2n} \bar{\alpha}^{2n-2} \bar{\gamma}^2</m> multiplizierten Glieder in <xref ref="blumenthal-1916-eq-12"/> sein.<fn xml:id="blumenthal-1916-fn-4">Denn <m>Q_{2n} = |\alpha\bar{\gamma} - \bar{\alpha}\gamma|^2 R_{2n} = (2\alpha\bar{\alpha}\gamma\bar{\gamma} - \alpha^2\bar{\gamma}^2 - \bar{\alpha}^2\gamma^2) R_{2n}</m> enthält das Glied <m>C \binom{2n}{2} d_1^2 \alpha^{2n} \bar{\alpha}^{2n-2} \bar{\gamma}^2</m> als einziges seiner Art.<!-- The two formulas of this footnote are set on lines of their own (PDF 89); a footnote holds no display in PreTeXt, so they are inline here. --></fn> Nun liefert aber <m>|e_0|^2</m> kein Glied dieser Form, die in <m>|e_1|^2, \cdots, e_n^2</m> auftretenden Koeffizienten sind sämtlich positiv, daher <m>C</m> negativ.
+        </p>
+        <p>
+            Daraus folgt:
+        </p>
+        <!-- Original: unheaded statement in italics, after "Daraus folgt:" -->
+        <corollary xml:id="blumenthal-1916-sonderfall">
+            <statement>
+                <p>
+                    Wenn
+                    <md>
+                        <mrow>\binom{2n}{1}^2 d_0 d_2 - \binom{2n}{2} d_1^2 \gt 0</mrow>
+                    </md>
+                    ist, hat die Gleichung
+                    <md>
+                        <mrow>P_{2n}(z) = 0</mrow>
+                    </md>
+                    sicher komplexe Wurzeln.
+                </p>
+            </statement>
+        </corollary>
+        <p>
+            Dieses Resultat läßt sich auch einfach aus der Descartesschen Regel ableiten, und <em>unser Kriterium stellt sich also als eine Erweiterung dieser Regel dar</em>. In der Tat, schafft man in <m>P_{2n}(z)</m> durch die Verschiebung <m>z = z' + a</m> das Glied in <m>z'^{2n-1}</m> weg, so erhält man
+            <md>
+                <mrow>P(z) = P_1(z') = d_0 z'^{2n} + \frac{\binom{2n}{1}^2 d_0 d_2 - \binom{2n}{2} d_1^2}{\binom{2n}{1}^2 d_0} z'^{2n-2} + \cdots.</mrow>
+            </md>
+            In unserem Falle findet also zwischen den beiden ersten Gliedern kein Vorzeichenwechsel statt, und dann zeigt die Descartessche Regel, daß höchstens <m>2n - 2</m> reelle Nullstellen vorhanden sein können.
+        </p>
+        <p>
+            Die Bedeutung des Kriteriums für die <em>praktische</em> Auflösung von Gleichungen wird wohl kaum erheblich sein. Es gestattet, unter Umständen die Existenz komplexer Wurzeln nachzuweisen, dann nämlich, wenn sich komplexe Größen <m>\alpha</m>, <m>\gamma</m> finden lassen, die <m>R_{2n}</m> negativ machen. So findet man, daß <m>x^4 + 1 = 0</m> und <m>x^4 - 1 = 0</m> komplexe Wurzeln haben, indem man im ersten Falle <m>\alpha = \gamma = 1</m>, im zweiten <m>\alpha = 1</m>, <m>\gamma = i</m> setzt. Aber die Auswahl geeigneter <m>\alpha</m>, <m>\gamma</m> ist in der Regel schwierig, und die langen
+            <!-- page 400 (PDF 90) -->
+            Formeln sind im allgemeinen für numerische Ausrechnung unhandlich. Bei Anwendung des Kriteriums auf Polynome ungeraden Grades kann es vorteilhaft sein, diesen durch Multiplikation mit einem unbestimmten Faktor <m>z - a</m> geraden Grad zu verleihen, wodurch noch ein dritter Parameter <m>a</m> in das Kriterium eingeht.<fn xml:id="blumenthal-1916-fn-5">Wegen der Parameter <m>\alpha</m>, <m>\gamma</m> haben wir <em>unendlich viele</em> notwendige Kriterien für lauter reelle Nullstellen. Diese lassen sich durch eine einzige ersetzen, nämlich <m>\min\limits_{\alpha, \gamma} R_{2n} \geq 0</m>. Die Funktion der linken Seite ist aber jetzt eine im allgemeinen irrationale algebraische Funktion der Koeffizienten <m>d_k</m>.<!-- The formula min R_{2n} >= 0 is set on a line of its own (PDF 90); a footnote holds no display in PreTeXt, so it is inline here. --></fn>
+        </p>
+    </section>
+
+    <!-- Original: C. -->
+    <section xml:id="blumenthal-1916-sec-c">
+        <title>Erweiterungen</title>
+        <p>
+            Hat ein trigonometrisches Polynom mindestens <m>2(n - m)</m> reelle Nullstellen, so folgt aus den Hilfssätzen des Abschnitts <xref ref="blumenthal-1916-sec-a" text="custom">A</xref>. (siehe Fußnote <xref ref="blumenthal-1916-fn-2" text="custom">S. 391</xref>), daß der Ausdruck
+            <md>
+                <mrow>\frac{A_n^2 + B_n^2 + \cdots + A_{n-m}^2 + B_{n-m}^2}{A_n^2 + B_n^2 + \cdots + A_1^2 + B_1^2 + A_0^2}</mrow>
+            </md>
+            und also auch
+            <!-- Original: (A_T) -->
+            <md>
+                <mrow xml:id="blumenthal-1916-eq-AT">\frac{A_n^2 + B_n^2 + \cdots + A_{n-m}^2 + B_{n-m}^2}{A_{n-m+1}^2 + B_{n-m+1}^2 + \cdots + A_1^2 + B_1^2 + A_0^2} \tag{$A_{\mathrm{T}}$}</mrow>
+            </md>
+            ein von Null verschiedenes Minimum besitzen muß. Ebenso muß für alle rationalen Polynome <xref ref="blumenthal-1916-eq-10"/>, die mindestens <m>n - m</m> Nullstellen in dem Intervalle <m>(-r, +r)</m> haben, der Ausdruck
+            <!-- Original: (A_P) -->
+            <md>
+                <mrow xml:id="blumenthal-1916-eq-AP">\frac{d_0^2 + d_1^2 + \cdots + d_m^2}{d_{m+1}^2 + d_{m+2}^2 + \cdots + d_n^2} \tag{$A_{\mathrm{P}}$}</mrow>
+            </md>
+            ein von Null verschiedenes Minimum annehmen. Die Bestimmung dieser Minima und der Funktionen, die das Minimum ergeben, ist aber erheblich schwieriger als in dem in <xref ref="blumenthal-1916-sec-a" text="custom">A</xref>. behandelten Falle, und auch die Resultate sind verwickelter und verlieren dadurch an Interesse.<fn xml:id="blumenthal-1916-fn-6">Eine einfache allgemeine Eigenschaft der Minimumpolynome glaube ich allerdings festgestellt zu haben und hoffe, sie demnächst geben zu können.</fn>
+        </p>
+        <p>
+            Nur in einem Falle kommt man noch mit ganz einfachen Überlegungen zum Ziel. Wir fragen nämlich nach dem <em>Minimum des Ausdruckes</em>
+            <md>
+                <mrow>S = \frac{A_n^2 + B_n^2 + \cdots + A_1^2 + B_1^2}{A_0^2}</mrow>
+            </md>
+            <!-- "überhaupt" is set spaced inside the italic sentence, PDF 90. -->
+            <em>für ein trigonometrisches Polynom, das überhaupt reelle Nullstellen haben soll.</em>
+        </p>
+        <p>
+            <!-- page 401 (PDF 91) -->
+            Nach früher Gesagtem können wir annehmen, daß eine Nullstelle bei <m>x = 0</m> liegt. Dies ergibt
+            <md>
+                <mrow>A_n + A_{n-1} + \cdots + A_1 + A_0 = 0.</mrow>
+            </md>
+            Weitere Bedingungen sind den Koeffizienten <m>A_k</m>, <m>B_k</m> nicht aufzuerlegen. Die Funktion, die <m>S</m> zum Minimum macht, muß offenbar lauter verschwindende Koeffizienten <m>B_k</m> haben. Es handelt sich also schließlich darum, <m>A_1, \cdots, A_n</m> so zu bestimmen, daß
+            <md>
+                <mrow>\frac{A_n^2 + \cdots + A_1^2}{(A_n + \cdots + A_1)^2}</mrow>
+            </md>
+            möglichst klein wird. Dies ist aber nach einem oben (Abschnitt <xref ref="blumenthal-1916-sec-a" text="custom">A</xref>.) bewiesenen Hilfssatz dann der Fall, wenn
+            <md>
+                <mrow>A_1 = A_2 = \cdots = A_n = A, \quad A_0 = -nA</mrow>
+            </md>
+            ist, wo schließlich noch <m>A = 1</m> gesetzt werden kann.
+        </p>
+        <p>
+            Die Minimumfunktion des Ausdruckes <m>S</m> ist also
+            <!-- Original: (14) -->
+            <md>
+                <mrow xml:id="blumenthal-1916-eq-14" number="yes">T(x) = -n + \cos x + \cos 2x + \cdots + \cos nx,</mrow>
+            </md>
+            und diese Funktion hat <m>x = 0</m> zur zweifachen Nullstelle. Sie hat keine anderen reellen Nullstellen. Das Minimum des Ausdruckes <m>S</m> ist
+            <!-- Original: (14') -->
+            <md>
+                <mrow xml:id="blumenthal-1916-eq-14p">S = \frac{1}{n}. \tag{14'}</mrow>
+            </md>
+        </p>
+        <p>
+            Die Methode des Abschnittes <xref ref="blumenthal-1916-sec-b" text="custom">B</xref>. gestattet, hieraus ein notwendiges Kriterium dafür abzuleiten, daß ein rationales Polynom <m>n^{\text{ten}}</m> Grades überhaupt reelle Nullstellen hat.
+        </p>
+        <p>
+            Auch eine Frage über rationale Polynome läßt sich vollständig beantworten, nämlich die Frage nach denjenigen Polynomen <m>n^{\text{ten}}</m> Grades, die zwischen <m>-r</m> und <m>+r</m> wenigstens eine Nullstelle haben, und den Ausdruck
+            <md>
+                <mrow>s = \frac{d_0^2 + d_1^2 + \cdots + d_{n-1}^2}{d_n^2}</mrow>
+            </md>
+            zum Minimum machen. Ich verfahre nach einer Methode, die allgemeinerer Anwendung fähig zu sein scheint.
+        </p>
+        <p>
+            Ist <m>b</m> eine Nullstelle des Minimumpolynoms <m>P(z)</m>, und <m>Q(z)</m> ein Polynom höchstens <m>(n-1)^{\text{ten}}</m> Grades, das die gleiche Nullstelle hat, dann darf kein Ausdruck der Form <m>P(z) + \alpha z\, Q(z)</m> (<m>\alpha</m> ein Parameter) den Ausdruck <m>s</m> kleiner machen als <m>P(z)</m>. Ist also
+            <md>
+                <mrow>Q(z) = \delta_0 z^{n-1} + \delta_1 z^{n-2} + \cdots + \delta_{n-1},</mrow>
+            </md>
+            so muß für das Minimumpolynom
+            <md>
+                <mrow>d_0 \delta_0 + d_1 \delta_1 + \cdots + d_{n-1} \delta_{n-1} = 0</mrow>
+            </md>
+            <!-- page 402 (PDF 92) -->
+            sein. Dies folgt durch Differentiation nach <m>\alpha</m>. Wir wählen nun für <m>Q</m> alle Polynome der Form
+            <md>
+                <mrow>Q(z) = z^k (z - b) \qquad k = 0, 1, \cdots, n-2.</mrow>
+            </md>
+            Es folgen dann der Reihe nach die folgenden Gleichungen:
+            <!-- Original: (15) -->
+            <md>
+                <mrow xml:id="blumenthal-1916-eq-15" number="yes">d_{n-2} - b d_{n-1} = 0, \quad d_{n-3} - b d_{n-2} = 0, \quad \cdots, \quad d_0 - b d_1 = 0.</mrow>
+            </md>
+            Das Polynom <m>P(z)</m> hat demnach, wenn <m>d_0 = 1</m> gesetzt wird, die Form
+            <!-- Original: (15') -->
+            <md>
+                <mrow xml:id="blumenthal-1916-eq-15p">P(z) = z^n + \frac{z^{n-1}}{b} + \frac{z^{n-2}}{b^2} + \cdots + \frac{z}{b^{n-1}} - \Big( b^n + b^{n-2} + \cdots + \frac{1}{b^{n-2}} \Big), \tag{15'}</mrow>
+            </md>
+            wobei der letzte Koeffizient <m>d_n</m> sich aus dem Verschwinden bei <m>z = b</m> ergibt.
+        </p>
+        <p>
+            Es läßt sich unmittelbar schließen, daß das Minimumpolynom nur eine einzige Nullstelle zwischen <m>-r</m> und <m>+r</m> haben kann. Denn wäre <m>c</m> eine zweite solche Nullstelle, die von <m>b</m> verschieden ist, so müßten auch die <xref ref="blumenthal-1916-eq-15"/> entsprechenden Beziehungen <m>d_{n-2} - c d_{n-1} = 0, \cdots</m> bestehen. Eine Doppelwurzel bei <m>z = b</m> ist aber auch unmöglich, denn die Ableitung <m>P'(z)</m> hat für <m>z = b</m> lauter Glieder gleichen Vorzeichens.
+        </p>
+        <p>
+            Es bleibt noch die Wurzel <m>b</m> zu bestimmen. Es ist leicht zu sehen, daß sie eines der beiden Intervallenden <m>-r</m>, <m>+r</m> sein muß. Denn es ist
+            <md>
+                <mrow>s = \frac{1 + \frac{1}{b^2} + \frac{1}{b^4} + \cdots + \frac{1}{b^{2(n-1)}}}{\Big( b^n + b^{n-2} + \cdots + \frac{1}{b^{n-2}} \Big)^2} = \frac{1}{b^{2n} + b^{2(n-1)} + \cdots + b^2}</mrow>
+            </md>
+            und nimmt mit wachsendem <m>|b|</m> ab.
+        </p>
+        <p>
+            Also muß <m>|b| = r</m> sein. Die beiden Möglichkeiten <m>b = \pm r</m> liefern aber den gleichen Wert des Ausdrucks <m>s</m>.
+        </p>
+        <p>
+            Also:
+        </p>
+        <!-- Original: unheaded statement in italics, after "Also:" -->
+        <theorem xml:id="blumenthal-1916-minimumpolynom">
+            <statement>
+                <p>
+                    Ein Minimumpolynom, das zwischen <m>-r</m> und <m>+r</m> mindestens eine Nullstelle besitzt, ist
+                    <!-- Original: (16) -->
+                    <md>
+                        <mrow xml:id="blumenthal-1916-eq-16" number="yes">m_1(z) = z^n + \frac{z^{n-1}}{r} + \frac{z^{n-2}}{r^2} + \cdots + \frac{z}{r^{n-1}} - \Big( r^n + r^{n-2} + \cdots + \frac{1}{r^{n-2}} \Big)</mrow>
+                    </md>
+                    und hat nur die eine einfache Nullstelle <m>r</m> im Intervalle <m>(-r \leq z \leq +r)</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Es existiert noch ein einziges anderes Minimumpolynom, das durch Vertauschung von <m>r</m> mit <m>-r</m> erhalten wird. Das Minimum von <m>s</m> ist beidemal
+            <!-- Original: (16') -->
+            <md>
+                <mrow xml:id="blumenthal-1916-eq-16p">s = \frac{1}{r^{2n} + r^{2(n-1)} + \cdots + r^2}. \tag{16'}</mrow>
+            </md>
+        </p>
+        <p>
+            Ein Teil dieses Satzes, daß nämlich <m>m(z)</m> keine Wurzeln im Innern des Intervalles <m>(-r, +r)</m> besitzt, den wir hier durch Minimumsbetrach<!-- page 403 (PDF 93) -->tungen erschlossen haben, läßt sich auch elementar beweisen. Dividiert man nämlich <m>m(z)</m> durch <m>z - r</m>, so kommt
+            <!-- The left side is printed m_1(z), PDF 93. -->
+            <md>
+                <mrow>m_1(z) = z^{n-1} + \Big( r + \frac{1}{r} \Big) z^{n-2} + \Big( r^2 + 1 + \frac{1}{r^2} \Big) z^{n-3} + \cdots + \Big( r^{n-1} + r^{n-3} + \cdots + \frac{1}{r^{n-3}} + \frac{1}{r^{n-1}} \Big),</mrow>
+            </md>
+            und es ist zu zeigen, daß dieses Polynom keine Wurzeln <m>z</m> (<m>|z| \leq |r|</m>) besitzt. Wir können <m>r</m> positiv annehmen. Wir setzen zur Abkürzung
+            <md>
+                <mrow>u_k = \Big( r^k + \cdots + \frac{1}{r^k} \Big) z^{n-1-k},</mrow>
+            </md>
+            dann ist
+            <md>
+                <mrow>\frac{u_{k-1}}{u_k} = \frac{r^{k-1} + \cdots + \frac{1}{r^{k-1}}}{r^k + \cdots + \frac{1}{r^k}}\, z = \frac{r^{k-1} + \cdots + \frac{1}{r^{k-1}}}{r^{k-1} + \cdots + \frac{1}{r^{k-1}} + \frac{1}{r^{k+1}}}\, \frac{z}{r},</mrow>
+            </md>
+            und daher
+            <md>
+                <mrow>\left| \frac{u_{k-1}}{u_k} \right| \lt \frac{|z|}{r} \leq 1.</mrow>
+            </md>
+        </p>
+        <p>
+            Sei nun zuerst <m>n</m> gerade. Dann läßt sich schreiben
+            <md>
+                <mrow>m_1(z) = (u_0 + u_1) + (u_2 + u_3) + \cdots + (u_{n-2} + u_{n-1}).</mrow>
+            </md>
+            Die Klammern sind nach dem Bewiesenen für alle betrachteten Werte von <m>z</m> positiv, daher auch <m>m_1(z)</m>.
+        </p>
+        <p>
+            Sei zweitens <m>n</m> ungerade. Dann ist
+            <md>
+                <mrow>m_1(z) = (u_0) + (u_1 + u_2) + \cdots + (u_{n-2} + u_{n-1}),</mrow>
+            </md>
+            worin abermals für alle betrachteten Werte von <m>z</m> die sämtlichen Klammern positiv sind.
+        </p>
+        <!-- "Im Felde" is set spaced. -->
+        <p>
+            Im Felde, Juli 1915.
+        </p>
+    </section>
 </chapter>

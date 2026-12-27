@@ -1,0 +1,11 @@
+entry: bauer-1916
+decisions:
+  - pdf_page: 45
+    pdf_pages: [44, 45]
+    where: "§ 2, after the display f_i = f/d_i (paragraph bauer-1916-p-mengen)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: paragraph
+    note: "The page runs straight on from 'ausfallen.' to 'Aus dieser Regel', with no indent. The two paragraphs are now one. The xml:id bauer-1916-p-mengen moved to the joined paragraph, which opens on PDF 44 with 'Man bilde', so the xref '2)' in § 3 still has a target."
+summary: "The single finding was right: a paragraph break the print does not have in § 2 (PDF 45). The paragraphs are joined and the cross-reference target is kept. No other changes."

@@ -1,8 +1,160 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="bauer-1916" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Zur Theorie der algebraischen Zahlkörper</title>
+    <!-- Byline as printed: "Von Michael Bauer in Budapest." -->
     <author>Michael Bauer</author>
-    <p>
-        Not yet transcribed (printed pages 353-356).
-    </p>
+
+    <!-- page 353 (PDF 43) -->
+    <!-- Original: 1. -->
+    <section xml:id="bauer-1916-sec-1">
+        <title/>
+        <p>
+            Es seien <m>K_1</m>, <m>K_2</m> zwei algebraische Zahlkörper, welche durch je eine Wurzel der rationalen ganzzahligen irreduziblen Gleichungen
+            <md>
+                <mrow>f_1(x) = 0, \quad \text{bzw.} \quad f_2(x) = 0</mrow>
+            </md>
+            gegeben sind; die zugehörigen Galoisschen Körper sollen durch <m>G_1</m>, <m>G_2</m> bezeichnet werden. Die Menge der rationalen Primzahlen <m>p</m>, für welche die linke Seite der Kongruenz
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="bauer-1916-eq-1" number="yes">f(x) \equiv 0 \pmod{p}</mrow>
+            </md>
+            in lineare Faktoren zerfällt, soll die Menge <m>A</m>, die Menge der rationalen Primzahlen <m>p</m>, für welche die Kongruenz <xref ref="bauer-1916-eq-1"/> mindestens eine rationale ganze Wurzel besitzt, soll die Menge <m>B</m> genannt werden. Es ist bekannt, daß die Menge <m>A</m> <mdash/> mit einer endlichen Anzahl von Ausnahmen <mdash/> mit der Menge derjenigen rationalen Primzahlen <m>p</m> zusammenfällt, welche im Körper <m>K</m>, der durch eine Wurzel der irreduktiblen Gleichung
+            <md>
+                <mrow>f(x) = 0</mrow>
+            </md>
+            bestimmt wird, als ein Produkt verschiedener Primideale ersten Grades darstellbar sind; während die Menge <m>B</m> <mdash/> mit einer endlichen Anzahl von Ausnahmen <mdash/> mit der Menge der rationalen Primzahlen <m>p</m> identisch ist, welche in <m>K</m> mindestens einen Primidealfaktor ersten Grades besitzen.
+        </p>
+        <p>
+            In früheren Noten<!-- Original: footnote *), PDF 43 --><fn xml:id="bauer-1916-fn-1"><pubtitle>Archiv der Math. und Physik</pubtitle> Bd. 6, S. 212<ndash/>222, <articletitle>Über einen Satz von Kronecker usw.</articletitle></fn> habe ich den folgenden Satz bewiesen.
+        </p>
+        <!-- Original: I. (statement set upright in the original, unlike I*.) -->
+        <theorem xml:id="bauer-1916-satz-I">
+            <title>I</title>
+            <statement>
+                <p>
+                    Der Körper <m>G_1</m> enthält dann und nur dann den Körper <m>G_2</m>, wenn die Menge <m>A_1</m> <mdash/> mit einer endlichen Anzahl von Ausnahmen <mdash/> eine Teilmenge von <m>A_2</m> ist.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Der Beweis stützt sich einerseits auf Untersuchungen von Kronecker und Frobenius, welche von der Klassenanzahlformel
+            <!-- page 354 (PDF 44) -->
+            ausgehen<!-- Original: footnote *), PDF 44 --><fn xml:id="bauer-1916-fn-2"><articletitle>Über die Irreduktibilität von Gleichungen.</articletitle> <pubtitle>Berliner Monatsberichte</pubtitle> 1880, S. 148. <articletitle>Über Beziehungen zwischen den Primidealen usw.</articletitle> <pubtitle>Berliner Sitzungsberichte</pubtitle> 1896, S. 689.</fn>, andererseits auf die Dedekindsche<!-- Original: footnote **), PDF 44 --><fn xml:id="bauer-1916-fn-3"><articletitle>Zur Theorie der Ideale.</articletitle> <pubtitle>Gött. Nachr.</pubtitle> 1894, S. 272. Wir werden nur einen Teil der Regel anwenden, der sich auf solche Primzahlen bezieht, die in der Diskriminante nicht auftreten. Infolgedessen kommen hier die wichtigen Untersuchungen von Hilbert über Verzweigungskörper usw. nicht in Betracht.</fn> Regel, nach welcher eine rationale Primzahl <m>p</m> in einem Körper zerfällt, der Unterkörper eines Galoissche Bereiches ist. In den folgenden Untersuchungen werden wir mit denselben Hilfsmitteln den Satz beweisen.
+            <!-- "Galoissche Bereiches" as printed, PDF 44. -->
+        </p>
+        <!-- Original: I*. -->
+        <theorem xml:id="bauer-1916-satz-I-star">
+            <title>I*</title>
+            <statement>
+                <p>
+                    <!-- "Anzahl": the italic z is shaped much like an s; OCR read "Ansahl". PDF 44. -->
+                    Der Körper <m>K_1</m> enthält dann und nur dann den Körper <m>G_2</m>, wenn die Menge <m>B_1</m> <mdash/> mit einer endlichen Anzahl von Ausnahmen <mdash/> eine Teilmenge von <m>A_2</m> bildet.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Der Beweis wird zeigen, daß man <xref ref="bauer-1916-satz-I" text="custom">I.</xref> als eine Anwendung von <xref ref="bauer-1916-satz-I-star" text="custom">I*.</xref> bekommt.
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="bauer-1916-sec-2">
+        <title/>
+        <p>
+            Es soll die rationale Primzahl <m>p</m> die Diskriminante des Galoisschen Körpers <m>G</m> nicht teilen, infolgedessen ist
+            <md>
+                <mrow>p = \mathfrak{P}_1 \mathfrak{P}_2 \cdots \mathfrak{P}_e,</mrow>
+            </md>
+            wo <m>\mathfrak{P}_i</m> verschiedene Primideale <m>f^{\text{ten}}</m> Grades sind. Zu jedem Faktor <m>\mathfrak{P}_i</m> gehört eine Untergruppe <m>\mathfrak{H}_i</m> der Gruppe <m>\mathfrak{G}</m> des Körpers, deren Elemente <m>\mathfrak{P}_i</m> invariant lassen (Zerlegungsgruppe nach Hilbert). Die Gruppen <m>\mathfrak{H}_i</m> sind zyklische Gruppen, welche zueinander in bezug auf <m>\mathfrak{G}</m> konjugiert sind. Umgekehrt gehören zu jeder zyklischen Untergruppe <m>f^{\text{ter}}</m> Ordnung <m>\mathfrak{H}</m> von <m>\mathfrak{G}</m> unendlich viele rationale Primzahlen <m>p</m> (deren <q>Dichtigkeit</q> nach Frobenius <m>\neq 0</m> ist), welche einen Primfaktor <m>\mathfrak{P}</m> <m>f^{\text{ten}}</m> Grades besitzen, dessen Zerlegungsgruppe die Gruppe <m>\mathfrak{H}</m> bildet. Wenn der Körper <m>K</m> als Unterkörper von <m>G</m> zur Untergruppe <m>\mathfrak{K}</m> gehört, wenn ferner die Zerlegungsgruppe eines bestimmten (jedoch beliebigen) Faktors <m>\mathfrak{P}</m> durch <m>\mathfrak{H}</m> bezeichnet wird, so bekommt man nach der Dedekindschen Regel die Zerfällung von <m>p</m> im Körper <m>K</m> auf folgende Weise.
+        </p>
+        <p xml:id="bauer-1916-p-mengen">
+            Man bilde die symbolische Gruppenzerlegung:
+            <md>
+                <mrow>\mathfrak{G} = \mathfrak{H} R_1 \mathfrak{K} + \mathfrak{H} R_2 \mathfrak{K} + \cdots</mrow>
+            </md>
+            wo <m>R_1, R_2, \cdots</m> die inkongruenten Repräsentanten (mod. <m>\mathfrak{H}</m>, <m>\mathfrak{K}</m>) sind. Ist nun die Ordnung des größten Teilers von
+            <md>
+                <mrow>\mathfrak{H}, \ R_i \mathfrak{K} R_i^{-1}</mrow>
+            </md>
+            gleich <m>d_i</m>, dann ist im Körper <m>K</m>
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="bauer-1916-eq-2" number="yes">p = \Pi y_i</mrow>
+            </md>
+            <!-- page 355 (PDF 45) -->
+            wo <m>y_i</m> verschiedene Primideale sind, deren Ordnungen gleich
+            <md>
+                <mrow>f_i = \frac{f}{d_i}</mrow>
+            </md>
+            ausfallen. Aus dieser Regel ersieht man, daß im Körper <m>K</m> <mdash/> mit einer endlichen Anzahl von Ausnahmen <mdash/> 1) die Menge <m>A</m> aus denjenigen rationalen Primzahlen <m>p</m> besteht, welche in <m>G</m> einen Primzahlfaktor besitzen, dessen Zerlegungsgruppe <m>\mathfrak{H}</m> ein Teiler der sämtlichen Gruppen
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="bauer-1916-eq-3" number="yes">G \mathfrak{K} G^{-1}</mrow>
+            </md>
+            ist, wo <m>G</m> ein beliebiges Element von <m>\mathfrak{G}</m> bedeutet, 2) die Menge <m>B</m> wird aber aus denjenigen rationalen Primzahlen <m>p</m> bestehen, für welche die eben definierte Gruppe <m>\mathfrak{H}</m> als Teiler von mindestens einer der Gruppen <xref ref="bauer-1916-eq-3"/> auftritt. Es ist noch ferner ersichtlich, daß <mdash/> ohne jede Ausnahme <mdash/> eine Primzahl <m>p</m> dann und nur dann im Körper <m>K</m> als ein Produkt verschiedener Primideale darstellbar ist, wenn sie dieselbe Eigenschaft im zugehörigen Galoisschen Körper besitzt. Dies folgt daraus, daß einerseits der Galoissche Körper zur Untergruppe gehört, welche den größten Teiler sämtlicher Gruppen
+            <md>
+                <mrow>G \mathfrak{K} G^{-1}</mrow>
+            </md>
+            bildet und infolgedessen eine invariante Untergruppe ist, andererseits ist die Diskriminante von <m>G</m> nur durch die Primfaktoren der Diskriminante von <m>K</m> teilbar. Aus dieser Bemerkung geht aber hervor, daß der Satz <xref ref="bauer-1916-satz-I" text="custom">I.</xref> wirklich eine Anwendung von Satz <xref ref="bauer-1916-satz-I-star" text="custom">I*.</xref> bildet.
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="bauer-1916-sec-3">
+        <title/>
+        <p>
+            Nun sei <m>G</m> ein Galoisscher Körper, welcher <m>K_1</m>, <m>K_2</m>, <m>G_1</m>, <m>G_2</m> enthält. Die Körper <m>K_1</m>, <m>K_2</m> sollen zu den Untergruppen <m>\mathfrak{K}_1</m>, <m>\mathfrak{K}_2</m> gehören, <m>G_2</m> gehört zur invarianten Untergruppe <m>J</m>, welche der größte gemeinsame Teiler von den Gruppen
+            <md>
+                <mrow>G \mathfrak{K}_2 G^{-1}</mrow>
+            </md>
+            ist. Nach der Galoisschen Theorie suchen wir die notwendigen und hinreichenden Bedingungen dafür, daß die Gruppe <m>\mathfrak{K}_1</m> eine Untergruppe von <m>J</m> sein soll. Da <m>J</m> eine invariante Untergruppe ist, so muß sie nicht nur <m>\mathfrak{K}_1</m>, sondern sämtliche Untergruppen
+            <!-- Original: (4) -->
+            <md>
+                <mrow xml:id="bauer-1916-eq-4" number="yes">G \mathfrak{K}_1 G^{-1}</mrow>
+            </md>
+            enthalten. Wenn daher <m>\mathfrak{H}</m> eine zyklische Untergruppe ist, welche in irgendwelcher der Gruppen <xref ref="bauer-1916-eq-4"/> auftritt, so muß sie ein Teiler von <m>J</m> sein, was wir nach dem Punkte <xref ref="bauer-1916-p-mengen" text="custom">2)</xref> in folgender Weise aussprechen können, die Menge <m>B_1</m> muß <mdash/> mit einer endlichen Anzahl von Ausnahmen <mdash/> eine Teilmenge von <m>A_2</m> bilden.
+        </p>
+        <p>
+            Sei umgekehrt diese Bedingung erfüllt und es sei <m>p</m> eine Primzahl, welche einen Primidealfaktor <m>\mathfrak{P}</m> besitzt, dessen Zerlegungsgruppe <m>\mathfrak{H}</m> eine beliebig gegebene zyklische Untergruppe von <m>\mathfrak{K}_1</m> ist. Die Primzahl <m>p</m> gehört
+            <!-- page 356 (PDF 46) -->
+            zur Menge <m>B_1</m>, folglich zur Menge <m>A_2</m>, und so muß die Gruppe <m>\mathfrak{H}</m> in der Tat ein Teiler von <m>J</m> sein, die Gruppe <m>\mathfrak{K}_1</m> ist ein Teiler von <m>J</m>, q. e. d.
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="bauer-1916-sec-4">
+        <title/>
+        <p>
+            Eine Anwendung des Vorigen bildet z. B. der folgende Satz:
+        </p>
+        <!-- Original: unnumbered Satz, statement set upright. -->
+        <theorem xml:id="bauer-1916-satz-einheitswurzeln">
+            <statement>
+                <p>
+                    Es sei
+                    <md>
+                        <mrow>f(x) = c_0 x^m + \cdots + c_m = 0</mrow>
+                        <mrow>(c_i \text{ rat. ganz})</mrow>
+                    </md>
+                    eine Gleichung, die nicht notwendig irreduzibel ist. Es sei <m>K</m> der durch eine beliebige Wurzel der Gleichung bestimmte Körper. Der Körper <m>K</m> enthält dann und nur dann die <m>n^{\text{ten}}</m> primitiven Einheitswurzeln, wenn die Menge der rationalen Primzahlen <m>p</m>, für welche die Kongruenz
+                    <md>
+                        <mrow>f(x) \equiv 0 \pmod{p}</mrow>
+                    </md>
+                    mindestens eine rationale ganze Wurzel besitzt <mdash/> mit einer endlichen Anzahl von Ausnahmen <mdash/> die Gestalt <m>nt + 1</m> aufweist.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Für andere Anwendungen und Bemerkungen vergleiche die zitierten Noten; ich hebe nur hervor, daß der dort für zusammengesetzte Körper bewiesene Satz ohne jede Ausnahme gültig ist, weil eine Primzahl dann und nur dann Teiler von der Diskriminante des aus <m>K_1</m>, <m>K_2</m> gebildeten Körpers ist, wenn sie entweder in der Diskriminante von <m>K_1</m> oder von <m>K_2</m> als Teiler auftritt.<!-- Original: footnote *), PDF 46 --><fn xml:id="bauer-1916-fn-4">Diese bekannte Tatsache ergibt sich aus der allgemeinen Dedekindschen Reihe.<!-- "Reihe" as printed, PDF 46. --></fn> Der Satz ist der folgende.
+        </p>
+        <!-- Original: unnumbered Satz, statement set upright. -->
+        <theorem xml:id="bauer-1916-satz-zusammengesetzt">
+            <statement>
+                <!-- "Im" and "nur": the I of "Im" and the n of "nur" are broken in the print, PDF 46. -->
+                <p>
+                    Im zusammengesetzten Körper von <m>K_1</m> und <m>K_2</m> ist eine Primzahl dann und nur dann als ein Produkt von verschiedenen Primidealen ersten Grades darstellbar, wenn sie dieselbe Eigenschaft sowohl in bezug auf <m>K_1</m>, wie in bezug auf <m>K_2</m> besitzt.
+                </p>
+            </statement>
+        </theorem>
+    </section>
 </chapter>

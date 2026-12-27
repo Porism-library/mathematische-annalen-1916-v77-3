@@ -1,8 +1,1386 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="weyl-1916" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über die Gleichverteilung von Zahlen mod. Eins</title>
+    <!-- Byline as printed: "Von Hermann Weyl in Zürich." -->
     <author>Hermann Weyl</author>
-    <p>
-        Not yet transcribed (printed pages 313-352).
-    </p>
+
+    <!-- page 313 (PDF 3) -->
+    <!-- Original: § 1. -->
+    <section xml:id="weyl-1916-sec-1">
+        <title>Grundlagen. Der lineare Fall</title>
+        <!-- The footnote *) is printed on the article's title; PreTeXt allows no footnote in a title, so it hangs on the first words of the text. -->
+        <p>
+            Es seien<!-- Original: footnote *) on the title, PDF 3 --><fn xml:id="weyl-1916-fn-title">Den gleichen Gegenstand wie die vorliegende Arbeit behandelt eine in den <pubtitle>Göttinger Nachrichten</pubtitle> (Sitzung vom 13. Juni 1914) erschienene Note des Verfassers.</fn> auf der Geraden der reellen Zahlen unendlich viele Punkte
+            <md>
+                <mrow>\alpha_1, \alpha_2, \alpha_3, \cdots</mrow>
+            </md>
+            markiert; wir rollen die Gerade auf einen Kreis vom Umfange 1 auf und fragen, ob dabei die an den Stellen <m>\alpha_n</m> befindlichen Marken schließlich den Umfang des Kreises überall gleich dicht bedecken. Dies würde dann der Fall sein, wenn die Anzahl <m>n_{\mathfrak{a}}</m> derjenigen unter den <m>n</m> ersten Marken <m>\alpha_1, \alpha_2, \cdots, \alpha_n</m>, welche beim Aufrollen in den Teilbogen <m>\mathfrak{a}</m> der Kreisperipherie hineinfallen, asymptotisch durch <m>|\mathfrak{a}| \cdot n</m> gegeben ist:
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="weyl-1916-eq-1" number="yes">\lim_{n=\infty} \frac{n_{\mathfrak{a}}}{n} = |\mathfrak{a}|;</mrow>
+            </md>
+            unter <m>|\mathfrak{a}|</m> ist dabei die Länge des Bogens <m>\mathfrak{a}</m> verstanden. Dann und nur dann, falls diese Limesgleichung für jeden Teilbogen <m>\mathfrak{a}</m> erfüllt ist, sprechen wir von einer gleichmäßig dichten Verteilung der Marken über die Kreisperipherie. Das Aufrollen der Geraden auf den Kreis besagt, daß wir die reellen Zahlen mod. 1 betrachten, d. h. daß zwei Zahlen bereits dann als gleich gelten, wenn sie sich um eine ganze Zahl unterscheiden. Unter den Zahlen <m>x</m>, welche einer gegebenen <m>\alpha</m> mod. 1 kongruent sind, gibt es eine und nur eine, welche der Ungleichung <m>0 \leq x \lt 1</m> genügt; diese, die Reduzierte von <m>\alpha</m> mod. 1, möge mit <m>(\alpha)</m> bezeichnet werden.
+        </p>
+        <p>
+            Um zu einem Kriterium für die Gleichverteilung zu gelangen, nehmen wir an, daß die Zahlen <m>\alpha_n</m> mod. 1 dieses Gesetz erfüllen. Dann behaupte
+            <!-- page 314 (PDF 4) -->
+            ich, können wir daraus für jede beschränkte, Riemannisch integrierbare Funktion <m>f(x)</m>, die periodisch mit der Periode 1 ist, die Limesgleichung
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="weyl-1916-eq-2" number="yes">\lim_{n=\infty} \frac{1}{n} \sum_{h=1}^{n} f(\alpha_h) = \int_0^1 f(x)\, dx</mrow>
+            </md>
+            erschließen; d. h. der mittels der diskreten Zahlen <m>\alpha_n</m> gebildete Mittelwert der Funktion <m>f</m> stimmt mit dem kontinuierlichen Mittelwert <m>\int_0^1 f(x)\, dx</m> überein. In der Tat besagt unsere Voraussetzung, daß <xref ref="weyl-1916-eq-2"/> erfüllt ist für jede stückweis konstante Funktion von der Periode 1. Es liegt im Wesen einer im Intervall <m>0 \leq x \leq 1</m> gegebenen, beschränkten, Riemannisch integrierbaren Funktion <m>f(x)</m>, daß zu ihr zwei stückweis konstante Funktionen <m>f_1</m>, <m>f_2</m> existieren, welche sie zwischen sich enthalten (<m>f_1 \leq f \leq f_2</m>) und deren Integrale <m>\int_0^1 f_1\, dx</m>, <m>\int_0^1 f_2\, dx</m> sich beliebig wenig voneinander unterscheiden. Sei der Unterschied dieser Integrale <m>= \varepsilon</m>, so ist
+            <md>
+                <mrow>\lim_{n=\infty} \frac{1}{n} \sum_{h=1}^{n} f_1(\alpha_h) = \int_0^1 f_1\, dx \geq \int_0^1 f\, dx - \varepsilon.</mrow>
+            </md>
+            Für hinreichend großes <m>n</m> ist daher
+            <md>
+                <mrow>\frac{1}{n} \sum_{h=1}^{n} f_1(\alpha_h) \gt \int_0^1 f\, dx - 2\varepsilon</mrow>
+            </md>
+            also a fortiori
+            <md>
+                <mrow>\frac{1}{n} \sum_{h=1}^{n} f(\alpha_h) \gt \int_0^1 f\, dx - 2\varepsilon.</mrow>
+            </md>
+            Ebenso ergibt sich mit Benutzung von <m>f_2</m>, daß für hinreichend großes <m>n</m> die linke Seite
+            <md>
+                <mrow>\lt \int_0^1 f\, dx + 2\varepsilon</mrow>
+            </md>
+            ist, und damit ist unsere Behauptung erwiesen.
+        </p>
+        <p>
+            Die einfachste Funktion von der Periode 1 ist
+            <md>
+                <mrow>e^{2\pi i x} = e(x);</mrow>
+            </md>
+            sie ist die eigentliche <em>analytische Invariante der Zahlklassen</em> mod. 1. Der reellen Zahl <m>x</m> die komplexe <m>e(x)</m> zuordnen, besagt nichts anderes, als den Prozeß des Aufrollens der Zahlgerade auf den Kreis vom Umfange 1 analytisch ausführen. Für jede ganze Zahl <m>m</m> hat auch <m>e(mx)</m> die Periode 1,
+            <!-- page 315 (PDF 5) -->
+            und daher gilt unter unserer obigen Annahme insbesondere für jede ganze Zahl <m>m \neq 0</m>
+            <!-- The old not-equal sign (a plus sign with a heavy bar), read as \neq; see conventions. -->
+            <md>
+                <mrow>\lim_{n=\infty} \frac{1}{n} \sum_{h=1}^{n} e(m\alpha_h) = \int_0^1 e(mx)\, dx = 0.</mrow>
+            </md>
+            Die Theorie der Fourierschen Reihen lehrt, daß aus den speziellen Funktionen <m>e(mx)</m> sich jede periodische Funktion linear zusammensetzen läßt. Daraus kann die folgende Umkehrung unseres Ergebnisses hergeleitet werden:
+        </p>
+        <!-- Original: Satz 1. -->
+        <theorem xml:id="weyl-1916-satz-1">
+            <statement>
+                <!-- "ganse" as printed (for "ganze"), PDF 5. -->
+                <p>
+                    Gilt für jede ganse Zahl <m>m \neq 0</m> die Limesgleichung
+                    <md>
+                        <mrow>\sum_{h=1}^{n} e(m\alpha_h) = o(n),</mrow>
+                    </md>
+                    so genügen die Zahlen <m>\alpha_n</m> mod. 1 dem Gesetz der überall gleichmäßig dichten Verteilung.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            In der Tat, da die Gleichung <xref ref="weyl-1916-eq-2"/> für die Funktion <m>e(0x) = 1</m> selbstverständlich ist, folgt sie aus der in <xref ref="weyl-1916-satz-1" text="custom">Satz 1</xref> gemachten Annahme für jede abbrechende trigonometrische Reihe:
+            <md>
+                <mrow>f(x) = \frac{a_0}{2} + (a_1 \cos 2\pi x + b_1 \sin 2\pi x) + \cdots + (a_m \cos 2\pi m x + b_m \sin 2\pi m x).</mrow>
+            </md>
+            Ist <m>f(x)</m> eine beliebige stetige Funktion von der Periode 1, so kann man bekanntlich zu jeder positiven Zahl <m>\varepsilon</m> eine abbrechende trigonometrische Reihe <m>f_\varepsilon</m> finden, so daß <m>|f - f_\varepsilon| \lt \varepsilon</m> ist. <m>f_1 = f_\varepsilon - \varepsilon</m> und <m>f_2 = f_\varepsilon + \varepsilon</m> sind dann zwei abbrechende trigonometrische Reihen, welche <m>f</m> zwischen sich enthalten und deren Integrale
+            <md>
+                <mrow>\int_0^1 f_1\, dx, \quad \int_0^1 f_2\, dx</mrow>
+            </md>
+            sich um <m>2\varepsilon</m> voneinander unterscheiden. Wir schließen daraus wie oben, daß Gleichung <xref ref="weyl-1916-eq-2"/> für die Funktion <m>f</m> gültig ist. Bezeichnet endlich <m>f</m> eine stückweis konstante Funktion von der Periode 1, so kann man leicht (indem man etwa die Sprünge von <m>f</m> durch steile, geradlinige Böschungen ersetzt) zwei stetige Funktionen <m>f_1</m>, <m>f_2</m> finden, die <m>f</m> zwischen sich enthalten und deren Integrale beliebig wenig voneinander verschieden sind. Darum gilt <xref ref="weyl-1916-eq-2"/> dann auch für eine solche Funktion <m>f</m>. In dem damit bewiesenen <xref ref="weyl-1916-satz-1" text="custom">Satz 1</xref> besitzen wir ein analytisch gut brauchbares Kriterium für die Gleichverteilung von Zahlfolgen mod. 1.
+        </p>
+        <p>
+            Wir geben sogleich eine Anwendung, indem wir zeigen:
+        </p>
+        <!-- Original: Satz 2. -->
+        <theorem xml:id="weyl-1916-satz-2">
+            <statement>
+                <p>
+                    Ist <m>\xi</m> eine irrationale Zahl, so liegen die ganzzahligen Vielfachen von <m>\xi</m>:
+                    <md>
+                        <mrow>1\xi, 2\xi, 3\xi, \cdots</mrow>
+                    </md>
+                    mod. 1 überall gleich dicht.
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 316 (PDF 6) -->
+        <p>
+            Ist <m>m</m> eine ganze Zahl <m>\neq 0</m> und setzen wir <m>m\xi = \eta</m>, so haben wir nur festzustellen, daß
+            <md>
+                <mrow>\sum_{h=1}^{n} e(h\eta) = o(n)</mrow>
+            </md>
+            wird. Die linke Seite läßt sich aber als geometrische Reihe summieren, ihr absoluter Betrag ist
+            <md>
+                <mrow>= \left| \frac{e((n+1)\eta) - e(\eta)}{e(\eta) - 1} \right| \leq \frac{2}{|e(\eta) - 1|} = \frac{1}{|\sin \pi\eta|},</mrow>
+            </md>
+            ist also, da <m>\eta</m> keine ganze Zahl ist, nicht nur <m>= o(n)</m>, sondern bleibt sogar unterhalb einer endlichen Grenze.
+        </p>
+        <p>
+            Der <xref ref="weyl-1916-satz-2" text="custom">Satz 2</xref> ist von Bohl, Sierpiński und mir 1909<ndash/>1910 auf Grund der Tatsache bewiesen worden, daß sich die irrationale Zahl <m>\xi</m> durch einen Bruch, dessen Nenner <m>= o(n)</m> ist, mit einem Fehler <m>= o\left(\frac{1}{n}\right)</m> approximieren läßt.<!-- Original: footnote *), PDF 6 --><fn xml:id="weyl-1916-fn-bohl">P. Bohl, <pubtitle>Cr. J.</pubtitle> 135 (1909), S. 189<ndash/>283, insbesondere S. 222. W. Sierpiński, <pubtitle>Krakau, Ak. Anz., math.-naturw. Kl., A</pubtitle>, Jan. 1910, S. 9. H. Weyl, <pubtitle>Rend. Circ. Mat. Palermo</pubtitle> 30 (1910), S. 406.</fn> Ein weiterer elementarer, d. h. die Exponentialfunktion nicht benutzender Beweis rührt von Herrn H. Bohr her.<!-- Original: footnote **), PDF 6 --><fn xml:id="weyl-1916-fn-bohr">Vgl. H. Bohr und J. E. Littlewood, <pubtitle>The Riemann Zeta-function and the Theory of Prime Numbers</pubtitle> (<pubtitle>Cambridge Tracts in Mathematics and Mathematical Physics</pubtitle>; noch nicht erschienen).<!-- "Cambridge": the m is broken in the print and shows as "Ca.nbridge". --></fn> Er geht so vor: Man wähle eine große ganze Zahl <m>H</m> und verstehe unter <m>\varepsilon</m> die absolut kleinste Zahl, welche einer der Zahlen <m>1\xi, 2\xi, \cdots, H\xi</m> mod. 1 kongruent ist. Es sei etwa <m>J\xi \equiv \varepsilon</m>. Ferner seien <m>[1] = a_1 b_1</m> und <m>[2] = a_2 b_2</m> zwei Intervalle von gleicher Länge. Man kann die ganze positive Zahl <m>L</m> so bestimmen, daß <m>a_1 + L\varepsilon</m> mod. 1 zwischen <m>a_2 - \varepsilon</m> (exkl.) und <m>a_2</m> (inkl.) liegt. Das Intervall, welches von <m>a_1 + L\varepsilon</m> bis <m>b_1 + L\varepsilon</m> reicht, heiße <m>[2']</m>. Jedesmal, wenn <m>n\xi</m> mod. 1 im Intervall <m>[1]</m> liegt, liegt <m>(n + LJ)\xi</m> mod. 1 im Intervall <m>[2']</m>, und umgekehrt. Bezeichnet <m>n_1</m> also die Anzahl derjenigen unter den <m>n</m> ersten Zahlen
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="weyl-1916-eq-3" number="yes">1\xi, 2\xi, 3\xi, \cdots, n\xi,</mrow>
+            </md>
+            welche mod. 1 in <m>[1]</m> liegen, und haben die Zeichen <m>n_2</m>, <m>n_{2'}</m> die analoge Bedeutung für die Intervalle <m>[2]</m>, <m>[2']</m>, so bleibt <m>|n_1 - n_{2'}|</m> für alle <m>n</m> unterhalb einer endlichen Grenze <m>C</m>. Dasjenige Stück <m>\mathfrak{s}</m> von <m>[2']</m>, das über <m>[2]</m> hinausragt, hat eine Länge <m>\lt |\varepsilon|</m>. Liegen zwei Zahlen <m>h\xi</m> und <m>k\xi</m> (<m>h \lt k</m>) mod. 1 in <m>\mathfrak{s}</m>, so ist demnach <m>(k-h)\xi</m> mod. 1 kleiner als <m>\varepsilon</m> und daher <m>k - h \gt H</m>. Also liegen von den Zahlen <xref ref="weyl-1916-eq-3"/> höchstens <m>\left[\frac{n}{H}\right] + 1</m> in <m>\mathfrak{s}</m>. Die Anzahl derjenigen unter den Zahlen <xref ref="weyl-1916-eq-3"/>, die in <m>[2]</m> und <m>[2']</m> zugleich (d. h. in <m>[2']</m>, aber nicht in <m>\mathfrak{s}</m>) liegen, ist demnach
+            <!-- page 317 (PDF 7) -->
+            <md>
+                <mrow>\geq n_{2'} - \left[\frac{n}{H}\right] - 1.</mrow>
+            </md>
+            Infolgedessen ist a fortiori
+            <md>
+                <mrow>n_2 \geq n_{2'} - \left[\frac{n}{H}\right] - 1 \geq n_1 - \left[\frac{n}{H}\right] - 1 - C.</mrow>
+            </md>
+            Daraus ergibt sich
+            <md>
+                <mrow>\operatorname*{lim\,sup.}_{n=\infty} \frac{n_1 - n_2}{n} \leq \frac{1}{H},</mrow>
+            </md>
+            und da <m>H</m> beliebig groß genommen werden kann,
+            <md>
+                <mrow>\operatorname*{lim\,sup.}_{n=\infty} \frac{n_1 - n_2}{n} \leq 0.</mrow>
+            </md>
+            Da das Gleiche unter Vertauschung der Intervalle <m>[1]</m> und <m>[2]</m> gilt, muß
+            <md>
+                <mrow>\lim_{n=\infty} \frac{n_1 - n_2}{n} = 0</mrow>
+            </md>
+            sein, d. h. in die Intervalle <m>[1]</m> und <m>[2]</m> von gleicher Länge entfallen asymptotisch gleich viele der Zahlen <xref ref="weyl-1916-eq-3"/>. Teilt man jetzt das ganze Intervall <m>01</m> in eine endliche Anzahl gleicher Teile <m>\mathfrak{D}</m> von der Länge <m>\delta</m>, so entfallen auf jedes <m>\mathfrak{D}</m> asymptotisch gleich viele der reduzierten Zahlen <xref ref="weyl-1916-eq-3"/>; da aber jede Zahl in einem und nur einem <m>\mathfrak{D}</m> gelegen ist, muß die Anzahl der auf jedes <m>\mathfrak{D}</m> entfallenden asymptotisch <m>= \delta \cdot n</m> sein. Daraus folgt unsere Behauptung <xref ref="weyl-1916-eq-1"/> zunächst für jedes Intervall <m>\mathfrak{a}</m>, das aus einer endlichen Anzahl von Intervallen <m>\mathfrak{D}</m> zusammengesetzt ist, und dann auch, da <m>\delta</m> beliebig klein genommen werden kann, für jedes beliebige Intervall.
+        </p>
+        <p>
+            Zum Schluß bemerken wir noch, zu unserer allgemeinen Frage zurückkehrend, daß die Limesgleichung <xref ref="weyl-1916-eq-1"/>, wenn sie überhaupt bei einer gegebenen Zahlenfolge <m>\alpha_n</m> für jedes Intervall <m>\mathfrak{a}</m> zutrifft, auch gleichmäßig für alle Intervalle <m>\mathfrak{a}</m> (von einer Länge <m>\lt 1</m>) Gültigkeit hat. Denn teilen wir das Intervall <m>01</m> in eine endliche Anzahl von Teilen <m>\mathfrak{D}</m>, deren Länge <m>= \delta</m> ist, so gilt für alle <m>n</m> oberhalb einer gewissen Grenze und alle Intervalle <m>\mathfrak{D}</m>
+            <md>
+                <mrow>\delta(1 - \delta) n \leq n_{\mathfrak{D}} \leq \delta(1 + \delta) n.</mrow>
+            </md>
+            Faßt man nun bei einem beliebig gegebenen Intervall <m>\mathfrak{a}</m> einerseits diejenigen Intervalle <m>\mathfrak{D}</m> ins Auge, die im Innern von <m>\mathfrak{a}</m> gelegen sind (sie haben eine Gesamtlänge <m>\gt |\mathfrak{a}| - 2\delta</m>), andererseits diejenigen, die überhaupt Punkte mit <m>\mathfrak{a}</m> gemein haben (und deren Gesamtlänge <m>\lt |\mathfrak{a}| + 2\delta</m> ist), so bekommt man für Werte <m>n</m>, die oberhalb der erwähnten Grenze liegen:
+            <md>
+                <mrow>(|\mathfrak{a}| - 2\delta)(1 - \delta) n \leq n_{\mathfrak{a}} \leq (|\mathfrak{a}| + 2\delta)(1 + \delta) n,</mrow>
+                <mrow>\left| \frac{n_{\mathfrak{a}}}{n} - |\mathfrak{a}| \right| \leq 3\delta + 2\delta^2.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- page 318 (PDF 8) -->
+    <!-- Original: § 2. -->
+    <section xml:id="weyl-1916-sec-2">
+        <title>Übertragung auf mehrere Dimensionen. Anwendungen</title>
+        <p>
+            Dadurch daß man <m>p</m> Variablen <m>x_1, x_2, \cdots, x_p</m> bestimmte Werte
+            <md>
+                <mrow>x_1 = \alpha_1, x_2 = \alpha_2, \cdots, x_p = \alpha_p</mrow>
+            </md>
+            erteilt, erhält man einen Punkt <m>(\alpha)</m> im <m>p</m>-dimensionalen Raum; die <m>\alpha_i</m> sind seine Koordinaten. Zwei solche Punkte nennen wir kongruent (gemeint ist: mod. 1), wenn die entsprechenden Koordinaten der beiden Punkte einander mod. 1 kongruent sind. Unter denjenigen Punkten, welche dem gegebenen <m>(\alpha)</m> kongruent sind:
+            <md>
+                <mrow>x_1 \equiv \alpha_1, x_2 \equiv \alpha_2, \cdots, x_p \equiv \alpha_p \qquad \text{(mod. 1)},</mrow>
+            </md>
+            gibt es einen und nur einen, welcher dem Einheitswürfel <m>0 \leq x_1, x_2, \cdots, x_p \lt 1</m> angehört; ihn nennen wir den Reduzierten. Identifiziert man zwei Punkte, falls sie einander kongruent sind <mdash/> oder faßt man jedes System kongruenter Punkte als einen einzigen <q>Punkt</q> auf, so entsteht aus dem gewöhnlichen <m>p</m>-dimensionalen Raum eine geschlossene <m>p</m>-dimensionale Mannigfaltigkeit <m>\mathfrak{R}_p</m>. Ein Raumstück (d. i. eine abgeschlossene, im Endlichen gelegene Punktmenge mit bestimmtem Volumen <m>V</m> im Cantor-Jordanschen Sinne) des gewöhnlichen Raumes ist, falls es keine zwei zueinander kongruente Punkte enthält, auch im <m>\mathfrak{R}_p</m> ein (einfach bedecktes) Raumstück vom Volumen <m>V</m>. Eine lineare Transformation
+            <md>
+                <mrow>x_i = \sum_{k=1}^{p} a_{ik} x_k' + a_i \qquad (i = 1, 2, \cdots, p)</mrow>
+            </md>
+            läßt sich dann und nur dann als eine Transformation des <m>\mathfrak{R}_p</m> ansprechen, wenn sie ganzzahlig und unimodular ist {d. h. wenn die Koeffizienten <m>a_{ik}</m> ganze Zahlen<!-- Original: footnote *), PDF 8 --><fn xml:id="weyl-1916-fn-ai">Die <m>a_i</m> können beliebige Zahlen sein.</fn> von der Determinante <m>\pm 1</m> sind}.
+        </p>
+        <p>
+            Es sei im <m>\mathfrak{R}_p</m> eine unendliche Punktfolge
+            <md>
+                <mrow>\alpha(n)\colon \quad x_1 \equiv \alpha_1(n), x_2 \equiv \alpha_2(n), \cdots, x_p \equiv \alpha_p(n) \qquad \text{(mod. 1)}</mrow>
+                <mrow>\{n = 1, 2, 3, \cdots, \text{in inf.}\}</mrow>
+            </md>
+            gegeben. Wir fragen wie oben im Falle <m>p = 1</m>: wann liegt diese Folge im <m>\mathfrak{R}_p</m> überall gleichmäßig dicht, d. h. wann ist die Anzahl derjenigen unter den <m>n</m> ersten der Punkte <m>\alpha(n)</m>, welche in einem beliebig abgegrenzten Raumstück vom Volumen <m>V</m> liegen, asymptotisch durch <m>V \cdot n</m> gegeben? Darauf antwortet das folgende, genau wie oben zu beweisende Kriterium:
+        </p>
+        <!-- page 319 (PDF 9) -->
+        <!-- Original: Satz 3. -->
+        <theorem xml:id="weyl-1916-satz-3">
+            <statement>
+                <p>
+                    Die Punktfolge <m>\alpha(n)</m> erfüllt den <m>\mathfrak{R}_p</m> überall gleichmäßig dicht, wenn für jedes System ganzer, nicht sämtlich verschwindender Zahlen <m>m_1, m_2, \cdots, m_p</m> die Limesgleichung
+                    <md>
+                        <mrow>\sum_{h=1}^{n} e(m_1\alpha_1(h) + m_2\alpha_2(h) + \cdots + m_p\alpha_p(h)) = o(n)</mrow>
+                    </md>
+                    stattfindet.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Daraus ergibt sich sogleich folgende Verallgemeinerung von <xref ref="weyl-1916-satz-2" text="custom">Satz 2</xref>:
+        </p>
+        <!-- Original: Satz 4. The parenthesis "(d. h. keine Relation ... ganze Zahlen sind)" is set upright in the italic statement. -->
+        <theorem xml:id="weyl-1916-satz-4">
+            <statement>
+                <p>
+                    Sind <m>\xi_1, \xi_2, \cdots, \xi_p</m> irgend <m>p</m> Zahlen, zwischen denen keine ganzzahlige lineare Relation besteht (d. h. keine Relation
+                    <md>
+                        <mrow>l_1\xi_1 + l_2\xi_2 + \cdots + l_p\xi_p = l,</mrow>
+                    </md>
+                    in der die Koeffizienten <m>l_i</m> und <m>l</m>, ohne sämtlich zu verschwinden, ganze Zahlen sind), so liegt die Reihe der Punkte
+                    <md>
+                        <mrow>(n\xi_1, n\xi_2, \cdots, n\xi_p) \qquad \{n = 1, 2, 3, \cdots, \text{in inf.}\}</mrow>
+                    </md>
+                    mod. 1 überall gleich dicht.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Die Behauptung, daß diese Punktfolge überall dicht liegt, ist der Inhalt eines berühmten Approximationssatzes von Kronecker.<!-- Original: footnote *), PDF 9 --><fn xml:id="weyl-1916-fn-kronecker"><articletitle>Die Periodensysteme von Funktionen reeller Variablen</articletitle>, <pubtitle>Berichte d. K. Preuß. Ak. d. W. zu Berlin</pubtitle> 1884, S. 1071<ndash/>1080, und: <articletitle>Näherungsweise ganzzahlige Auflösung linearer Gleichungen</articletitle>, ebenda 1884, S. 1179<ndash/>1193, 1271<ndash/>1299. (<pubtitle>Werke</pubtitle> III 1, S. 32<ndash/>109.)</fn> Das vorliegende viel schärfere Theorem ist zuerst im Sommer 1913 von mir in einem Vortrag in der Göttinger Mathematischen Gesellschaft aufgestellt und auf ähnliche Weise wie hier bewiesen worden. Die im wesentlichen übereinstimmenden, von Sierpiński, Bohl und mir herrührenden Beweise des <xref ref="weyl-1916-satz-2" text="custom">Satzes 2</xref> lassen sich auf den mehrdimensionalen Fall nicht übertragen, wohl aber ist das mit dem elementaren Bohrschen Beweis möglich. Betreffs der überraschenden Anwendungen, welche Herr Bohr von dem Kroneckerschen und diesem schärferen Theorem auf die Theorie der Riemannschen <m>\zeta</m>-Funktion machte, verweisen wir den Leser auf die oben zitierte Schrift <q><pubtitle>The Riemann Zetafunction and the Theory of Prime Numbers</pubtitle></q> von H. Bohr und J. E. Littlewood. <mdash/> Wie sich die Aussage modifiziert, wenn zwischen den <m>\xi_i</m> eine oder mehrere ganzzahlige Relationen bestehen, soll im <xref ref="weyl-1916-sec-5" text="custom">§ 5</xref> diskutiert werden.
+        </p>
+        <p>
+            Wir können den in <xref ref="weyl-1916-satz-4" text="custom">Satz 4</xref> die diskrete Reihe der ganzen positiven Zahlen durchlaufenden Parameter <m>n</m> durch einen kontinuierlichen Parameter <m>t</m>, den wir als <em>Zeit</em> deuten, ersetzen. Dann kommt:
+        </p>
+        <!-- Original: Satz 5. -->
+        <theorem xml:id="weyl-1916-satz-5">
+            <statement>
+                <p>
+                    Bewegt sich im <m>\mathfrak{R}_p</m> ein Punkt mit konstanter Geschwindigkeit auf gerader Linie:
+                    <!-- Original: (4) -->
+                    <md>
+                        <mrow xml:id="weyl-1916-eq-4" number="yes">x_i \equiv \alpha_i + \gamma_i t \qquad (\alpha_i, \gamma_i \text{ Konstante}),</mrow>
+                    </md>
+                    <!-- page 320 (PDF 10) -->
+                    so beträgt seine relative Verweilzeit in einem beliebigen Raumstück so viel, als das Volumen des Raumstücks angibt. Vorausgesetzt ist dabei, daß zwischen den Richtungszahlen <m>\gamma_i</m> keine homogene ganzzahlige lineare Relation besteht.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Ist während der langen Beobachtungszeit von <m>t = 0</m> bis <m>t</m> die Gesamtlänge derjenigen Zeitintervalle, während welcher der bewegliche Punkt sich in dem Gebiet <m>G</m> vom Volumen <m>V</m> aufhält, <m>= t_G</m>, so versteht man unter der relativen Verweilzeit im Gebiete <m>G</m> den <m>\lim\limits_{t=\infty} \frac{t_G}{t}</m>. Das Volumen eines Gebietes <m>G</m> im <m>\mathfrak{R}_p</m> kann man als die apriorische Wahrscheinlichkeit dafür betrachten, daß ein willkürlich gewählter Punkt in dies Gebiet <m>G</m> hineinfällt, und unser Satz besagt also, daß für eine geradlinige, mit konstanter Geschwindigkeit durchmessene Bahn <em>die relative Verweilzeit gleich der apriorischen Wahrscheinlichkeit</em> ist. Die Beziehung zur statistischen Mechanik ist einleuchtend. <mdash/> Sind <m>m_1, m_2, \cdots, m_p</m> irgend <m>p</m> ganze Zahlen, die nicht alle verschwinden, und setzt man
+            <md>
+                <mrow>m_1\alpha_1 + m_2\alpha_2 + \cdots + m_p\alpha_p = \alpha, \quad m_1\gamma_1 + m_2\gamma_2 + \cdots + m_p\gamma_p = \gamma,</mrow>
+            </md>
+            so läßt unser auf einen kontinuierlich variierenden Parameter <m>t</m> übertragenes Prinzip (<xref ref="weyl-1916-satz-3" text="custom">Satz 3</xref>) erkennen, daß man zum Beweise des <xref ref="weyl-1916-satz-5" text="custom">Satzes 5</xref> allein der Gleichung
+            <md>
+                <mrow>\int_0^t e(\alpha + \gamma t)\, dt = o(t)</mrow>
+            </md>
+            bedarf. Diese aber ist evident, da das Integral auf der linken Seite sich zu
+            <!-- The first letter of the numerator has the narrow, hooked shape of Latin a; the second is alpha (PDF 10). -->
+            <md>
+                <mrow>\frac{e(a + \gamma t) - e(\alpha)}{\gamma} = O(1)</mrow>
+            </md>
+            berechnet.
+        </p>
+        <p>
+            Man kann <xref ref="weyl-1916-satz-5" text="custom">Satz 5</xref> in verschiedenen anderen Formulierungen aussprechen. Unter einem <em>geschlossenen Euklidischen Raume</em> versteht man jede geschlossene <m>p</m>-dimensionale Mannigfaltigkeit, welche die Eigenschaft hat, daß zu jedem Punkt derselben eine Umgebung gehört, in welcher die Euklidische Geometrie gültig ist.<!-- Original: footnote *), PDF 10 --><fn xml:id="weyl-1916-fn-clifford">Das Problem, die Axiome der Euklidischen wie Nicht-Euklidischen Geometrie so zu formulieren, daß sie nur über die Umgebung eines jeden Punktes (deren Ausdehnung unbestimmt bleibt) etwas aussagen, und dann zu untersuchen, welche im Sinne der Analysis situs verschiedenen Räume diesen Axiomen genügen, wird nach den Urhebern dieser Fragestellung das <q>Clifford-Kleinsche Problem der Raumformen</q> genannt. Vgl. namentlich Klein, <articletitle>Über Nicht-Euklidische Geometrie</articletitle>, <pubtitle>Math. Ann.</pubtitle> 37.</fn> <m>\mathfrak{R}_p</m> ist ein solcher geschlossener Euklidischer Raum. Ist <m>\Gamma_0</m> irgend eine aus endlich vielen, sagen wir <m>\nu</m>, ganzzahligen unimodularen linearen Transformationen des <m>\mathfrak{R}_p</m> bestehende Gruppe und faßt man jedes System von <m>\nu</m> nach der Gruppe <m>\Gamma_0</m> äquivalenten Punkten des <m>\mathfrak{R}_p</m> als einen einzigen Punkt auf, so entsteht aus <m>\mathfrak{R}_p</m> ein
+            <!-- page 321 (PDF 11) -->
+            geschlossener Euklidischer Raum <m>\mathfrak{R}_p^{\Gamma_0}</m>, über dem sich <m>\mathfrak{R}_p</m> als unbegrenzter und unverzweigter endlich-blättriger Überlagerungsraum ausbreitet, falls keine der zu <m>\Gamma_0</m> gehörigen Transformationen einen Fixpunkt in <m>\mathfrak{R}_p</m> besitzt. Es läßt sich streng beweisen (ich werde das im <xref ref="weyl-1916-sec-8" text="custom">Anhang</xref> ausführen), daß jeder geschlossene Euklidische Raum ein solcher <m>\mathfrak{R}_p^{\Gamma_0}</m> ist. Demgemäß können wir behaupten:
+        </p>
+        <!-- Original: Satz 6. -->
+        <theorem xml:id="weyl-1916-satz-6">
+            <statement>
+                <p>
+                    In einem geschlossenen Euklidischen Raum verlaufen alle geraden Linien, von leicht zu charakterisierenden Ausnahmegeraden abgesehen, so, daß jede von ihnen jedem Punkt des Raumes beliebig nahe kommt und auch in jedem gleich großen Gebiet desselben durchschnittlich gleich lange verweilt.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Läßt man im <m>\mathfrak{R}_p</m> zwei Punkte zusammenfallen, deren Koordinaten <em>bis aufs Vorzeichen</em> mod. 1 übereinstimmen, so daß dann ein einziger Punkt durch die Kongruenzen
+            <md>
+                <mrow>x_1 \equiv \pm\alpha_1, x_2 \equiv \pm\alpha_2, \cdots, x_p \equiv \pm\alpha_p \qquad \text{(mod. 1)}</mrow>
+            </md>
+            unter Zulassung aller <m>2^p</m> Vorzeichenkombinationen bestimmt wird, so hat jeder solche Punkt in dem Würfel von der Kantenlänge <m>\frac{1}{2}</m>:
+            <md>
+                <mrow>0 \leq x_1, x_2, \cdots, x_p \leq \frac{1}{2}</mrow>
+            </md>
+            einen und nur einen Vertreter. In diesem Würfel stellt sich dann die mit konstanter Geschwindigkeit durchlaufene Gerade <xref ref="weyl-1916-eq-4"/> als eine Zickzackbahn dar, die ein Massenpunkt im <m>p</m>-dimensionalen Raum beschreiben würde, der von den Wänden jenes Würfels nach dem gewöhnlichen Reflexionsgesetz zurückgeworfen wird (im Falle <m>p = 2</m> als die Bahn einer Billardkugel). Wenn zwischen den Geschwindigkeitskomponenten nach den Koordinatenachsen keine homogene ganzzahlige lineare Relation besteht, <em>verweilt also ein nach diesem Gesetz sich bewegender Punkt in jedem gleich großen Gebiet des Würfels im Durchschnitt gleich lange.</em> Daß er jeder Stelle im Würfel beliebig nahe kommt, haben auf Grund des Kroneckerschen Approximationssatzes die Herren D. König und A. Szücs bereits früher gezeigt.<!-- Original: footnote *), PDF 11 --><fn xml:id="weyl-1916-fn-koenig"><articletitle>Mouvement d'un point abandonné à l'intérieur d'un cube</articletitle>, <pubtitle>Rend. Circ. Mat. Palermo</pubtitle> 36 (1913).</fn> Es würde keine Schwierigkeiten machen, die möglichen Ausnahmefälle, von denen die Herren König und Szücs gleichfalls sprechen, vollständig durchzudiskutieren.
+        </p>
+        <p>
+            Den <m>\mathfrak{R}_2</m> kann man bekanntlich umkehrbar eindeutig und konform auf den <em>Torus</em> abbilden; die geraden Linien gehen über in die <em>Loxodromen</em> auf dem Torus, welche dessen Meridiane überall unter gleichem Winkel schneiden. Man kann dabei einen Torus von jeder Gestalt herausbekommen,
+            <!-- page 322 (PDF 12) -->
+            wenn man in unseren Betrachtungen den <m>\mathfrak{R}_2</m> ersetzt durch diejenige zweidimensionale Mannigfaltigkeit, in der zwei Punkte <m>(x', y')</m>, <m>(x'', y'')</m> dann und nur dann zusammenfallen, wenn
+            <md>
+                <mrow>x' \equiv x'' \text{ (mod. } a\text{)}, \quad y' \equiv y'' \text{ (mod. } b\text{)}</mrow>
+            </md>
+            ist; unter <m>a</m>, <m>b</m> sind dabei zwei fest vorgegebene reelle Zahlen verstanden. Jede dieser Mannigfaltigkeiten läßt sich aber durch eine vorgängige affine Transformation der Koordinaten <m>xy</m> in den <m>\mathfrak{R}_2</m> verwandeln. Der Torus entstehe durch Rotation eines Kreises vom Radius <m>r</m>, und <m>\varkappa</m> sei an jeder Stelle seiner Oberfläche der Wert der Gaußschen Krümmung. Dann können wir sagen: <em>Eine Loxodrome auf dem Torus verläuft</em> (abgesehen von leicht zu charakterisierenden Ausnahmen, die geschlossene Kurven sind) <em>so, daß sie ihn überall dicht bedeckt; die Dichtigkeit, mit der das geschieht, ist jedoch an verschiedenen Stellen nicht die gleiche, sondern proportional zu <m>1 - r^2\varkappa</m></em> (ist also größer an den der Rotationsachse zugekehrten Teilen des Torus als an den abgewandten).
+        </p>
+        <p>
+            Für <m>p = 2</m> kann man den <xref ref="weyl-1916-satz-5" text="custom">Satz 5</xref> offenbar auch so aussprechen: <em>Ist <m>\overrightarrow{\beta\delta}</m> eine Strecke</em><!-- Original: footnote *), PDF 12 --><fn xml:id="weyl-1916-fn-strecke">Eine Strecke <m>\overrightarrow{\beta\delta}</m> ist im <m>\mathfrak{R}_p</m> natürlich <em>nicht</em> eindeutig durch Anfangs- und Endpunkt <m>\beta</m> und <m>\delta</m> bestimmt.</fn> <em>im <m>\mathfrak{R}_2</m>, die der geradlinigen Bahn</em> <xref ref="weyl-1916-eq-4"/> <em>des beweglichen Punktes nicht parallel ist, so kommt es im Durchschnitt pro Zeiteinheit so oft vor, daß der bewegliche Punkt diese Strecke überschreitet, als der Inhalt des aus der Strecke <m>\overrightarrow{\beta\delta}</m> und dem Geschwindigkeitsvektor <m>(\gamma_1, \gamma_2)</m> gebildeten Parallelogramms angibt.</em> Vorausgesetzt ist dabei, daß das Verhältnis der Geschwindigkeitskomponenten <m>\gamma_1 : \gamma_2</m> irrational ist.
+        </p>
+        <p>
+            Diese Formulierung rührt von Herrn Bohl her und ist von ihm aus <xref ref="weyl-1916-satz-2" text="custom">Satz 2</xref> hergeleitet worden. Er benutzte sie dazu, um eine von Lagrange aufgeworfene Frage über die <em>Superposition von Schwingungen</em> zu erledigen. Ein aus der Superposition von <m>m</m> einfachen Schwingungen hervorgehender Schwingungsvorgang wird durch eine Formel
+            <!-- Original: (5) -->
+            <md>
+                <mrow xml:id="weyl-1916-eq-5" number="yes">z = \sum_{i=1}^{m} C_i e(\alpha_i + \gamma_i t)</mrow>
+            </md>
+            beschrieben, in der die <m>\alpha_i</m>, <m>\gamma_i</m> reelle, die <m>C_i</m> positive Konstante sind; geometrisch läßt er sich in der komplexen <m>z</m>-Ebene durch eine Epizykelkurve darstellen. Wir schreiben <m>z = r \cdot e(\sigma)</m>, indem wir unter <m>r (\geq 0)</m> den absoluten Betrag und unter <m>\sigma</m> das Azimut von <m>z</m> verstehen. Lagrange warf die Frage auf, ob das Azimut <m>\sigma</m> im Durchschnitt pro Zeiteinheit um einen konstanten Betrag wächst, d. h. ob der <m>\lim\limits_{t=\infty} \frac{\sigma}{t}</m> existiert. In einem besonderen Falle konnte Lagrange selber die Frage bereits beantworten; wenn
+            <!-- page 323 (PDF 13) -->
+            nämlich eines der <m>C_i</m>, etwa <m>C_m</m>, größer ist als die Summe aller andern, gilt <mdash/> sogar dann, wenn man die Argumente <m>\alpha_i + \gamma_i t</m> durch unabhängige Variable ersetzt <mdash/> stets
+            <md>
+                <mrow>|\sigma - (\alpha_m + \gamma_m t)| \lt \frac{1}{4}, \quad \lim_{t=\infty} \frac{\sigma}{t} = \gamma_m.</mrow>
+            </md>
+            Herr Bohl konnte im Falle <m>m = 3</m> auch den Nicht-Lagrangeschen Fall erledigen. Er zeigte: <em>Sind <m>\pi\mathsf{A}_i</m> die Winkel des aus den drei Seiten <m>C_i</m> gebildeten Dreiecks, so ist</em>
+            <!-- Original: (6) -->
+            <md>
+                <mrow xml:id="weyl-1916-eq-6" number="yes">\lim_{t=\infty} \frac{\sigma}{t} = \gamma_1\mathsf{A}_1 + \gamma_2\mathsf{A}_2 + \gamma_3\mathsf{A}_3.</mrow>
+            </md>
+            Vorausgesetzt ist, daß zwischen den <m>\gamma_i</m> keine ganzzahlige lineare homogene Relation besteht. Beim Beweise darf man <m>\alpha_3 = \gamma_3 = 0</m> annehmen.
+            <!-- Original: (7) -->
+            <md>
+                <mrow xml:id="weyl-1916-eq-7" number="yes">z = r e(\sigma) = C_1 e(x_1) + C_2 e(x_2) + C_3</mrow>
+            </md>
+            verschwindet als Funktion von <m>x_1</m>, <m>x_2</m> für die beiden Punkte
+            <md>
+                <mrow>\beta\colon \begin{matrix} x_1 \equiv \beta_1 = \dfrac{1 - \mathsf{A}_2}{2} \\[1ex] x_2 \equiv \beta_2 = \dfrac{1 + \mathsf{A}_1}{2} \end{matrix} \text{ (mod. 1)}; \qquad \delta\colon \begin{matrix} x_1 \equiv \delta_1 = \dfrac{1 + \mathsf{A}_2}{2} \\[1ex] x_2 \equiv \delta_2 = \dfrac{1 - \mathsf{A}_1}{2} \end{matrix} \text{ (mod. 1)}</mrow>
+            </md>
+            im <m>\mathfrak{R}_2</m>. Schneidet man den <m>\mathfrak{R}_2</m> in der Strecke
+            <md>
+                <mrow>\overrightarrow{\beta\delta}\colon \begin{matrix} x_1 \equiv \beta_1\tau + \delta_1(1 - \tau) \\ x_2 \equiv \beta_2\tau + \delta_2(1 - \tau) \end{matrix} \text{ (mod. 1)} \qquad \{0 \leq \tau \leq 1\}</mrow>
+            </md>
+            auf, so kann man durch eine sehr einfache geometrische Betrachtung zeigen, daß die durch <xref ref="weyl-1916-eq-7"/> definierte Funktion <m>\sigma = \sigma(x_1 x_2)</m>, die um die Punkte <m>\beta</m>, <m>\delta</m> herum verzweigt ist, in dem <em>aufgeschnittenen</em> <m>\mathfrak{R}_2</m> eine stetige eindeutige Funktion ist, die aber über den Schnitt <m>\overrightarrow{\beta\delta}</m> hinüber den Sprung 1 erleidet. Daraus ergibt sich ohne weiteres das Bohlsche Gesetz.
+        </p>
+        <p>
+            Da der <xref ref="weyl-1916-satz-5" text="custom">Satz 5</xref> für jedes <m>p</m> gültig ist, macht es keine Schwierigkeiten, die Lagrangesche Frage nicht nur für <m>m = 3</m>, sondern für jedes <m>m</m> vollständig zu beantworten (was Herrn Bohl noch nicht gelungen war). Ist <m>m = 4</m>, so zerfällt der Nicht-Lagrangesche Fall noch wieder in zwei Unterfälle. Ich spreche hier das Resultat für den einen dieser Unterfälle aus<!-- Original: footnote *), PDF 13 --><fn xml:id="weyl-1916-fn-enseignement">Vgl. hierzu einen von mir auf der Frühlingstagung 1914 der Schweizerischen Mathematischen Gesellschaft gehaltenen Vortrag <q><articletitle>Une application de la théorie des nombres à la mécanique statistique et à la théorie des perturbations</articletitle></q>, <pubtitle>Enseignement mathématique</pubtitle> Nº. 6, 16e Année (1914).<!-- "16e": the e is a superscript in the print. --></fn>:
+        </p>
+        <!-- Original: Satz 7. -->
+        <theorem xml:id="weyl-1916-satz-7">
+            <statement>
+                <p>
+                    Es seien vier positive Zahlen <m>C_1 \lt C_2 \lt C_3 \lt C_4</m> gegeben, für die <m>C_1 + C_4 \gt C_2 + C_3</m> und <m>C_4 \lt C_1 + C_2 + C_3</m> ist. Alsdann vermag ein ebenes Gelenkviereck mit den Seiten <m>C_i</m> in einem einzigen Zykel die sämtlichen
+                    <!-- page 324 (PDF 14) -->
+                    inkongruenten Zustände zu durchlaufen, deren ein ebenes Viereck mit den Seiten <m>C_i</m> überhaupt fähig ist. Bezeichnet <m>2\pi\xi_i</m> die Winkel, welche die Seiten <m>C_i</m> eines solchen Vierecks in seiner Ebene mit irgend einer fest in derselben angenommenen Geraden bilden, so kehren die Winkeldifferenzen <m>2\pi(\xi_i - \xi_k)</m> bei Durchlaufung eines solchen Zykels sämtlich zu ihren Ausgangswerten zurück. Man bilde das über einen Zykel erstreckte Integral
+                    <md>
+                        <mrow>\mathsf{A}_1 = \frac{1}{2} \int (\xi_2\, d\xi_3 - \xi_3\, d\xi_2) + (\xi_3\, d\xi_4 - \xi_4\, d\xi_3) + (\xi_4\, d\xi_2 - \xi_2\, d\xi_4)</mrow>
+                    </md>
+                    und analog <m>\mathsf{A}_2</m>, <m>\mathsf{A}_3</m>, <m>\mathsf{A}_4</m>. Diese Integrale sind unabhängig davon, in welcher Weise das ebene Gelenkviereck seine sämtlichen inkongruenten Zustände durchläuft und auch unabhängig davon, gegen welche feste Gerade die Winkel <m>2\pi\xi_i</m> gemessen werden. Ich nenne sie daher die Integralinvarianten des Gelenkvierecks. Ihre Summe ist <m>= 1</m>. Durch Superposition von vier einfachen Schwingungen mit den Amplituden <m>C_i</m> entsteht die Schwingung
+                    <md>
+                        <mrow>z = r e(\sigma) = \sum_{i=1}^{4} C_i e(\alpha_i + \gamma_i t);</mrow>
+                    </md>
+                    ihr Azimut <m>\sigma</m> wächst im Durchschnitt pro Zeiteinheit um <m>\sum\limits_{i=1}^{4} \gamma_i\mathsf{A}_i</m>, falls zwischen den <m>\gamma_i</m> keine ganzzahlige lineare homogene Relation besteht.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Die Integralinvarianten <m>\mathsf{A}_i</m> scheinen zu den Seiten <m>C_i</m> des Gelenkvierecks in analogen Beziehungen zu stehen, wie sie gemäß der ebenen Trigonometrie zwischen den Winkeln und Seiten eines Dreiecks statthaben.
+        </p>
+        <p>
+            Die Frage von Lagrange hat ein besonderes Interesse in der <em>Astronomie</em>. Dort bedeutet <m>r</m> die numerische Exzentrizität einer Planetenbahn, <m>\sigma</m> aber die Perihellänge (oder <m>r</m> den Sinus der Bahnneigung gegen die unveränderliche Ebene des Planetensystems und <m>\sigma</m> die Knotenlänge). Formeln von der Gestalt <xref ref="weyl-1916-eq-5"/> stellen also insbesondere das <em>säkulare Vorrücken von Perihel- und Knotenlänge</em> dar. Der Nicht-Lagrangesche Fall liegt in unserem Sonnensystem nur vor für <em>Venus</em> und <em>Erde</em>.
+        </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="weyl-1916-sec-3">
+        <title>Die Reihe <m>\sum e(\varphi(n))</m> für ein Polynom <m>\varphi</m></title>
+        <p>
+            Bisher haben wir angenommen, daß die Punkte im <m>\mathfrak{R}_p</m>, die wir betrachteten, in <em>linearer</em> Weise von einem, sei es kontinuierlichen, sei es die ganzen Zahlen durchlaufenden Parameter abhingen. Wir gehen jetzt zu dem allgemeineren Fall über, daß diese Abhängigkeit durch <em>Polynome höheren Grades</em> gegeben wird. Lassen wir den Parameter <m>t</m> (die Zeit)
+            <!-- page 325 (PDF 15) -->
+            <em>kontinuierlich</em> alle Werte durchlaufen, so können die entsprechenden Fragen sogleich erledigt werden auf Grund der Formel
+            <!-- Original: (8) -->
+            <md>
+                <mrow xml:id="weyl-1916-eq-8" number="yes">\int_0^t e(\varphi(t))\, dt = o(t),</mrow>
+            </md>
+            die gültig ist, wenn <m>\varphi(t)</m> irgend ein Polynom von <m>t</m> ist, das sich nicht auf eine bloße Konstante reduziert. Nachdem der lineare Fall besprochen ist, können wir den Grad von <m>\varphi(t)</m> größer als 1 annehmen. Wir bestimmen ein <m>t_0</m> so, daß für <m>t \geq t_0</m> die Ableitung <m>\varphi'(t)</m> beständig dasselbe Vorzeichen, etwa das positive hat, und machen in dem Integral
+            <md>
+                <mrow>2\pi i \cdot \int_{t_0}^{t} e(\varphi(t))\, dt \qquad (t \gt t_0)</mrow>
+            </md>
+            die Substitution <m>\varphi(t) = x</m>. Es geht dann über in
+            <md>
+                <mrow>2\pi i \int_{t=t_0}^{t} e(x) \frac{dx}{\varphi'(t)} = \int_{t_0}^{t} \frac{de(x)}{\varphi'(t)}.</mrow>
+            </md>
+            Partielle Integration liefert:
+            <md>
+                <mrow>\left[\frac{e(x)}{\varphi'(t)}\right]_{t_0}^{t} + \int_{t_0}^{t} \frac{\varphi''(t)}{(\varphi'(t))^2}\, e(\varphi(t))\, dt.</mrow>
+            </md>
+            Da <m>\int\limits_{t_0}^{\infty} \frac{|\varphi''|}{\varphi'^2}\, dt</m> konvergiert, ergibt sich daraus die Konvergenz von
+            <md>
+                <mrow>\int_0^\infty e(\varphi(t))\, dt.</mrow>
+            </md>
+            Gleichung <xref ref="weyl-1916-eq-8"/> ist also sogar in der schärferen Form
+            <md>
+                <mrow>\int_0^t e(\varphi(t))\, dt = O(1)</mrow>
+            </md>
+            bewiesen. Mit Hilfe unseres Prinzipes erschließen wir daraus:
+        </p>
+        <!-- Original: Satz 8. -->
+        <theorem xml:id="weyl-1916-satz-8">
+            <statement>
+                <p>
+                    Sind <m>\varphi_1(t), \varphi_2(t), \cdots, \varphi_p(t)</m> irgend <m>p</m> Polynome von solcher Art, daß keine mittels ganzzahliger, nicht sämtlich verschwindender Koeffizienten aus ihnen zu bildende lineare Kombination sich auf eine bloße Konstante reduziert, so verweilt ein nach dem Gesetz
+                    <md>
+                        <mrow>x_i \equiv \varphi_i(t) \qquad (i = 1, 2, \cdots, p)</mrow>
+                    </md>
+                    im <m>\mathfrak{R}_p</m> sich bewegender Punkt in jedem gleich großen Raumstück (bei unendlich ausgedehnter Beobachtungszeit) im Durchschnitt gleich lange.
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 326 (PDF 16) -->
+        <p>
+            Schwieriger wird die Untersuchung, wenn wir den kontinuierlichen Parameter <m>t</m> durch den diskreten <m>n</m> ersetzen, welcher der Reihe nach die natürlichen Zahlen durchläuft. Es kommt alles darauf an, zu zeigen:
+        </p>
+        <!-- Original: Satz 9.  The "Zusatz" in braces, set as a paragraph of its own after the statement, is kept inside the statement. -->
+        <theorem xml:id="weyl-1916-satz-9">
+            <statement>
+                <p>
+                    Ist in einem Polynom <m>q^{\text{ten}}</m> Grades <m>\varphi(z)</m>:
+                    <md>
+                        <mrow>\varphi(z) = \alpha_q z^q + \alpha_{q-1} z^{q-1} + \cdots + \alpha_0</mrow>
+                    </md>
+                    einer der Koeffizienten <m>\alpha_q, \alpha_{q-1}, \cdots, \alpha_1</m> irrational, so gilt die Limesgleichung
+                    <!-- Original: (9) -->
+                    <md>
+                        <mrow xml:id="weyl-1916-eq-9" number="yes">\sum_{h=0}^{n} e(\varphi(h)) = o(n).</mrow>
+                    </md>
+                </p>
+                <p>
+                    {Zusatz: Ist <m>\alpha_l</m> unter den irrationalen Koeffizienten derjenige, welcher den höchsten Index <m>l</m> trägt, so gilt <xref ref="weyl-1916-eq-9"/> bei festem <m>\alpha_l</m> gleichmäßig mit Bezug auf alle Werte der folgenden Koeffizienten <m>\alpha_{l-1}, \cdots, \alpha_1, \alpha_0</m>.}
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Für <m>\varphi(z) = \alpha z^q</m> ist dieser Satz zuerst von den Herren Hardy und Littlewood in Cambridge (1912) ausgesprochen worden.<!-- Original: footnote *), PDF 16 --><fn xml:id="weyl-1916-fn-hardy-vortrag">In ihrem Vortrag <q><articletitle>Some problems of Diophantine approximation</articletitle></q>; vgl. den Kongreßbericht.</fn> Für Polynome <m>\varphi(z)</m> vom 2. Grade haben die beiden Autoren einen auf der Anwendung des Cauchyschen Integralsatzes beruhenden Beweis seither in den <pubtitle>Acta Math.</pubtitle> publiziert<!-- Original: footnote **), PDF 16 --><fn xml:id="weyl-1916-fn-hardy-acta"><pubtitle>Acta Mathematica</pubtitle> 37, S. 193<ndash/>238, Theorem 2.14 auf S. 213. Diese Arbeit ist die Fortsetzung der auf S. 155 beginnenden Abhandlung <q><articletitle>Some problems of Diophantine Approximations</articletitle></q>, deren 3. Teil gegenwärtig noch aussteht.</fn>; wie ich einer freundlichen Mitteilung des Herrn Hardy entnehme, haben sie aber die Gültigkeit von <xref ref="weyl-1916-satz-9" text="custom">Satz 9</xref> genau in dem gleichen Umfange wie ich erkannt, und ihr Beweis, der von dem meinigen durchaus abweicht, wird binnen kurzem in den <pubtitle>Acta Math.</pubtitle> erscheinen.
+        </p>
+        <p>
+            Ich betrachte im gewöhnlichen <m>q</m>-dimensionalen Raum alle Gitterpunkte <m>\mathfrak{r} = (r_1, r_2, \cdots, r_q)</m>, d. h. alle Punkte mit ganzzahligen Koordinaten <m>r_i</m>, welche dem <q>oktaedrischen</q> Bereich
+            <md>
+                <mrow>|\mathfrak{r}| = |r_1| + |r_2| + \cdots + |r_q| \leq n</mrow>
+            </md>
+            angehören. Ihre Anzahl heiße <m>n_q</m>; sie ist
+            <md>
+                <mrow>= 2^q \binom{n}{q} + 2^{q-1} \binom{n}{q-1} \binom{q}{1} + 2^{q-2} \binom{n}{q-2} \binom{q}{2} + \cdots + 1.</mrow>
+            </md>
+            Doch kommt es auf den genauen Wert von <m>n_q</m> nicht an; wir brauchen nur die (zahlengeometrisch ja ohne weiteres evidente) für unendlich große <m>n</m> gültige asymptotische Formel
+            <md>
+                <mrow>n_q \sim \frac{(2n)^q}{q!}.</mrow>
+            </md>
+            Dem Beweis von <xref ref="weyl-1916-satz-9" text="custom">Satz 9</xref> müssen wir diesen Hilfssatz vorausschicken:
+        </p>
+        <!-- page 327 (PDF 17) -->
+        <!-- Original: the Hilfssatz, set in italics with no heading (PDF 17). -->
+        <lemma xml:id="weyl-1916-hilfssatz-1">
+            <statement>
+                <p>
+                    Es sei <m>\xi</m> eine irrationale Zahl. Unter den <m>n_q</m> Gitterpunkten
+                    <md>
+                        <mrow>\mathfrak{r} = (r_1, r_2, \cdots, r_q),</mrow>
+                    </md>
+                    welche dem oktaedrischen Bereich <m>|\mathfrak{r}| \leq n</m> angehören, fassen wir diejenigen ins Auge, für welche die Zahl
+                    <md>
+                        <mrow>r_1 r_2 \cdots r_q \xi \text{ mod. } 1</mrow>
+                    </md>
+                    in dem beliebig vorgegebenen Intervall <m>ab</m> von der Länge <m>c = b - a \lt 1</m> gelegen ist; ihre Anzahl, wird behauptet, beträgt asymptotisch <m>c \cdot n_q</m>.
+                </p>
+            </statement>
+        </lemma>
+        <p>
+            Gemäß dem in <xref ref="weyl-1916-satz-1" text="custom">Satz 1</xref> aufgestellten Prinzip hat man zum Beweise nur die Limesgleichung
+            <!-- Original: (10) -->
+            <md>
+                <mrow xml:id="weyl-1916-eq-10" number="yes">\lim_{n=\infty} \frac{1}{n_q} \sum_{|\mathfrak{r}| \leq n} e(r_1 r_2 \cdots r_q \xi) = 0</mrow>
+            </md>
+            herzuleiten. Trifft diese nämlich für jede irrationale Zahl <m>\xi</m> zu, so wird sie außer für <m>\xi</m> auch für jedes ganzzahlige Multiplum <m>m\xi</m> von <m>\xi (m \neq 0)</m> bestehen. Da für <m>q = 1</m> die behauptete Gleichung richtig ist, können wir den Beweis mittels des Schlusses von <m>q - 1</m> auf <m>q</m> erbringen. Ich führe in der Summe auf der linken Seite von <xref ref="weyl-1916-eq-10"/> zunächst die Summation nach <m>r_q</m>, dann nach den übrigen <m>r</m> aus. Bezeichnet <m>\mathfrak{r}'</m> den <q>projizierten</q> Gitterpunkt <m>(r_1, r_2, \cdots, r_{q-1})</m> im <m>(q-1)</m>-dimensionalen Koordinatenraum <m>(x_q = 0)</m>, so setze ich also
+            <md>
+                <mrow>\sum_{\mathfrak{r}} = \sum_{\mathfrak{r}'} \sum_{r_q}.</mrow>
+            </md>
+            Die äußere Summation nach <m>\mathfrak{r}'</m> erstreckt sich dabei über den oktaedrischen Bereich <m>|\mathfrak{r}'| \leq n</m> und für jedes solche <m>\mathfrak{r}'</m> die innere über alle der Bedingung
+            <md>
+                <mrow>|r_q| \leq n - |\mathfrak{r}'|</mrow>
+            </md>
+            genügenden ganzen Zahlen. Die innere Summation kann ich ausführen (geometrische Reihe); sie ergibt, wenn noch
+            <md>
+                <mrow>r_1 r_2 \cdots r_{q-1} = R</mrow>
+            </md>
+            gesetzt wird,
+            <md>
+                <mrow>\left| \sum_{r_q} e(r_q R\xi) \right| \leq \frac{1}{|\sin(\pi R\xi)|}.</mrow>
+            </md>
+            Da jene Summe aus höchstens <m>2n + 1</m> Gliedern besteht, gilt außerdem
+            <md>
+                <mrow>\left| \sum_{r_q} e(r_q R\xi) \right| \leq 2n + 1.</mrow>
+            </md>
+        </p>
+        <p>
+            Ich wähle eine positive Zahl <m>\varepsilon \left(\lt \frac{1}{2}\right)</m>. Wir wollten annehmen, daß unser Satz für <m>q - 1</m> bereits feststünde; dann wissen wir, daß die Anzahl derjenigen unter den <m>n_{q-1}</m> Gitterpunkten <m>\mathfrak{r}'</m>, für welche <m>R\xi</m> mod. 1 zwischen <m>-\varepsilon</m> und <m>+\varepsilon</m> liegt, asymptotisch <m>= 2\varepsilon \cdot n_{q-1}</m>, mithin für hinreichend großes <m>n</m> gewiß <m>\lt 3\varepsilon \cdot n_{q-1}</m> ist. Für diese <m>\mathfrak{r}'</m> wenden wir die zweite der
+            <!-- page 328 (PDF 18) -->
+            eben angegebenen Abschätzungen der inneren Summe an, für die übrigen liefert die erste:
+            <md>
+                <mrow>\left| \sum_{r_q} e(r_q R\xi) \right| \leq \frac{1}{\sin \pi\varepsilon}.</mrow>
+            </md>
+            Wir haben insgesamt
+            <md>
+                <mrow>\left| \sum_{\mathfrak{r}} e(r_1 r_2 \cdots r_q \xi) \right| = \left| \sum_{\mathfrak{r}} \right| \leq \sum_{\mathfrak{r}'} \left| \sum_{r_q} \right| \leq n_{q-1} \left\{ 3\varepsilon(2n+1) + \frac{1}{\sin \pi\varepsilon} \right\}.</mrow>
+            </md>
+            Da
+            <md>
+                <mrow>\lim_{n=\infty} \frac{n_{q-1}(2n+1)}{n_q} = q</mrow>
+            </md>
+            ist, wird infolgedessen für hinreichend hohe <m>n</m>:
+            <md>
+                <mrow>\frac{1}{n_q} \left| \sum_{\mathfrak{r}} e(r_1 r_2 \cdots r_q \xi) \right| \lt \varepsilon(3q + 1),</mrow>
+            </md>
+            und das war der Inhalt unserer Behauptung.
+        </p>
+        <p>
+            Beim Beweise von <xref ref="weyl-1916-satz-9" text="custom">Satz 9</xref> werden wir diese Folgerung unseres Hilfssatzes zu verwenden haben: Diejenigen Systeme ganzer Zahlen <m>r_1, r_2, \cdots, r_{q-1}</m>, für welche
+            <md>
+                <mrow>|\mathfrak{r}'| = |r_1| + |r_2| + \cdots + |r_{q-1}| \leq n</mrow>
+            </md>
+            ist und <m>R\xi = r_1 r_2 \cdots r_{q-1} \xi</m> mod. 1 zwischen <m>-\varepsilon</m> und <m>+\varepsilon</m> liegt, sind für hinreichend große <m>n</m> in einer Anzahl <m>\lt 3\varepsilon \cdot n_{q-1}</m> vorhanden.
+        </p>
+        <p>
+            Nachdem dies vorausgeschickt ist, können wir die Untersuchung der Summe
+            <md>
+                <mrow>\sigma_n = \sum_{h=0}^{n} e(\varphi(h))</mrow>
+            </md>
+            in Angriff nehmen. Wir setzen zunächst voraus, daß der höchste Koeffizient <m>\alpha_q</m> von <m>\varphi(z)</m> irrational ist.
+        </p>
+        <p>
+            1. Schritt. Die Konjugierte von <m>\sigma_n</m> ist
+            <md>
+                <mrow>\bar{\sigma}_n = \sum_{h=0}^{n} e(-\varphi(h));</mrow>
+            </md>
+            also
+            <md>
+                <mrow>|\sigma_n|^2 = \sigma_n \bar{\sigma}_n = \sum_{h=0}^{n} \sum_{k=0}^{n} e(\varphi(h)) \cdot e(-\varphi(k)) = \sum_{h,k} e(\varphi(h) - \varphi(k)).</mrow>
+            </md>
+            Ich setze <m>h = k + r</m>; dann wird
+            <md>
+                <mrow>\varphi(h) = \varphi(k + r) = \varphi(k) + r\varphi(r, k).</mrow>
+            </md>
+            <m>\varphi(r, k)</m> ist eine ganze rationale Funktion von <m>k</m> und <m>r</m>, die nur Glieder <m>(q-1)^{\text{ter}}</m> oder niederer Ordnung enthält; in ihrem Ausdruck kommt der
+            <!-- page 329 (PDF 19) -->
+            Koeffizient <m>\alpha_0</m> nicht mehr vor; die Entwicklung nach fallenden Potenzen von <m>k</m> beginnt mit dem Term <m>q\alpha_q k^{q-1}</m>. Wir haben also jetzt
+            <md>
+                <mrow>|\sigma_n|^2 = \sum_{r} \sum_{k} e(r\varphi(r, k)).</mrow>
+            </md>
+            Der Summationsbereich wird beschrieben durch:
+            <md>
+                <mrow>0 \leq k \leq n, \quad 0 \leq k + r \leq n.</mrow>
+            </md>
+            <m>r</m> durchläuft also das ganze Intervall von <m>-n</m> bis <m>+n</m>, und in der inneren Summe durchläuft <m>k</m> für jedes solche <m>r</m> die sämtlichen ganzen Zahlen des Intervalls von 0 bis <m>n - |r|</m> oder von <m>|r|</m> bis <m>n</m>, je nachdem <m>r \geq 0</m> oder <m>r \leq 0</m> ist.
+        </p>
+        <p>
+            2. Schritt. Verwenden wir das Zeichen <m>n_q</m> für <m>q = 1, 2, \cdots</m> in der gleichen Bedeutung wie im <xref ref="weyl-1916-hilfssatz-1" text="custom">Hilfssatz</xref>, so erhält man aus der letzten Gleichung mit Hilfe der Schwarzschen Ungleichung
+            <md>
+                <mrow>|\sigma_n|^4 \leq n_1 \sum_{r} \left| \sum_{k} e(r\varphi(r, k)) \right|^2.</mrow>
+            </md>
+            Nunmehr wiederhole ich das beim ersten Schritt befolgte Verfahren. Es ist
+            <md>
+                <mrow>\left| \sum_{k} e(r\varphi(r, k)) \right|^2 = \sum_{k,l} e(r\varphi(r, k) - r\varphi(r, l)).</mrow>
+            </md>
+            Wiederum schreibe ich
+            <md>
+                <mrow>k = l + s, \quad \varphi(r, k) = \varphi(r, l + s) = \varphi(r, l) + s\varphi(r, s, l).</mrow>
+            </md>
+            Die ganze rationale Funktion <m>\varphi(r, s, l)</m> von <m>r</m>, <m>s</m> und <m>l</m> enthält nur Glieder der Ordnung <m>\leq q - 2</m> und beginnt bei der Entwicklung nach absteigenden Potenzen von <m>l</m> mit dem Term <m>q(q-1)\alpha_q l^{q-2}</m>; die Koeffizienten <m>\alpha_0</m>, <m>\alpha_1</m> kommen nicht mehr vor. Im gegenwärtigen Stadium ist
+            <md>
+                <mrow>|\sigma_n|^4 \leq n_1 \sum_{r,s} \sum_{l} e(rs\varphi(r, s, l)).</mrow>
+            </md>
+            <m>(r, s)</m> durchläuft hier das zweidimensionale <q>Oktaeder</q> <m>|r| + |s| \leq n</m> und <m>l</m> dasjenige Intervall, welches aus dem oben geschilderten Summationsintervall von <m>k</m> entsteht, wenn man hinten oder vorn <m>|s|</m> Zahlen abstreicht, je nachdem <m>s \geq 0</m> oder <m>s \leq 0</m> ist.
+        </p>
+        <p>
+            Der 3. Schritt beginnt mit abermaliger Anwendung der Schwarzschen Ungleichung, welche liefert:
+            <md>
+                <mrow>|\sigma_n|^8 \leq n_1^2 n_2 \sum_{r,s} \left| \sum_{l} e(rs\varphi(r, s, l)) \right|^2,</mrow>
+            </md>
+            und geht dann in der gleichen Weise weiter wie oben.
+        </p>
+        <p>
+            Wir müssen diesen Prozeß fortsetzen bis zur Ausführung des <m>(q-1)^{\text{ten}}</m> Schrittes. Dazu müssen wir die Summationsbuchstaben <m>h, k, l, \cdots; r, s, \cdots</m> durch Indizes unterscheiden, etwa so:
+            <!-- page 330 (PDF 20) -->
+            <md>
+                <mrow>h_1 = r_1 + h_2;\quad \varphi(h_1) \amp = \varphi(h_2) + r_1\varphi(r_1, h_2),</mrow>
+                <mrow>h_2 = r_2 + h_3;\quad \varphi(r_1, h_2) \amp = \varphi(r_1, h_3) + r_2\varphi(r_1, r_2, h_3),</mrow>
+                <mrow>\cdots\cdots\cdots\cdots \amp \cdots\cdots\cdots\cdots</mrow>
+                <mrow>h_{q-1} = r_{q-1} + h;\quad \varphi(r_1, \cdots, r_{q-2}, h_{q-1}) \amp = \varphi(r_1, \cdots, r_{q-2}, h) + r_{q-1}\varphi(r_1, r_2, \cdots, r_{q-1}, h).</mrow>
+            </md>
+            Es wird das letzte, von den <m>q</m> Argumenten <m>r_1, r_2, \cdots, r_{q-1}, h</m> abhängige <m>\varphi</m> nur Glieder der 0. und 1. Ordnung enthalten, und der Koeffizient, mit welchem <m>h</m> multipliziert ist, lautet <m>q!\,\alpha_q</m>:
+            <md>
+                <mrow>\varphi(r_1, r_2, \cdots, r_{q-1}, h) = q!\,\alpha_q h + (\beta_0 + \beta_1 r_1 + \beta_2 r_2 + \cdots + \beta_{q-1} r_{q-1}).</mrow>
+            </md>
+            Die konstanten Koeffizienten <m>\beta</m> berechnen sich aus den beiden ersten Koeffizienten <m>\alpha_q</m>, <m>\alpha_{q-1}</m> von <m>\varphi(z)</m> in einer Weise, die uns hier nicht weiter zu interessieren braucht. Führe ich folgende Abkürzungen ein:
+            <!-- The exponents of n_1, n_2 are printed small, as 2 with q-3 (q-4) raised; read as 2^{q-3}, 2^{q-4}, in agreement with the exponent sum below (PDF 20). -->
+            <md>
+                <mrow>R = r_1 r_2 \cdots r_{q-1}, \quad \varrho = R(\beta_0 + \beta_1 r_1 + \beta_2 r_2 + \cdots + \beta_{q-1} r_{q-1}), \quad \xi = q!\,\alpha_q,</mrow>
+                <mrow>Q = 2^{q-1}, \quad N = (n_1)^{2^{q-3}} (n_2)^{2^{q-4}} \cdots n_{q-3}^2 n_{q-2},</mrow>
+            </md>
+            (für <m>q = 2</m> ist <m>N = 1</m> zu setzen), so kommt schließlich die Ungleichung
+            <!-- Original: (11) -->
+            <md>
+                <mrow xml:id="weyl-1916-eq-11" number="yes">|\sigma_n|^Q \leq N \sum_{\mathfrak{r}'} \left\{ e(\varrho) \sum_{h} e(R\xi h) \right\}</mrow>
+            </md>
+            zustande, in welcher <m>\mathfrak{r}' = (r_1, r_2, \cdots, r_{q-1})</m> das Oktaeder <m>|\mathfrak{r}'| \leq n</m> durchläuft, <m>h</m> aber ein von <m>\mathfrak{r}'</m> abhängiges zusammenhängendes Intervall von <m>n + 1 - |\mathfrak{r}'|</m> ganzen Zahlen; dasselbe entsteht dadurch aus <m>0n</m>, daß man der Reihe nach (<m>i = 1, 2, \cdots, q-1</m>) jedesmal <m>|r_i|</m> Zahlen hinten oder vorn abstreicht, je nachdem <m>r_i \geq 0</m> oder <m>\leq 0</m> ist. Ersetzt man in dem Ausdruck für <m>N</m> jedes <m>n_i</m> durch <m>n^i</m>, so geht <m>N</m> in eine Potenz von <m>n</m> über, deren Exponent
+            <md>
+                <mrow>1 \cdot 2^{q-3} + 2 \cdot 2^{q-4} + 3 \cdot 2^{q-5} + \cdots + (q-2) \cdot 2^0 = Q - q</mrow>
+            </md>
+            ist. Daher gilt für <m>N</m> selber eine asymptotische Formel
+            <md>
+                <mrow>N \sim \varkappa \cdot n^{Q-q},</mrow>
+            </md>
+            in der <m>\varkappa</m> eine nur von <m>q</m> abhängige Konstante ist.
+        </p>
+        <p>
+            In <xref ref="weyl-1916-eq-11"/> können wir die innere Summe nach <m>h</m>, da sie eine geometrische Reihe ist, auswerten. Wir bekommen für alle <m>\mathfrak{r}'</m>, für die <m>R\xi</m> mod. 1 nicht zwischen <m>-\varepsilon</m> und <m>+\varepsilon</m> liegt,
+            <md>
+                <mrow>\left| \sum_{h} \right| \leq \frac{1}{\sin \pi\varepsilon};</mrow>
+            </md>
+            für die übrigen <m>\mathfrak{r}'</m>, deren Anzahl bei hinreichend großem <m>n</m> kleiner ist als <m>3\varepsilon \cdot n_{q-1}</m>, benutzen wir wieder die rohe Abschätzung
+            <md>
+                <mrow>\left| \sum_{h} \right| \leq n + 1.</mrow>
+            </md>
+            <!-- page 331 (PDF 21) -->
+            Dann folgt aus unserer Formel <xref ref="weyl-1916-eq-11"/> die Ungleichung
+            <md>
+                <mrow>|\sigma_n|^Q \leq N \cdot n_{q-1} \left\{ 3\varepsilon(n+1) + \frac{1}{\sin \pi\varepsilon} \right\}.</mrow>
+            </md>
+            Sobald <m>n</m> hinreichend groß ist, wird daher
+            <md>
+                <mrow>\left| \frac{\sigma_n}{n} \right|^Q \leq 3\varepsilon \left( \frac{\varkappa \cdot 2^{q-1}}{(q-1)!} + 1 \right),</mrow>
+            </md>
+            und unser Beweis ist beendet.
+        </p>
+        <p>
+            Wenn der höchste Koeffizient nicht irrational ist, sondern etwa <m>\alpha_q, \alpha_{q-1}, \cdots, \alpha_{l+1}</m> rational sind, aber <m>\alpha_l</m> irrational, so sei <m>G</m> der Generalnenner der Brüche <m>\alpha_q, \alpha_{q-1}, \cdots, \alpha_{l+1}</m>. Wir trennen dann die <m>\sum\limits_{n}</m> in <m>G</m> Teile je nach dem Rest, welchen <m>n</m> mod. <m>G</m> läßt. Wir ersetzen also <m>n</m> durch <m>Gn + r</m> und haben
+            <md>
+                <mrow>\sum_{h=0}^{Gn-1} e(\varphi(h)) = \sum_{r=0}^{G-1} \sum_{h=0}^{n} e(\varphi(Gh + r)).</mrow>
+            </md>
+            Es ist aber <m>\varphi(Gz + r)</m> für jedes <m>r = 0, 1, \cdots, G - 1</m> einem Polynom <m>\psi_r(z)</m> vom <m>l^{\text{ten}}</m> Grade mod. 1 kongruent,<!-- Original: footnote *), PDF 21 --><fn xml:id="weyl-1916-fn-polynome-kongruent">Zwei Polynome heißen kongruent mod. 1, wenn ihre Differenz ein Polynom mit lauter ganzzahligen Koeffizienten ist.</fn> dessen höchster Koeffizient <m>\alpha_l G^l</m> irrational ist. Infolgedessen ist jede einzelne der <m>G</m> Summen, in die wir unsere ursprüngliche zerlegt haben, <m>= o(n)</m>.
+        </p>
+        <p>
+            Neben <m>\sigma_n</m> kann man Reihen wie
+            <md>
+                <mrow>\sum n\, e(\varphi(n)), \quad \sum \frac{1}{n}\, e(\varphi(n))</mrow>
+            </md>
+            oder allgemein
+            <md>
+                <mrow>\sum_{n} a_n e(\varphi(n))</mrow>
+            </md>
+            betrachten, in denen <m>a_1, a_2, a_3, \cdots</m> positive Zahlen sind, deren Summe divergiert.
+        </p>
+        <!-- Original: Satz 10. -->
+        <theorem xml:id="weyl-1916-satz-10">
+            <statement>
+                <p>
+                    Die Limesgleichung
+                    <md>
+                        <mrow>\sum_{h=0}^{n} a_h e(\varphi(h)) = o\left( \sum_{h=0}^{n} a_h \right)</mrow>
+                    </md>
+                    gilt für jede divergente Reihe <m>a_0 + a_1 + a_2 + \cdots</m>, deren positive Glieder monoton abnehmen. Nehmen die Glieder monoton zu, so gilt die gleiche Behauptung jedenfalls immer dann, wenn
+                    <md>
+                        <mrow>n a_n = O\left( \sum_{h=0}^{n} a_h \right)</mrow>
+                    </md>
+                    ist; also beispielsweise stets, wenn <m>a_n</m> wie eine Potenz von <m>n</m> wächst.
+                </p>
+            </statement>
+        </theorem>
+        <!-- The italic of the statement ends after "ist;"; "also beispielsweise ... wächst." is upright in the print. -->
+        <!-- page 332 (PDF 22) -->
+        <p>
+            Dies ergibt sich in bekannter Weise durch Anwendung der partiellen Summation. Es ist
+            <md>
+                <mrow>\sum_{h=0}^{n} a_h e(\varphi(h)) = a_n \sigma_n + \sum_{h=0}^{n-1} \sigma_h (a_h - a_{h+1}).</mrow>
+            </md>
+            Ist <m>\varepsilon</m> eine vorgegebene positive Zahl, so gilt von einem bestimmten <m>h</m> ab <m>|\sigma_h| \lt \varepsilon \cdot h</m>, und darum ist
+            <md>
+                <mrow>\left| \sum_{h=0}^{n} a_h e(\varphi(h)) \right| \leq C_\varepsilon + \varepsilon n a_n + \varepsilon \sum_{h=0}^{n-1} h |a_h - a_{h+1}|,</mrow>
+            </md>
+            wo <m>C_\varepsilon</m> eine wohl von <m>\varepsilon</m>, aber nicht von <m>n</m> abhängige Konstante bedeutet. Nehmen die <m>a_n</m> monoton ab, so ist die Summe rechts
+            <md>
+                <mrow>= \sum_{h=0}^{n-1} h(a_h - a_{h+1}) = \sum_{h=1}^{n} a_h - n a_n,</mrow>
+            </md>
+            und wir finden
+            <md>
+                <mrow>\left| \sum_{h=0}^{n} a_h e(\varphi(h)) \right| \leq C_\varepsilon + \varepsilon \sum_{h=0}^{n} a_h.</mrow>
+            </md>
+            Damit ist dieser Fall erledigt. Nehmen hingegen die <m>a_n</m> monoton zu, so ist die Summe rechts
+            <md>
+                <mrow>= \sum_{h=0}^{n-1} h(a_{h+1} - a_h) = n a_n - \sum_{h=1}^{n} a_h \lt n a_n,</mrow>
+            </md>
+            und wir bekommen
+            <md>
+                <mrow>\left| \sum_{h=0}^{n} a_h e(\varphi(h)) \right| \leq C_\varepsilon + 2\varepsilon n a_n.</mrow>
+            </md>
+        </p>
+        <p>
+            Ich hebe insbesondere die Gleichung
+            <md>
+                <mrow>\sum_{h=1}^{n} \frac{e(\varphi(h))}{h} = o(\lg n)</mrow>
+            </md>
+            hervor.<!-- Original: footnote *), PDF 22-23; it runs onto the foot of page 333.  Its two displays are written inline (displaystyle), since a footnote holds no display. --><fn xml:id="weyl-1916-fn-zeta">Das ursprüngliche Ziel der Hardy-Littlewoodschen Untersuchung war die Gewinnung der Limesgleichung <m>\displaystyle \zeta(1 + ti) = o(\lg t)</m> für die Riemannsche <m>\zeta</m>-Funktion, d. i. <m>\displaystyle (\ast) \quad \sum_{n=1}^{t} \frac{e^{ti \lg n}}{n} = o(\lg t).</m> Dies kann man gleichfalls mittels der hier auf <m>\sum e(\varphi(n))</m> angewendeten Methode be<!-- page 333 (PDF 23), the footnote continues -->weisen; es liegt dieser Satz sogar, wie mir scheinen will, weniger tief als der <xref ref="weyl-1916-satz-9" text="custom">Satz 9</xref>, da man zur Herleitung von <m>(\ast)</m> sich nicht auf das <q>Prinzip</q> (<xref ref="weyl-1916-satz-1" text="custom">Satz 1</xref>) zu stützen braucht. Ich werde meinen Beweis später (vielleicht im Anschluß an die Arbeit der Herren Hardy und Littlewood über diesen Gegenstand) veröffentlichen.</fn>
+        </p>
+        <!-- page 333 (PDF 23) -->
+        <p>
+            Auch Fälle, in denen die Reihe <m>a_0 + a_1 + a_2 + \cdots</m> konvergiert, sind von Wichtigkeit. Betrachten wir z. B. die einfachste <m>\vartheta</m>-Funktion:
+            <md>
+                <mrow>\vartheta(v; z) = \sum_{n=-\infty}^{+\infty} z^{n^2} e^{2\pi i n v} \qquad (|z| \lt 1)</mrow>
+            </md>
+            für reelle Argumentwerte <m>v</m> (<m>z</m> ist der gewöhnlich mit <m>q</m> bezeichnete Modul). Schreiben wir, indem wir <m>|z| = r</m> setzen, <m>z = re^{2\pi i\alpha}</m> und behalten von der Summe zunächst nur den Teil bei, der von <m>n = 0</m> bis <m>+\infty</m> läuft, so geht die <m>\vartheta</m>-Reihe über in
+            <md>
+                <mrow>\sum_{n=0}^{\infty} r^{n^2} e(\varphi(n)) \qquad \{\varphi(n) = \alpha n^2 + vn\}.</mrow>
+            </md>
+            Wir wollen das Verhalten der <m>\vartheta</m>-Funktion untersuchen, wenn der Modul <m>z</m> längs eines Radius gegen einen auf dem Einheitskreis gelegenen Punkt konvergiert, d. h. wir wollen <m>r</m> (unter Festhaltung von <m>\alpha</m> und <m>v</m>) von kleineren Werten her zu 1 konvergieren lassen. Unsere Reihe können wir schreiben
+            <md>
+                <mrow>\sum_{n=0}^{\infty} c_n r^n,</mrow>
+            </md>
+            indem wir <m>c_n = 0</m> setzen, falls <m>n</m> keine Quadratzahl ist, wenn aber <m>n</m> eine Quadratzahl <m>= m^2</m> ist, <m>c_n = e(\varphi(m))</m>. Hier liefert die partielle Summation
+            <md>
+                <mrow>\sum_{n=0}^{\infty} c_n r^n = \sum_{n=0}^{\infty} C_n (r^n - r^{n+1}) = (1 - r) \cdot \sum_{n=0}^{\infty} C_n r^n,</mrow>
+                <mrow>C_n = c_0 + c_1 + \cdots + c_n = \sum_{m=0}^{\sqrt{n}} e(\varphi(m)).</mrow>
+            </md>
+            Wenn <m>\alpha</m> irrational ist, wird
+            <md>
+                <mrow>C_n = o(\sqrt{n}) \quad \text{oder} \quad C_n = o\left( \frac{3 \cdot 5 \cdots (2n+1)}{2 \cdot 4 \cdots 2n} \right).</mrow>
+            </md>
+            Da
+            <!-- UNREADABLE: PDF page 23, numerator of the exponent -3/2: the small digit cannot be told between 3 and 5 even at 1200 dpi; 3 is supplied, as the series requires. -->
+            <md>
+                <mrow>\sum_{n=0}^{\infty} \frac{3 \cdot 5 \cdots (2n+1)}{2 \cdot 4 \cdots 2n} r^n = (1 - r)^{-\frac{3}{2}}</mrow>
+            </md>
+            ist, gilt also
+            <md>
+                <mrow>\lim_{r=1} \left\{ \sqrt{1 - r} \cdot \sum_{n=0}^{\infty} c_n r^n \right\} = 0.</mrow>
+            </md>
+            <!-- page 334 (PDF 24) -->
+            Wir erhalten demnach für die <m>\vartheta</m>-Funktion:<!-- Original: footnote *), PDF 24 --><fn xml:id="weyl-1916-fn-theorem7">Vgl. Hardy und Littlewood, Theorem 7 des Cambridger Vortrags.</fn>
+            <md>
+                <mrow>\vartheta(z; v) = o\left( \frac{1}{\sqrt{1 - |z|}} \right).</mrow>
+            </md>
+            Etwas Entsprechendes findet statt für die allgemeinere Funktion
+            <md>
+                <mrow>\vartheta(z; v_1, v_2, \cdots, v_{q-1}) = \sum_{n=-\infty}^{+\infty} z^{n^q} e(v_1 n + v_2 n^2 + \cdots + v_{q-1} n^{q-1}).</mrow>
+            </md>
+        </p>
+        <!-- Original: Satz 11. -->
+        <theorem xml:id="weyl-1916-satz-11">
+            <statement>
+                <p>
+                    Läßt man <m>z</m> bei konstantem, mit <m>2\pi</m> inkommensurablen Azimut gegen den Einheitskreis konvergieren, so ist
+                    <md>
+                        <mrow>\vartheta(z; v_1, v_2, \cdots, v_{q-1}) = o\left( \frac{1}{\sqrt[q]{1 - |z|}} \right)</mrow>
+                    </md>
+                    gleichmäßig in den reellen Argumenten <m>v</m>.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="weyl-1916-sec-4">
+        <title>Folgerungen für die Gleichverteilung von Punkten im <m>\mathfrak{R}_p</m></title>
+        <p>
+            Aus <xref ref="weyl-1916-satz-9" text="custom">Satz 9</xref> fließen auf Grund des Prinzips, auf das unsere ganze Untersuchung basiert ist, diese Folgerungen:
+        </p>
+        <!-- Original: Satz 12. -->
+        <theorem xml:id="weyl-1916-satz-12">
+            <statement>
+                <p>
+                    Ist <m>\varphi(z)</m> ein Polynom mit dem konstanten Term <m>\alpha_0</m> und sind nicht alle Koeffizienten von <m>\varphi(z) - \alpha_0</m> rational, so liegt die Reihe der Zahlen
+                    <md>
+                        <mrow>\varphi(1), \varphi(2), \varphi(3), \cdots</mrow>
+                    </md>
+                    mod. 1 überall gleich dicht.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Insbesondere:
+        </p>
+        <!-- Original: Satz 13. -->
+        <theorem xml:id="weyl-1916-satz-13">
+            <statement>
+                <p>
+                    Ist <m>\xi</m> eine irrationale Zahl, so bedeckt die Reihe der Punkte
+                    <md>
+                        <mrow>1\xi, 4\xi, 9\xi, 16\xi, 25\xi, \cdots,</mrow>
+                    </md>
+                    wenn man die Zahlgerade auf den Kreis vom Umfang 1 aufrollt, die Peripherie des Kreises überall gleich dicht. Das Entsprechende gilt, wenn man die Quadratzahlen ersetzt durch die Kubikzahlen oder die vierten Potenzen usw.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Allgemeiner:
+        </p>
+        <!-- Original: Satz 14. -->
+        <theorem xml:id="weyl-1916-satz-14">
+            <statement>
+                <p>
+                    Sind
+                    <md>
+                        <mrow>\varphi_1(z), \varphi_2(z), \cdots, \varphi_p(z)</mrow>
+                    </md>
+                    irgend <m>p</m> Polynome von der Art, daß keine mittels beliebiger, nicht sämtlich verschwindender ganzer Zahlen aus den <m>\varphi_i(z)</m> gebildete lineare Kombination ein Polynom ergibt, das einer Konstanten mod. 1 kongruent ist, so liegt die Reihe der Punkte
+                    <!-- page 335 (PDF 25) -->
+                    <md>
+                        <mrow>x_1 \equiv \varphi_1(n), x_2 \equiv \varphi_2(n), \cdots, x_p \equiv \varphi_p(n) \text{ (mod. 1)}</mrow>
+                        <mrow>\{n = 1, 2, 3, \cdots \text{ in inf.}\}</mrow>
+                    </md>
+                    im <m>\mathfrak{R}_p</m> überall gleich dicht.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Denn für jedes System nicht sämtlich verschwindender ganzer Zahlen <m>m_1, m_2, \cdots, m_p</m> ist
+            <md>
+                <mrow>\varphi(z) = m_1\varphi_1(z) + m_2\varphi_2(z) + \cdots + m_p\varphi_p(z)</mrow>
+            </md>
+            ein Polynom, das die Voraussetzung des <xref ref="weyl-1916-satz-9" text="custom">Satzes 9</xref> erfüllt.
+        </p>
+        <p>
+            In <xref ref="weyl-1916-satz-14" text="custom">Satz 14</xref> sind als besondere Tatsachen enthalten:
+        </p>
+        <!-- Original: Satz 15. -->
+        <theorem xml:id="weyl-1916-satz-15">
+            <statement>
+                <p>
+                    Ist <m>\xi</m> eine irrationale Zahl und grenzt man im Einheitsintervall <m>01</m> irgend <m>q</m> Intervalle <m>a_i b_i</m> (<m>i = 1, 2, \cdots, q</m>) ab, so ist die Anzahl derjenigen unter den <m>n</m> ersten ganzen Zahlen <m>h = 1, 2, \cdots, n</m> befindlichen, für welche die mod. 1 reduzierte Zahl <m>(h\xi)</m> in <m>a_1 b_1</m> und zugleich <m>(h^2\xi)</m> in <m>a_2 b_2, \cdots, (h^q\xi)</m> in <m>a_q b_q</m> liegt, asymptotisch
+                    <md>
+                        <mrow>= (b_1 - a_1)(b_2 - a_2) \cdots (b_q - a_q) n</mrow>
+                    </md>
+                    für <m>\lim n = \infty</m>.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: Satz 16. -->
+        <theorem xml:id="weyl-1916-satz-16">
+            <statement>
+                <p>
+                    Sind <m>\xi_1, \xi_2, \cdots, \xi_p</m> irgend <m>p</m> Zahlen, zwischen denen keine ganzzahlige lineare Relation besteht, und grenzt man im Einheitsintervall beliebige <m>pq</m> Strecken <m>a_{ij} b_{ij}</m> ab, so sind diejenigen unter den Zahlen <m>h = 1, 2, \cdots, n</m>, für welche die sämtlichen Ungleichungen
+                    <md>
+                        <mrow>a_{11} \leq (h\xi_1) \leq b_{11}, \quad a_{21} \leq (h^2\xi_1) \leq b_{21}, \quad \cdots, \quad a_{q1} \leq (h^q\xi_1) \leq b_{q1},</mrow>
+                        <mrow>a_{12} \leq (h\xi_2) \leq b_{12}, \quad a_{22} \leq (h^2\xi_2) \leq b_{22}, \quad \cdots, \quad a_{q2} \leq (h^q\xi_2) \leq b_{q2},</mrow>
+                        <mrow>\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots</mrow>
+                        <mrow>a_{1p} \leq (h\xi_p) \leq b_{1p}, \quad a_{2p} \leq (h^2\xi_p) \leq b_{2p}, \quad \cdots, \quad a_{qp} \leq (h^q\xi_p) \leq b_{qp}</mrow>
+                    </md>
+                    bestehen, asymptotisch in der Anzahl
+                    <md>
+                        <mrow>n \cdot \prod_{i=1}^{q} \prod_{j=1}^{p} (b_{ij} - a_{ij})</mrow>
+                    </md>
+                    vorhanden.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Auch die Herren Hardy und Littlewood haben in ihrer ersten Arbeit in den <pubtitle>Acta Math.</pubtitle> (auf elementarem Wege) gezeigt, daß Zahlen <m>h</m> von der in <xref ref="weyl-1916-satz-15" text="custom">Satz 15</xref> und <xref ref="weyl-1916-satz-16" text="custom">16</xref> geforderten Beschaffenheit überhaupt existieren; sie bedürfen dieser Tatsache zu ihrem Beweis des <xref ref="weyl-1916-satz-9" text="custom">Satzes 9</xref>. Die hier aufgestellten Theoreme, die wir in umgekehrter Wegrichtung aus dem anders und direkt bewiesenen <xref ref="weyl-1916-satz-9" text="custom">Satze 9</xref> erschlossen haben, sind von ihnen nur vermutet worden.
+        </p>
+        <p>
+            Ein weiterer interessanter Spezialfall von <xref ref="weyl-1916-satz-14" text="custom">Satz 14</xref> ist dieser:
+        </p>
+        <!-- Original: Satz 17. -->
+        <theorem xml:id="weyl-1916-satz-17">
+            <statement>
+                <p>
+                    Ist <m>\varphi(z)</m> ein Polynom, in welchem <m>z^l</m> die höchste vorkommende, einen irrationalen Koeffizienten tragende Potenz ist, und achtet man
+                    <!-- page 336 (PDF 26) -->
+                    darauf, wann und wie oft es vorkommt, daß je <m>l</m> aufeinanderfolgende der Zahlen
+                    <md>
+                        <mrow>\varphi(1), \varphi(2), \varphi(3), \cdots</mrow>
+                    </md>
+                    mod. 1 der Reihe nach in <m>l</m> vorgegebene Intervalle <m>a_i b_i</m> fallen, so stellt sich heraus, daß die relative Häufigkeit eines solchen Vorkommnisses gleich der apriorischen Wahrscheinlichkeit <m>\prod\limits_{i=1}^{l} (b_i - a_i)</m> ist.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Man hat zu prüfen, ob es <m>l</m> ganze Zahlen <m>m_0, m_1, \cdots, m_{l-1}</m> geben kann, so daß
+            <md>
+                <mrow>\sum_{r=0}^{l-1} m_r \varphi(z + r)</mrow>
+            </md>
+            ein Polynom ist, dessen sämtliche Koeffizienten, vom konstanten Gliede abgesehen, rationale Zahlen sind. Bei der Prüfung dieser Frage kann man <m>\varphi</m> ersetzen durch dasjenige verkürzte Polynom, welches aus <m>\varphi</m> entsteht, wenn man alle Glieder mit höherer Potenz als <m>z^l</m> streicht. Ist das verkürzte
+            <md>
+                <mrow>\varphi(z) \text{ gleich } \alpha z^l + \alpha_1 z^{l-1} + \cdots + \alpha_l \qquad (\alpha \text{ irrational}),</mrow>
+            </md>
+            so hat man
+            <md>
+                <mrow>\varphi(z + r) = \alpha z^l + \left( \alpha \binom{l}{1} r + \alpha_1 \right) z^{l-1} + \left( \alpha \binom{l}{2} r^2 + \alpha_1 \binom{l-1}{1} r + \alpha_2 \right) z^{l-2} + \cdots.</mrow>
+            </md>
+            Sollen die Zahlen <m>m_r</m> die geforderte Beschaffenheit haben, so ergeben sich also der Reihe nach die Gleichungen
+            <md>
+                <mrow>\left\{ \begin{aligned} \sum_{r=0}^{l-1} m_r \amp = 0, \\ \sum_{r=0}^{l-1} r\, m_r \amp = 0, \\ \cdots \amp \cdots \\ \sum_{r=0}^{l-1} r^{l-1} m_r \amp = 0, \end{aligned} \right.</mrow>
+            </md>
+            und daraus erhält man
+            <md>
+                <mrow>m_0 = m_1 = \cdots = m_{l-1} = 0.</mrow>
+            </md>
+            Zugleich erkennt man, daß der Satz für mehr als <m>l</m> aufeinanderfolgende der <m>\varphi(n)</m> nicht mehr richtig sein kann.
+        </p>
+    </section>
+    <!-- page 337 (PDF 27) -->
+    <!-- Original: § 5. -->
+    <section xml:id="weyl-1916-sec-5">
+        <title>Die Ausnahmefälle</title>
+        <p>
+            Es seien wieder
+            <md>
+                <mrow>\varphi_1(z), \varphi_2(z), \cdots, \varphi_p(z)</mrow>
+            </md>
+            irgend <m>p</m> Polynome mit reellen Koeffizienten ohne konstantes Glied.<!-- Original: footnote *), PDF 27 --><fn xml:id="weyl-1916-fn-annahme">Die letzte Annahme wird nur der bequemeren Ausdrucksweise wegen gemacht.</fn> Ich nehme jetzt an, es gäbe ganze Zahlen <m>l_i</m>, so daß
+            <md>
+                <mrow>l_1\varphi_1(z) + l_2\varphi_2(z) + \cdots + l_p\varphi_p(z)</mrow>
+            </md>
+            ein Polynom mit lauter rationalen Koeffizienten wird. Ein System ganzer Zahlen <m>(l_1, l_2, \cdots, l_p)</m>, für welches dieser Umstand eintritt, will ich als einen <q>Punkt <m>\mathfrak{l}</m></q> bezeichnen. Die Punkte <m>\mathfrak{l}</m> bilden ein <em>Gitter</em>; d. h. mit <m>\mathfrak{l}</m> ist auch immer <m>-\mathfrak{l}</m> und mit zwei Punkten <m>\mathfrak{l}'</m>, <m>\mathfrak{l}''</m> auch die Summe <m>\mathfrak{l}' + \mathfrak{l}''</m> ein <q>Punkt <m>\mathfrak{l}</m></q>.<!-- Original: footnote **), PDF 27 --><fn xml:id="weyl-1916-fn-zahlfaktoren">In welchem Sinne hier Punkte mit Zahlfaktoren multipliziert und addiert werden, bedarf wohl kaum einer ausdrücklichen Erklärung.</fn> Nach einem bekannten Verfahren, das von Minkowski als <q>Adaption eines Zahlgitters an ein enthaltenes</q> bezeichnet wird,<!-- Original: footnote ***), PDF 27 --><fn xml:id="weyl-1916-fn-minkowski"><pubtitle>Diophantische Approximationen</pubtitle> (Leipzig 1907), § 14; kürzer ist das Verfahren beschrieben z. B. auf S. 78 meines Buches <q><pubtitle>Die Idee der Riemannschen Fläche</pubtitle></q> (Leipzig 1913).<!-- The last digit of the year is worn; at 800 dpi it looks much like the 8 of "78" in the same line.  Read as 1913, the book's year; a reviewer should check (PDF 27). --></fn> lassen sich jetzt Punkte <m>\mathfrak{l}</m>:
+            <md>
+                <mrow>\mathfrak{l}_k = (l_{k1}, l_{k2}, \cdots, l_{kp}) \qquad (k = 1, 2, \cdots, q)</mrow>
+            </md>
+            in einer Anzahl <m>q \leq p</m> so bestimmen, daß zwischen ihnen keine Relation <m>\sum\limits_{k=1}^{q} y_k\mathfrak{l}_k = 0</m> mit beliebigen, nicht sämtlich verschwindenden Koeffizienten <m>y_k</m> besteht, alle Punkte <m>\mathfrak{l}</m> sich aber mittels <em>ganzzahliger</em> Koeffizienten <m>h_k</m> aus den <m>\mathfrak{l}_k</m> zusammensetzen lassen:
+            <md>
+                <mrow>\mathfrak{l} = \sum_{k=1}^{q} h_k\mathfrak{l}_k.</mrow>
+            </md>
+            Diejenigen Punkte <m>\mathfrak{x} = (x_1, x_2, \cdots, x_p)</m>, die mit Hilfe beliebiger <em>reeller</em> Koeffizienten <m>y_k</m> in der Form
+            <md>
+                <mrow>\mathfrak{x} = \sum_{k=1}^{q} y_k\mathfrak{l}_k</mrow>
+            </md>
+            dargestellt werden können, bilden im gewöhnlichen <m>p</m>-dimensionalen Raum eine <m>q</m>-dimensionale lineare Mannigfaltigkeit <m>\mathfrak{Y}</m>. Ich verstehe unter einem Gitterpunkt jeden Punkt <m>\mathfrak{x}</m> mit ganzzahligen Koordinaten <m>x_i</m>; dann behaupte ich, bilden die Punkte <m>\mathfrak{l}</m> die sämtlichen, auf der linearen Mannig<!-- page 338 (PDF 28) -->faltigkeit <m>\mathfrak{Y}</m> gelegenen Gitterpunkte. Da zwischen den Punkten <m>\mathfrak{l}_k</m> keine lineare Relation besteht, findet sich in dem Schema
+            <md>
+                <mrow>\left\{ \begin{matrix} l_{11}, l_{12}, \cdots, l_{1p}, \\ \cdots\cdots\cdots \\ l_{q1}, l_{q2}, \cdots, l_{qp} \end{matrix} \right.</mrow>
+            </md>
+            eine <m>q</m>-reihige, von 0 verschiedene Determinante, etwa
+            <md>
+                <mrow>L = \| l_{ik} \|_{\substack{i = 1, 2, \cdots, q \\ k = 1, 2, \cdots, q}}.</mrow>
+            </md>
+            Aus den ersten <m>q</m> der Gleichungen
+            <md>
+                <mrow>x_i = \sum_{k=1}^{q} y_k l_{ki} \qquad (i = 1, 2, \cdots, p)</mrow>
+            </md>
+            geht, wenn <m>\mathfrak{x} = (x_i)</m> ein auf <m>\mathfrak{Y}</m> gelegener Gitterpunkt ist, durch Auflösung nach <m>y</m> hervor, daß die <m>y_k</m> gebrochene Zahlen mit dem Nenner <m>L</m> sind. Mithin ist <m>L\mathfrak{x}</m> ein Punkt <m>\mathfrak{l}</m>, infolgedessen aber auch (man gehe auf die Definition der Punkte <m>\mathfrak{l}</m> zurück) <m>\mathfrak{x}</m> selbst, und daher müssen gemäß der Auswahl der Punkte <m>\mathfrak{l}_k</m> die Koeffizienten <m>y_k</m> ganze Zahlen gewesen sein.
+        </p>
+        <p>
+            Da alle in <m>\mathfrak{Y}</m> gelegenen Gitterpunkte folglich in der Form <m>\sum\limits_{k=1}^{q} y_k\mathfrak{l}_k</m> mittels ganzer <m>y_k</m> dargestellt werden können, findet man durch Fortsetzung des Adaptionsverfahrens, daß man zu den Gitterpunkten <m>\mathfrak{l}_1, \mathfrak{l}_2, \cdots, \mathfrak{l}_q</m> noch <m>r = p - q</m> weitere
+            <md>
+                <mrow>\mathfrak{m}_h = (m_{h1}, m_{h2}, \cdots, m_{hp}) \qquad (h = 1, 2, \cdots, r)</mrow>
+            </md>
+            so hinzufügen kann, daß jeder Gitterpunkt <m>\mathfrak{x}</m> eine Darstellung
+            <!-- Original: (12) -->
+            <md>
+                <mrow xml:id="weyl-1916-eq-12" number="yes">\mathfrak{x} = (y_1\mathfrak{l}_1 + y_2\mathfrak{l}_2 + \cdots + y_q\mathfrak{l}_q) + (z_1\mathfrak{m}_1 + \cdots + z_r\mathfrak{m}_r)</mrow>
+            </md>
+            mittels ganzzahliger Koeffizienten <m>y_k</m>, <m>z_h</m> gestattet. Die Gleichung <xref ref="weyl-1916-eq-12"/> oder
+            <md>
+                <mrow>x_i = (l_{1i} y_1 + l_{2i} y_2 + \cdots + l_{qi} y_q) + (m_{1i} z_1 + \cdots + m_{ri} z_r)</mrow>
+            </md>
+            ergibt demnach eine ganzzahlige, unimodulare lineare Transformation der Koordinaten <m>x</m> in die neuen Koordinaten <m>y</m>, <m>z</m>, bei welcher das System der Gitterpunkte erhalten bleibt. Das Gleiche gilt demnach auch für die kontragrediente Substitution
+            <!-- Original: (13) -->
+            <md>
+                <mrow xml:id="weyl-1916-eq-13" number="yes">\left\{ \begin{aligned} y_k \amp = \sum_{i=1}^{p} l_{ki} x_i \qquad \amp \amp (k = 1, 2, \cdots, q), \\ z_h \amp = \sum_{i=1}^{p} m_{hi} x_i \qquad \amp \amp (h = 1, 2, \cdots, r). \end{aligned} \right.</mrow>
+            </md>
+            Diese Formeln stellen mithin eine lineare Transformation im <m>\mathfrak{R}_p</m> dar.
+        </p>
+        <!-- page 339 (PDF 29) -->
+        <p>
+            Wir bilden insbesondere die Polynome
+            <md>
+                <mrow>\left\{ \begin{aligned} f_k(z) \amp = \sum_{i=1}^{p} l_{ki}\varphi_i(z) \qquad \amp \amp (k = 1, 2, \cdots, q), \\ \psi_h(z) \amp = \sum_{i=1}^{p} m_{hi}\varphi_i(z) \qquad \amp \amp (h = 1, 2, \cdots, r). \end{aligned} \right.</mrow>
+            </md>
+            Die ersten <m>q</m> haben lauter rationale Koeffizienten, deren Generalnenner mit <m>G</m> bezeichnet werde. Mit Bezug auf die letzten <m>r</m> aber gilt, daß keine mittels ganzer Zahlen <m>t_1, t_2, \cdots, t_r</m> gebildete Kombination <m>\sum\limits_{h=1}^{r} t_h\psi_h(z)</m> derselben ein Polynom mit rationalen Koeffizienten wird, es sei denn, daß alle <m>t_h = 0</m> sind. Wir haben die Aufgabe, die durch
+            <md>
+                <mrow>x_i \equiv \varphi_i(n) \text{ (mod. 1)} \qquad (i = 1, 2, \cdots, p)</mrow>
+            </md>
+            definierten Punkte im <m>\mathfrak{R}_p</m> zu studieren, während <m>n</m> der Reihe nach alle positiven ganzen Zahlen durchläuft. Durch unsere ganzzahlige unimodulare Transformation kommt diese Frage darauf hinaus, die Punkte <m>(y, z)</m>:
+            <md>
+                <mrow>\begin{matrix} y_k \equiv f_k(n), \amp z_h \equiv \psi_h(n) \\ (k = 1, 2, \cdots, q) \amp (h = 1, 2, \cdots, r) \end{matrix} \quad \text{(mod. 1)}</mrow>
+            </md>
+            zu untersuchen. Für jede ganze Zahl <m>n</m> wird durch die Kongruenzen
+            <md>
+                <mrow>y_1 \equiv f_1(n), y_2 \equiv f_2(n), \cdots, y_q \equiv f_q(n) \quad \text{(mod. 1)}</mrow>
+            </md>
+            allein in dem (auf die Koordinaten <m>y</m>, <m>z</m> bezogenen) <m>\mathfrak{R}_p</m> eine bestimmte <em><m>r</m>-dimensionale lineare Mannigfaltigkeit</em> <m>\mathfrak{E}_n</m> definiert. Alle <m>\mathfrak{E}_n</m> sind untereinander parallel, weil sie der <m>r</m>-dimensionalen Mannigfaltigkeit
+            <md>
+                <mrow>y_1 \equiv 0, y_2 \equiv 0, \cdots, y_q \equiv 0 \quad \text{(mod. 1)}</mrow>
+            </md>
+            parallel sind. Außerdem ist <m>\mathfrak{E}_n</m> mit <m>\mathfrak{E}_m</m> identisch, wenn die beiden ganzen Zahlen <m>n</m> und <m>m</m> mod. <m>G</m> kongruent sind, so daß man sich auf die Betrachtung einer einzigen Periode
+            <!-- Original: (14) -->
+            <md>
+                <mrow xml:id="weyl-1916-eq-14" number="yes">\mathfrak{E}_1, \mathfrak{E}_2, \cdots, \mathfrak{E}_G</mrow>
+            </md>
+            zu beschränken hat. Unter den <m>\mathfrak{E}_n</m> gibt es also nur endlich viele voneinander verschiedene: <m>\mathfrak{E}', \mathfrak{E}'', \cdots</m>; diese mögen in einer einzelnen Periode <xref ref="weyl-1916-eq-14"/> bzw. <m>m', m'', \cdots</m> -mal vorkommen (<m>m' + m'' + \cdots = G</m>). Wir behaupten: Die Punkte
+            <!-- Original: (15) -->
+            <md>
+                <mrow xml:id="weyl-1916-eq-15" number="yes">\begin{matrix} y_k \equiv f_k(n), \amp z_h \equiv \psi_h(n) \\ (k = 1, 2, \cdots, q) \amp (h = 1, 2, \cdots, r) \end{matrix} \quad \text{(mod. 1)}</mrow>
+            </md>
+            im <m>\mathfrak{R}_p</m> verteilen sich, wenn <m>n</m> die Reihe der ganzen positiven Zahlen durchläuft, mit völlig gleichmäßiger Dichte über die untereinander parallelen
+            <!-- page 340 (PDF 30) -->
+            <m>r</m>-dimensionalen linearen Mannigfaltigkeiten <m>\mathfrak{E}_1, \mathfrak{E}_2, \cdots, \mathfrak{E}_G</m>. Das ist so zu verstehen, daß die Dichte für jede einzelne dieser Mannigfaltigkeiten allerorten dieselbe ist, auf zwei verschiedenen von ihnen, etwa <m>\mathfrak{E}'</m>, <m>\mathfrak{E}''</m>, deren Multiplizitäten <m>m'</m>, <m>m''</m> proportional ist.
+        </p>
+        <p>
+            Daß Punkte <xref ref="weyl-1916-eq-15"/> nur auf den <m>\mathfrak{E}_n</m> angetroffen werden, ist ja selbstverständlich. Um die gleichmäßig dichte Verteilung zu beweisen, wiederholen wir unsere in den vorigen Paragraphen durchgeführte Methode, indem wir zeigen, daß für jede beschränkte, auf den <m>\mathfrak{E}_n</m> definierte Funktion
+            <md>
+                <mrow>F(y_1, y_2, \cdots, y_q; z_1, z_2, \cdots, z_r),</mrow>
+            </md>
+            die nach den <m>z_h</m> Riemannisch integrierbar ist und in allen Variablen die Periode 1 besitzt, die Limesgleichung besteht:
+            <!-- Original: (16), a display of two lines with one number -->
+            <md>
+                <mrow xml:id="weyl-1916-eq-16" number="yes">\lim_{n=\infty} \frac{1}{n} \sum_{n=1}^{n} F(y_k = f_k(n),\ z_h = \psi_h(n))</mrow>
+                <mrow number="no">= \frac{1}{G} \sum_{n=1}^{G} \int_0^1 \int_0^1 \cdots \int_0^1 F(y_k = f_k(n);\ z_1, z_2, \cdots, z_r)\, dz_1\, dz_2 \cdots dz_r.</mrow>
+            </md>
+            Es genügt, das für
+            <md>
+                <mrow>F = \Phi(y_1, y_2, \cdots, y_q) \cdot e(t_1 z_1 + \cdots + t_r z_r)</mrow>
+            </md>
+            zu bestätigen, wenn die <m>t</m> beliebige ganze Zahlen sind und <m>\Phi</m> eine nur für jene <m>C</m> Wertsysteme <m>(y)</m> definierte Funktion ist, die sich gemäß der Formel <m>y_k \equiv f_k(n)</m> (mod. 1) periodisch wiederholen, wenn <m>n</m> die natürlichen Zahlen durchläuft. Ist eine der ganzen Zahlen <m>t_h \neq 0</m>, so hat nach <xref ref="weyl-1916-satz-9" text="custom">Satz 9</xref> die linke Seite der behaupteten Gleichung <xref ref="weyl-1916-eq-16"/> den Wert 0. Dasselbe trifft auch für die rechte Seite zu, da jedes Glied der dort stehenden <m>G</m>-gliedrigen Summe <m>= 0</m> ist. Wenn aber alle Zahlen <m>t_h = 0</m> sind, ist <m>F</m> eine Funktion der <m>y</m> allein; für solche Funktionen ist die Gültigkeit unserer Gleichung unmittelbar einleuchtend.
+            <!-- "jene C Wertsysteme": the page prints an italic C here, where the period has G members (PDF 30); kept as printed. -->
+        </p>
+        <p>
+            Die Formulierung des Ergebnisses kann man von der zum Beweise benutzten linearen Transformation unabhängig machen.
+        </p>
+        <!-- Original: Satz 18. -->
+        <theorem xml:id="weyl-1916-satz-18">
+            <statement>
+                <p>
+                    Es seien irgend <m>p</m> Polynome <m>\varphi_1(z), \varphi_2(z), \cdots, \varphi_p(z)</m> mit reellen Koeffizienten gegeben; <m>\alpha_i</m> sei das konstante Glied in <m>\varphi_i(z)</m>. Unter einem <q>Punkt <m>\mathfrak{l}</m></q> verstehen wir jedes System ganzer Zahlen <m>\mathfrak{l} = (l_1, l_2, \cdots, l_p)</m>, für welches die lineare Kombination
+                    <md>
+                        <mrow>l_1\{\varphi_1(z) - \alpha_1\} + l_2\{\varphi_2(z) - \alpha_2\} + \cdots + l_p\{\varphi_p(z) - \alpha_p\} = f_{\mathfrak{l}}(z)</mrow>
+                    </md>
+                    ein Polynom mit rationalen Koeffizienten wird. Die Koeffizienten der sämtlichen, den verschiedenen Punkten <m>\mathfrak{l}</m> entsprechenden Polynome <m>f_{\mathfrak{l}}(z)</m> besitzen einen Generalnenner <m>G</m>. Für jede beliebige ganze Zahl <m>n</m> definieren die simultan für alle Punkte <m>\mathfrak{l}</m> zu erfüllenden Kongruenzen
+                    <md>
+                        <mrow>l_1(x_1 - \alpha_1) + l_2(x_2 - \alpha_2) + \cdots + l_p(x_p - \alpha_p) \equiv f_{\mathfrak{l}}(n) \quad \text{(mod. 1)}</mrow>
+                    </md>
+                    <!-- page 341 (PDF 31) -->
+                    im <m>\mathfrak{R}_p</m> eine lineare <m>r</m>-dimensionale Mannigfaltigkeit <m>\mathfrak{E}_n</m>. Die <m>\mathfrak{E}_n (n = 1, 2, 3, \cdots)</m> sind alle untereinander parallel und wiederholen sich in einem Zyklus von der Periode <m>G</m>; die endlich vielen verschiedenen unter ihnen <m>\mathfrak{E}', \mathfrak{E}'', \cdots</m> mögen in einem solchen Zyklus bzw. mit der Vielfachheit <m>m', m'', \cdots</m> auftreten. Die durch
+                    <md>
+                        <mrow>x_1 \equiv \varphi_1(n), x_2 \equiv \varphi_2(n), \cdots, x_p \equiv \varphi_p(n) \quad \text{(mod. 1)}</mrow>
+                    </md>
+                    definierten Punkte im <m>\mathfrak{R}_p</m> verteilen sich, wenn für <m>n</m> der Reihe nach alle ganzen positiven Zahlen eintreten, auf die endlich vielen linearen Mannigfaltigkeiten <m>\mathfrak{E}', \mathfrak{E}'', \cdots</m> in der Weise, daß jede derselben nicht nur überall dicht, sondern auch überall mit gleichmäßiger Dichte bedeckt wird, für zwei verschiedene der <m>\mathfrak{E}</m> aber diese Dichten sich wie ihre Multiplizitäten <m>m</m> verhalten.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Man ist auf Grund dieses Satzes imstande, anzugeben, wie sich die Aussage des <xref ref="weyl-1916-satz-15" text="custom">Satzes 15</xref> modifiziert, falls zwischen den Zahlen <m>\xi_i</m> ganzzahlige lineare Relationen bestehen, und das Analogon von <xref ref="weyl-1916-satz-16" text="custom">Satz 16</xref> auch für den Fall aufzustellen, wo man mehr als <m>l</m> sukzessive unter den Zahlen <m>\varphi(n)</m> simultan betrachtet.
+        </p>
+    </section>
+
+    <!-- Original: § 6. -->
+    <section xml:id="weyl-1916-sec-6">
+        <title>Ausdehnung auf mehrere Parameter</title>
+        <p>
+            Bisher haben wir ganze rationale Funktionen <em>einer</em> Variablen <m>z</m> betrachtet und darin <m>z</m> die Reihe der natürlichen Zahlen durchlaufen lassen. Wir können unsere Untersuchungen noch in der Richtung verallgemeinern, daß wir an Stelle der einen Variablen <m>z</m> deren mehrere treten lassen. Ich beschränke mich auf den Fall von zwei Variablen <m>u</m>, <m>v</m>. Es seien also etwa wieder <m>p</m> ganze rationale Funktionen
+            <md>
+                <mrow>\varphi_1(uv), \varphi_2(uv), \cdots, \varphi_p(uv)</mrow>
+            </md>
+            gegeben, und wir wollen der Einfachheit wegen annehmen, daß keine mittels ganzzahliger Koeffizienten aus ihnen zu bildende lineare Kombination ein Polynom wird, das einer Konstanten mod. 1 kongruent ist. In der <m>uv</m>-Ebene sei ferner ein endliches Flächenstück <m>\mathfrak{K}</m> (d. h. eine abgeschlossene, ganz im Endlichen gelegene Punktmenge mit bestimmtem Flächeninhalt <m>J \gt 0</m>) gegeben. Dilatieren wir <m>\mathfrak{K}</m> vom Nullpunkte aus im Verhältnis <m>t : 1</m> zu dem Flächenstück <m>t\mathfrak{K}</m> <mdash/> wobei <m>t</m> eine große reelle Zahl sein soll <mdash/>, so wird die Anzahl <m>n_t</m> der in <m>t\mathfrak{K}</m> gelegenen Gitterpunkte (Punkte mit ganzzahligen Koordinaten <m>u</m>, <m>v</m>) asymptotisch für <m>\lim t = \infty</m> durch <m>J \cdot t^2</m> gegeben. Jedem dieser Gitterpunkte <m>u</m>, <m>v</m> ordnen wir in <m>\mathfrak{R}_p</m> den Punkt
+            <!-- Original: (17) -->
+            <md>
+                <mrow xml:id="weyl-1916-eq-17" number="yes">x_1 \equiv \varphi_1(uv), x_2 \equiv \varphi_2(uv), \cdots, x_p \equiv \varphi_p(uv) \quad \text{(mod. 1)}</mrow>
+            </md>
+            <!-- page 342 (PDF 32) -->
+            zu. Grenzen wir in <m>\mathfrak{R}_p</m> ein beliebiges Volumen <m>V</m> ab, so wird jetzt die Behauptung der Gleichverteilung so lauten:
+        </p>
+        <!-- Original: Satz 19. -->
+        <theorem xml:id="weyl-1916-satz-19">
+            <statement>
+                <p>
+                    Unter den <m>n_t</m> Punkten <xref ref="weyl-1916-eq-17"/>, die man erhält, wenn man für <m>u</m>, <m>v</m> die sämtlichen in <m>t\mathfrak{K}</m> gelegenen Gitterpunkte einsetzt, sondere man diejenigen aus, welche in <m>\mathfrak{R}_p</m> dem Raumstück <m>V</m> angehören; ihre Anzahl <m>n_t^{(V)}</m> verhält sich zu <m>n_t</m> im Limes für <m>t = \infty</m> wie <m>V : 1</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Sollte die Voraussetzung betreffs der ganzzahligen linearen Kombinationen der Funktionen <m>\varphi_i(uv)</m> nicht zutreffen, so modifiziert sich die Aussage in derselben Weise wie im vorigen Paragraphen. Sind die <m>\varphi_i</m> lineare Funktionen von <m>u</m> und <m>v</m>, so ist damit erst der <em>allgemeinste</em>, von Kronecker aufgestellte Approximationssatz in der Art verschärft, daß die Aussage <q>überall dicht</q> durch <q>überall gleichmäßig dicht</q> ersetzt worden ist.<!-- Original: footnote *), PDF 32 --><fn xml:id="weyl-1916-fn-werke">Vgl. <pubtitle>Werke</pubtitle> III 1, S. 104<ndash/>105.</fn> Der Beweis wird erbracht sein, wenn wir zeigen:
+        </p>
+        <!-- Original: Satz 20. -->
+        <theorem xml:id="weyl-1916-satz-20">
+            <statement>
+                <p>
+                    Ist <m>\varphi(uv)</m> eine ganze rationale Funktion von <m>u</m>, <m>v</m>, deren Koeffizienten, vom konstanten Gliede abgesehen, nicht sämtlich rational sind, und bildet man die Summe
+                    <md>
+                        <mrow>\sigma_t = \sum e(\varphi(u, v))</mrow>
+                    </md>
+                    über alle <m>n_t</m> Gitterpunkte <m>(u, v)</m>, die dem Flächenstück <m>t\mathfrak{K}</m> angehören, so ist
+                    <md>
+                        <mrow>\lim_{t=\infty} \frac{\sigma_t}{n_t} = 0.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Ein besonderer Fall dieser Sätze kommt z. B. zustande, wenn man bei einer oder mehreren ganzen rationalen Funktionen <m>\Phi(z)</m> mit beliebigen <em>komplexen</em> Koeffizienten für <m>z</m> die sämtlichen ganzen Zahlen des Gaußschen Körpers <m>\left(i = \sqrt{-1}\right)</m> setzt und nach der Verteilung der Werte dieser Funktion für die angegebenen Argumente fragt, unter der Voraussetzung, daß zwei komplexe Zahlen (Werte der Funktion <m>\Phi</m>), die sich um eine ganze Zahl des Gaußschen Körpers unterscheiden, nicht als verschieden gelten. Man wird dabei <m>z</m> zunächst durch die Bedingung <m>|z| \leq t</m> beschränken und dann die positive Zahl <m>t</m> ins Unendliche wachsen lassen.
+        </p>
+        <p>
+            Man könnte statt der hier gemachten Annahme, daß der allseitig ins Unendliche wachsende Bereich <m>t\mathfrak{K}</m>, der nach und nach alle Gitterpunkte umfassen soll, sich <em>ähnlich</em> vergrößert, auch andere allgemeinere Voraussetzungen treffen; doch will ich mich auf die Durchführung des Beweises für einen nach dem Gesetz der Ähnlichkeit wachsenden Bereich beschränken. Die Exhaustion von <m>\mathfrak{K}</m> zeigt dann, daß es genügt, <m>\mathfrak{K}</m> als ein Rechteck
+            <md>
+                <mrow>a_1 \leq u \leq a_2, \qquad b_1 \leq v \leq b_2,</mrow>
+            </md>
+            anzunehmen. Die Anzahl derjenigen ganzen Zahlen <m>u</m>, welche der Ungleichung
+            <md>
+                <mrow>a_1 t \leq u \leq a_2 t</mrow>
+            </md>
+            <!-- page 343 (PDF 33) -->
+            genügen, sei <m>= m_t \{\sim (a_2 - a_1)t\}</m>, die Anzahl der ganzen Zahlen <m>v</m>, für die
+            <md>
+                <mrow>b_1 t \leq v \leq b_2 t</mrow>
+            </md>
+            ist, betrage <m>n_t \{\sim (b_2 - b_1)t\}</m>; in <m>t\mathfrak{K}</m> sind dann <m>m_t n_t</m> Gitterpunkte <m>(u, v)</m> gelegen.
+        </p>
+        <p>
+            Wir denken uns <m>\varphi(u, v)</m> nach fallenden Potenzen von <m>v</m> und die Koeffizienten der verschiedenen Potenzen von <m>v</m>, welche Polynome in <m>u</m> sind, nach fallenden Potenzen von <m>u</m> geordnet. Es enthält keine Einschränkung, wenn wir annehmen, daß bei dieser Anordnung das höchste Glied eine <em>irrationale</em> Zahl zum Koeffizienten besitzt. Wir schreiben:
+            <md>
+                <mrow>\varphi(uv) = v^q \psi(u) + v^{q-1} \psi_1(u) + \cdots.</mrow>
+            </md>
+            Wenn wir nicht auf den Fall einer Variablen zurückkommen wollen, muß <m>q \geq 1</m> sein. Auf
+            <md>
+                <mrow>\sigma_t = \sum_{a_1 t \leq u \leq a_2 t} \left\{ \sum_{b_1 t \leq v \leq b_2 t} e(\varphi(u, v)) \right\}</mrow>
+            </md>
+            wenden wir, wenn <m>q \gt 1</m> ist, die Schwarzsche Ungleichung an:
+            <md>
+                <mrow>|\sigma_t|^2 \leq m_t \sum_{u} \left| \sum_{v} e(\varphi(u, v)) \right|^2</mrow>
+            </md>
+            und formen <m>\left| \sum\limits_{v} \right|^2</m> nach der in <xref ref="weyl-1916-sec-3" text="custom">§ 3</xref> dargelegten Methode um. Wir erhalten dann schließlich bei Benutzung der dort eingeführten Bezeichnungen
+            <!-- Original: (18), on the first line of a display of two lines -->
+            <md>
+                <mrow xml:id="weyl-1916-eq-18" number="yes">|\sigma_t|^Q \leq m_t^{Q-1} N_t \cdot \sum_{u; r_1, r_2, \cdots, r_{q-1}} \left\{ e(\varrho) \sum_{h} e(q!\, \psi(u) r_1 r_2 \cdots r_{q-1} h) \right\},</mrow>
+                <mrow number="no">N_t \sim \varkappa \cdot n_t^{Q-q}.</mrow>
+            </md>
+            Der Bereich der äußeren Summation ist gegeben durch
+            <!-- Original: (19) -->
+            <md>
+                <mrow xml:id="weyl-1916-eq-19" number="yes">a_1 t \leq u \leq a_2 t, \quad |\mathfrak{r}| = |r_1| + |r_2| + \cdots + |r_{q-1}| \leq n_t - 1.</mrow>
+            </md>
+            Die innere Summation erstreckt sich über ein zusammenhängendes Intervall von <m>n_t - |\mathfrak{r}|</m> ganzen Zahlen. Wir sollen zeigen, daß
+            <md>
+                <mrow>\lim_{t=\infty} \frac{\sigma_t}{m_t n_t} = 0</mrow>
+            </md>
+            ist. Wenn <m>\psi(u)</m> die Variable <m>u</m> nicht enthält, also eine irrationale Konstante <m>\alpha</m> ist, ergibt sich dies durch die gleiche Schlußweise, wie bei einer Variablen. Wenn <m>\psi</m> aber die Variable <m>u</m> enthält, haben wir uns auf den folgenden Hilfssatz zu stützen:
+        </p>
+        <!-- Original: a second Hilfssatz, set in italics with no heading (PDF 33). -->
+        <lemma xml:id="weyl-1916-hilfssatz-2">
+            <statement>
+                <p>
+                    Diejenigen unter allen <m>m_t n_t^{(q-1)}</m>, den Bedingungen <xref ref="weyl-1916-eq-19"/> genügenden Gitterpunkte <m>(u; r_1, r_2, \cdots, r_{q-1})</m>, für welche
+                    <md>
+                        <mrow>r_1 r_2 \cdots r_{q-1} \cdot \varphi(u)</mrow>
+                    </md>
+                    mod. 1 zwischen <m>-\varepsilon</m> und <m>+\varepsilon</m> liegt, sind in einer Anzahl vorhanden, die sich im Limes für <m>t = \infty</m> zu <m>m_t n_t^{(q-1)}</m> verhält wie <m>2\varepsilon : 1</m>. Dabei ist <m>\varphi(u)</m> irgend ein Polynom in <m>u</m>, dessen höchster Koeffizient irrational ist.
+                </p>
+            </statement>
+        </lemma>
+        <!-- page 344 (PDF 34) -->
+        <p>
+            Diesen <xref ref="weyl-1916-hilfssatz-2" text="custom">Hilfssatz</xref> haben wir auf das Polynom <m>\varphi(u) = q!\,\psi(u)</m> zur Anwendung zu bringen. Wir gewinnen ihn durch einen vollständigen Induktionsschluß. Für <m>q = 1</m> ist er richtig (<xref ref="weyl-1916-satz-9" text="custom">Satz 9</xref>). Unter der Voraussetzung seiner Gültigkeit für <m>q</m> zeigen wir, daß er auch für <m>q + 1</m> zutrifft. Es genügt dazu der Nachweis, daß
+            <!-- Original: (20) -->
+            <md>
+                <mrow xml:id="weyl-1916-eq-20" number="yes">\lim_{t=\infty} \frac{1}{m_t n_t^{(q)}} \sum_{u; r_1, r_2, \cdots, r_q} e(r_1 r_2 \cdots r_q \varphi(u)) = 0</mrow>
+            </md>
+            ist, wenn die Summe über
+            <md>
+                <mrow>a_1 t \leq u \leq a_2 t, \qquad |r_1| + |r_2| + \cdots + |r_q| \leq n_t - 1</mrow>
+            </md>
+            erstreckt wird. Wir führen bei festen <m>u; r_1, r_2, \cdots, r_{q-1}</m> zunächst die Summation nach <m>r_q</m> aus und wenden für diese einfache Summe wie früher eine doppelte Abschätzung an, je nachdem <m>r_1 r_2 \cdots r_{q-1} \varphi(u)</m> mod. 1 zwischen <m>-\varepsilon</m> und <m>+\varepsilon</m> liegt oder nicht. Unter Berücksichtigung des Umstandes, daß die Anzahl der Wertsysteme <m>(u; r_1, r_2, \cdots, r_{q-1})</m> von der ersten Eigenschaft asymptotisch <m>2\varepsilon\, m_t n_t^{(q-1)}</m> beträgt, erhalten wir dann auf die gleiche Art wie beim Beweise des <xref ref="weyl-1916-hilfssatz-1" text="custom">Hilfssatzes in § 3</xref> die Limesgleichung <xref ref="weyl-1916-eq-20"/>.
+        </p>
+        <p>
+            Die <em>zwei</em> Veränderlichen <m>u</m>, <m>v</m> kann man durch drei und mehr ersetzen. Von dem so verallgemeinerten <xref ref="weyl-1916-satz-19" text="custom">Satz 19</xref> ist der eben erwähnte Hilfssatz, auf dem zu einem wesentlichen Teil unsere Untersuchung beruhte, ein ganz spezieller Fall.
+        </p>
+    </section>
+
+    <!-- Original: § 7. -->
+    <section xml:id="weyl-1916-sec-7">
+        <title>Über die Gleichverteilung willkürlicher Zahlenfolgen</title>
+        <p>
+            Die Herren Hardy und Littlewood werfen die allgemeine Frage auf, wann eine Folge wachsender ganzer Zahlen
+            <md>
+                <mrow>l_1 \lt l_2 \lt l_3 \lt \cdots</mrow>
+            </md>
+            die Eigenschaft besitzt, daß für jede irrationale Zahl <m>\xi</m> die Reihe der Größen
+            <!-- Original: (21) -->
+            <md>
+                <mrow xml:id="weyl-1916-eq-21" number="yes">l_1\xi, l_2\xi, l_3\xi, \cdots</mrow>
+            </md>
+            mod. 1 jedem Wert beliebig nahe kommt.<!-- Original: footnote *), PDF 34 --><fn xml:id="weyl-1916-fn-acta156"><pubtitle>Acta Math.</pubtitle> 37, S. 156.</fn> Wir fragen sogleich, wann diese Zahlenfolge überall gleich dicht liegt. Eine erschöpfende Antwort läßt sich darauf nicht geben. Wohl aber läßt sich behaupten, daß bei gegebenen <m>l_n</m> für jeden Wert von <m>\xi</m> die Zahlenreihe <xref ref="weyl-1916-eq-21"/> überall gleich dicht liegt, wenn man von Zahlen <m>\xi</m> absieht, die einer gewissen Menge vom Maße 0 angehören. Diese Ausnahmemenge enthält selbstverständlich
+            <!-- page 345 (PDF 35) -->
+            alle rationalen Zahlen, es bleibt aber unentschieden, ob nicht etwa noch weitere Zahlen in ihr enthalten sind. Wenn ich nun freilich glaube, daß man den Wert solcher Sätze, in denen eine unbestimmte Ausnahmemenge vom Maße 0 auftritt, nicht eben hoch einschätzen darf, möchte ich diese Behauptung hier doch kurz begründen. Mein Beweis beruht auf dem folgenden Lemma der Integralrechnung.<!-- Original: footnote *), PDF 35 --><fn xml:id="weyl-1916-fn-riesz-fischer">Auf Grund dieses selben Lemmas habe ich früher das sog. Riesz-Fischersche Theorem bewiesen. <pubtitle>Math. Ann.</pubtitle> 67 (1909), S. 243f.</fn>
+        </p>
+        <!-- Original: the Lemma der Integralrechnung, set in upright type with no heading, followed by "Beweis:" (PDF 35). -->
+        <lemma xml:id="weyl-1916-lemma-integral">
+            <statement>
+                <p>
+                    Sind <m>f_n(x)</m> stetige Funktionen im Intervall <m>01</m>, für welche die Summe der Integrale
+                    <md>
+                        <mrow>\sum_{n=1}^{\infty} \int_0^1 |f_n(x)|^2\, dx</mrow>
+                    </md>
+                    konvergiert, so konvergiert für alle <m>x</m> mit Ausnahme solcher, die einer Menge vom Maße 0 angehören, <m>f_n(x)</m> mit unbegrenzt wachsendem <m>n</m> gegen 0.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Ist <m>\varepsilon</m> eine beliebig kleine positive Zahl, <m>\mathfrak{A}_n</m> diejenige Menge im Intervall <m>01</m>, in der <m>|f_n(x)| \geq \varepsilon</m> ist, so ergibt sich für das Lebesguesche Maß <m>A_n</m> dieser Menge <m>\mathfrak{A}_n</m> die Ungleichung
+                    <md>
+                        <mrow>\varepsilon^2 A_n \leq \int_0^1 |f_n(x)|^2\, dx.</mrow>
+                    </md>
+                    Bilden wir die Vereinigungsmenge
+                    <md>
+                        <mrow>\mathfrak{E}_n = \mathfrak{A}_{n+1} + \mathfrak{A}_{n+2} + \cdots + \text{in inf.},</mrow>
+                    </md>
+                    so sind die Punkte <m>x</m> von <m>\mathfrak{E}_n</m> dadurch charakterisiert, daß für sie wenigstens eine der Ungleichungen
+                    <md>
+                        <mrow>|f_{n+1}(x)|, |f_{n+2}(x)|, \cdots \geq \varepsilon</mrow>
+                    </md>
+                    besteht. Das Maß <m>C_n</m> von <m>\mathfrak{E}_n</m> genügt der Ungleichung
+                    <!-- Original: (22).  The page prints no integral sign between the sum and |f_nu(x)|^2 dx; a reader has pencilled one in, with limits 1 and 0.  Kept as printed. -->
+                    <md>
+                        <mrow xml:id="weyl-1916-eq-22" number="yes">C_n \leq \frac{1}{\varepsilon^2} \cdot \sum_{\nu=n+1}^{\infty} |f_\nu(x)|^2\, dx = \frac{J_n}{\varepsilon^2}.</mrow>
+                    </md>
+                    Von den Mengen <m>\mathfrak{E}_1, \mathfrak{E}_2, \mathfrak{E}_3, \cdots</m> enthält jede die folgende ganz in sich. Ihr gemeinsamer Bestandteil <m>\lim\limits_{n=\infty} \mathfrak{E}_n = \mathfrak{E}</m> hat, da <m>\lim\limits_{n=\infty} J_n = 0</m> ist, zufolge <xref ref="weyl-1916-eq-22"/> das Maß 0. Für jeden Punkt <m>x</m> der Komplementärmenge gibt es einen Index, von dem ab alle <m>|f_n(x)|</m> kleiner als <m>\varepsilon</m> sind. Für ein solches <m>x</m> ist also
+                    <md>
+                        <mrow>\operatorname*{lim\,sup.}_{n=\infty} |f_n(x)| \leq \varepsilon.</mrow>
+                    </md>
+                    Indem man für <m>\varepsilon</m> der Reihe nach etwa <m>\frac{1}{2}, \frac{1}{3}, \frac{1}{4}, \cdots</m> setzt, gelangt man zum Beweis des Lemmas.
+                </p>
+            </proof>
+        </lemma>
+        <!-- page 346 (PDF 36) -->
+        <p>
+            Wir betrachten hier die Funktionen
+            <md>
+                <mrow>f_n(x) = \frac{1}{n} \sum_{h=1}^{n} e(l_h x).</mrow>
+            </md>
+            Für diese haben wir
+            <md>
+                <mrow>\int_0^1 |f_n(x)|^2\, dx = \frac{1}{n^2} \sum_{h,k=1}^{n} \int_0^1 e(l_h x - l_k x)\, dx = \frac{1}{n}.</mrow>
+            </md>
+            Die direkte Anwendung unseres <xref ref="weyl-1916-lemma-integral" text="custom">Lemmas</xref> ist wegen der Divergenz der harmonischen Reihe <m>\sum \frac{1}{n}</m> unmöglich. Wählen wir aber aus den ganzen Zahlen <m>n</m> die Quadratzahlen aus, so kommt
+            <md>
+                <mrow>\lim_{n=\infty} f_{n^2}(x) = 0</mrow>
+            </md>
+            außer für solche Werte <m>x</m>, die einer gewissen Menge <m>\mathfrak{A}</m> vom Maße 0 angehören. Ist <m>n</m> eine beliebige ganze Zahl, so bestimme man die ganze Zahl <m>\nu</m> mittels der Bedingung:
+            <md>
+                <mrow>\nu^2 \leq n \lt (\nu + 1)^2.</mrow>
+            </md>
+            Dann ist
+            <md>
+                <mrow>|n f_n(x) - \nu^2 f_{\nu^2}(x)| \leq 2\nu, \quad \left| f_n(x) - \frac{\nu^2}{n} f_{\nu^2}(x) \right| \leq \frac{2}{\sqrt{n}},</mrow>
+            </md>
+            also wird für alle nicht zu <m>\mathfrak{A}</m> gehörigen <m>x</m> auch
+            <md>
+                <mrow>\lim_{n=\infty} f_n(x) = 0.</mrow>
+            </md>
+            Gehört weder <m>x</m> noch <m>2x</m> noch <m>3x, \cdots</m> zu der (mit der Periode 1 sich wiederholenden) Menge <m>\mathfrak{A}</m>, so ist
+            <md>
+                <mrow>\lim_{n=\infty} f_n(mx) = 0</mrow>
+            </md>
+            für jede ganze Zahl <m>m \neq 0</m>. Für eine solche Zahl <m>x</m> genügen die Größen
+            <md>
+                <mrow>l_1 x, l_2 x, l_3 x, \cdots</mrow>
+            </md>
+            mod. 1 dem Gesetz der gleichmäßig dichten Verteilung.
+        </p>
+        <p>
+            Setzen wir mit Bezug auf die ganzen Zahlen <m>l_n</m> nur voraus, daß<!-- A speck after "daß" looks like a full stop; not transcribed. -->
+            <md>
+                <mrow>l_1 \leq l_2 \leq l_3 \leq \cdots</mrow>
+            </md>
+            ist, so kommt
+            <md>
+                <mrow>\int_0^1 |f_n(x)|^2\, dx = \frac{h_1^2 + h_2^2 + \cdots + h_m^2}{n^2},</mrow>
+            </md>
+            wenn von den Zahlen <m>l_1, l_2, \cdots, l_n</m> die ersten <m>h_1</m> untereinander gleich sind, dann die darauf folgenden <m>h_2</m>, usw., und schließlich die letzten <m>h_m</m>
+            <!-- page 347 (PDF 37) -->
+            miteinander übereinstimmen. Bezeichnet <m>h^{(n)}</m> die größte unter den Zahlen <m>h_1, h_2, \cdots, h_m</m>, so ist
+            <md>
+                <mrow>h_1^2 + h_2^2 + \cdots + h_m^2 \leq h^{(n)}(h_1 + h_2 + \cdots + h_m) = h^{(n)} \cdot n,</mrow>
+            </md>
+            also
+            <md>
+                <mrow>\int_0^1 |f_n(x)|^2\, dx \leq \frac{h^{(n)}}{n}.</mrow>
+            </md>
+            Die frühere Annahme <m>h^{(n)} = 1</m> ersetze ich jetzt durch die viel allgemeinere, daß zwei positive Zahlen <m>\varepsilon</m> und <m>c</m> existieren sollen, so daß
+            <md>
+                <mrow>h^{(n)} \leq \frac{c \cdot n}{(\lg n)^{1+\varepsilon}}</mrow>
+            </md>
+            ist. Dann ist unsere obige Schlußweise immer noch anwendbar. Wir wählen aus der Reihe der ganzen Zahlen <m>n</m> etwa diese aus:
+            <md>
+                <mrow>n_\nu = \left[ e^{\nu^{1-b}} \right], \quad b = \frac{\varepsilon}{2 + \varepsilon} \qquad (\nu = 1, 2, 3, \cdots)</mrow>
+            </md>
+            und haben
+            <md>
+                <mrow>\int_0^1 |f_{n_\nu}(x)|^2\, dx \leq \frac{c}{\nu^{1+b}}.</mrow>
+            </md>
+            Folglich ist, abgesehen von Werten <m>x</m> im Intervall <m>01</m>, die einer Ausnahmemenge <m>\mathfrak{A}</m> vom Maße 0 angehören,
+            <md>
+                <mrow>\lim_{\nu=\infty} f_{n_\nu}(x) = 0.</mrow>
+            </md>
+            Ist <m>n</m> eine beliebige ganze Zahl, so bestimmen wir <m>\nu</m> durch die Bedingung
+            <md>
+                <mrow>n_\nu \leq n \lt n_{\nu+1}</mrow>
+            </md>
+            und finden
+            <md>
+                <mrow>\left| f_n(x) - \frac{n_\nu}{n} f_{n_\nu}(x) \right| \leq \frac{n_{\nu+1} - n_\nu}{n} \leq \frac{n_{\nu+1}}{n_\nu} - 1.</mrow>
+            </md>
+            Da
+            <md>
+                <mrow>(\nu + 1)^{1-b} - \nu^{1-b} \lt \nu^{-b} \qquad (0 \lt b \lt 1)</mrow>
+            </md>
+            ist, gilt
+            <md>
+                <mrow>\frac{n_{\nu+1}}{n_\nu} - 1 \lt e^{\nu^{-b}} - 1, \quad \lim_{\nu=\infty} \left\{ \frac{n_{\nu+1}}{n_\nu} - 1 \right\} = 0.</mrow>
+            </md>
+            Mithin ist außer in <m>\mathfrak{A}</m>:
+            <md>
+                <mrow>\lim_{n=\infty} f_n(x) = 0.</mrow>
+            </md>
+            Im gegenwärtigen Fall gilt demnach wiederum das Gesetz der gleichmäßigen Verteilung für <q>fast alle</q> <m>x</m>.
+        </p>
+        <p>
+            Indem wir <m>x</m> durch <m>\frac{x}{m}</m> (<m>m</m> eine ganze positive Zahl) ersetzen, gehen wir zu dem Fall über, in welchem die <m>l_n</m> gebrochene Zahlen mit einem gemeinsamen endlichen Generalnenner <m>m</m> sind.
+        </p>
+        <!-- page 348 (PDF 38) -->
+        <p>
+            Endlich sei
+            <md>
+                <mrow>\lambda_1 \leq \lambda_2 \leq \lambda_3 \leq \cdots</mrow>
+            </md>
+            irgend eine ins Unendliche wachsende Folge reeller Zahlen; wir nehmen an, daß das Wachstum von <m>\lambda</m> als Funktion des Index nicht all zu schwach ist, daß nämlich zwei positive Zahlen <m>\varepsilon</m> und <m>c</m> von folgender Art existieren: wächst der Index von <m>n</m> ab um <m>\frac{n}{(\lg n)^{1+\varepsilon}}</m>, so hat <m>\lambda</m> mindestens um <m>c</m> zugenommen. Die reelle Veränderliche <m>x</m> beschränken wir auf irgend ein endliches Intervall <m>|x| \leq A</m>. Wir wählen eine willkürliche ganze positive Zahl <m>m</m> und ordnen jedem <m>\lambda_n</m> denjenigen Bruch <m>l_n</m> mit dem Nenner <m>m</m> zu, der sich von <m>\lambda_n</m> um höchstens <m>\frac{1}{2m}</m> unterscheidet. Unter den <m>n</m> ersten Zahlen <m>l_n</m> läßt sich dann gewiß keine Gruppe von mehr als <m>\frac{n}{(\lg n)^{1+\varepsilon}}</m> untereinander gleichen herausfinden <m>\left(\text{sobald } m \gt \frac{1}{c}\right)</m>. Folglich ist für alle <m>x</m> bis auf eine Menge <m>\mathfrak{A}_m</m> vom Maße 0:
+            <md>
+                <mrow>\lim_{n=\infty} \frac{1}{n} \sum_{h=1}^{n} e(l_h x) = 0.</mrow>
+            </md>
+            Da
+            <md>
+                <mrow>|e(x_1) - e(x_2)| \leq 2\pi |x_1 - x_2|</mrow>
+            </md>
+            ist, gilt
+            <md>
+                <mrow>\left| \frac{1}{n} \sum_{h=1}^{n} e(\lambda_h x) - \frac{1}{n} \sum_{h=1}^{n} e(l_h x) \right| \leq \frac{A\pi}{m},</mrow>
+            </md>
+            also für alle nicht in <m>\mathfrak{A}_m</m> gelegenen Werte <m>x</m>:
+            <md>
+                <mrow>\operatorname*{lim\,sup.}_{n=\infty} \frac{1}{n} \left| \sum_{h=1}^{n} e(\lambda_h x) \right| \leq \frac{A\pi}{m}.</mrow>
+            </md>
+            Bilden wir die Menge <m>\mathfrak{A}</m>, zu welcher ein Punkt <m>x</m> im Intervall <m>-A \cdots +A</m> dann und nur dann gehört, falls er in <em>allen</em> Mengen <m>\mathfrak{A}_m</m> (<m>m = 1, 2, 3, \cdots</m>), endlich viele ausgenommen, angetroffen wird, so hat <m>\mathfrak{A}</m> das Maß 0, und für alle nicht zu <m>\mathfrak{A}</m> gehörigen Werte <m>x</m> besteht die Limesgleichung
+            <md>
+                <mrow>\lim_{n=\infty} \frac{1}{n} \sum_{h=1}^{n} e(\lambda_h x) = 0.</mrow>
+            </md>
+            Damit ist bewiesen:
+        </p>
+        <!-- Original: Satz 21. -->
+        <theorem xml:id="weyl-1916-satz-21">
+            <statement>
+                <p>
+                    Es sei <m>\lambda_1, \lambda_2, \lambda_3, \cdots</m> irgend eine Folge reeller Zahlen; zu <m>\lambda</m> als Funktion des Index mögen zwei positive Konstanten <m>\varepsilon</m> und <m>c</m> derart existieren, daß jedesmal, wenn der Index von <m>n</m> ab um mehr als <m>\frac{n}{(\lg n)^{1+\varepsilon}}</m>
+                    <!-- page 349 (PDF 39) -->
+                    wächst, <m>\lambda</m> um wenigstens <m>c</m> zugenommen hat. Ist <m>x</m> dann eine reelle Zahl, die nicht einer gewissen Ausnahmemenge vom Maße 0 angehört, so liegt die Reihe der Größen
+                    <md>
+                        <mrow>\lambda_1 x, \lambda_2 x, \lambda_3 x, \cdots</mrow>
+                    </md>
+                    mod. 1 überall gleich dicht.<!-- Original: footnote *), PDF 39 --><fn xml:id="weyl-1916-fn-towler">Für den Fall <m>\lambda_n = a^n</m> (<m>a</m> eine ganze positive Zahl) wurde dies, in noch wesentlich schärferer Form, von den Herren Hardy und Littlewood bewiesen, <pubtitle>Act. Math.</pubtitle> 37, S. 188ff.<!-- "188": the last digit could be 3 or 8 in this type; at 1000 dpi it matches the 8 before it (PDF 39). --> Die allgemeine Frage ist, unabhängig von mir, von Herrn Towler, einem Schüler der Herren Hardy und Littlewood, in den Londoner <pubtitle>Proceedings</pubtitle> weiter verfolgt worden.</fn>
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 8. -->
+    <section xml:id="weyl-1916-sec-8">
+        <title>Anhang. Über geschlossene Euklidische Räume</title>
+        <p>
+            Unter einem geschlossenen Euklidischen Raum verstanden wir eine geschlossene <m>p</m>-dimensionale Mannigfaltigkeit<!-- Original: footnote **), PDF 39 --><fn xml:id="weyl-1916-fn-analysis-situs">Betreffs der in diesem Anhang verwendeten Analysis-situs-Begriffe muß ich auf mein Buch <q><pubtitle>Die Idee der Riemannschen Fläche</pubtitle></q> (namentlich § 4 und § 9) verweisen. Ich benutze die Gelegenheit, um an dem Inhalt des § 4 dieses Buches zwei kleine Korrekturen vorzunehmen: 1) Bei der Definition des Begriffs der zweidimensionalen Mannigfaltigkeit ist (worauf ich durch freundliche Mitteilung des Herrn O. Veblen aufmerksam gemacht wurde) vergessen, die hernach immerfort benutzte Tatsache: <q>Zu irgend zwei Umgebungen eines Punktes existiert stets eine Umgebung, welche in beiden enthalten ist</q> ausdrücklich als Forderung auszusprechen. 2) Die Behauptungen auf S. 19 über das stetige Abbild einer abgeschlossenen Menge sind zu beschränken auf <q>ganz im Endlichen gelegene</q> Mengen; die Eigenschaft einer Menge <m>\mathfrak{E}</m>, ganz im Endlichen zu liegen, läßt sich kaum anders beschreiben als durch die Aussage, daß jede aus unendlichvielen Punkten bestehende Teilmenge von <m>\mathfrak{E}</m> eine Verdichtungsstelle besitzen soll. <mdash/> Betreffs des Zusammenhanges des Problems der Nichteuklidischen Raumformen mit der Riemannschen Funktionentheorie vgl. P. Koebe, <pubtitle>Annali di Matematica</pubtitle> Ser. III, 21 (Lagrange-Festband), S. 57ff.</fn> von der Beschaffenheit, daß in der Umgebung jedes Punktes die Euklidische Geometrie gilt.
+        </p>
+        <p>
+            Es sei im gewöhnlichen <m>p</m>-dimensionalen Raum, in welchem jedes System reeller Zahlen <m>(x_1, x_2, \cdots, x_p)</m> einen Punkt bedeutet, eine diskontinuierliche Gruppe <m>\Gamma</m> Euklidischer Bewegungen gegeben; <m>\Gamma</m> besitze einen endlichen Fundamentalbereich und enthalte keine reinen Drehungen. Faßt man jedes System hinsichtlich <m>\Gamma</m> äquivalenter Punkte des gewöhnlichen Raumes als einen einzigen <q>Punkt</q> einer neuen Mannigfaltigkeit <m>\mathfrak{K}_\Gamma</m> auf, so ist <m>\mathfrak{K}_\Gamma</m> in unserm Sinne offenbar ein geschlossener Euklidischer Raum; ich bezeichne ihn als einen (als den zu der Gruppe <m>\Gamma</m> gehörigen) <em>Kristall</em>. Wir wollen in diesem Anhang beweisen:
+        </p>
+        <!-- Original: Satz 22. -->
+        <theorem xml:id="weyl-1916-satz-22">
+            <statement>
+                <p>
+                    Jeder geschlossene Euklidische Raum ist ein Kristall.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Nach einem allgemeinen von Bieberbach bewiesenen Satze<!-- Original: footnote ***), PDF 39 --><fn xml:id="weyl-1916-fn-bieberbach"><articletitle>Über die Bewegungsgruppen der Euklidischen Räume</articletitle>, <pubtitle>Math. Ann.</pubtitle> 70 (1911), S. 333. Vgl. auch Frobenius, <pubtitle>Ber. d. K. Preuß. Akad. d. Wissensch.</pubtitle> 1911, S. 663.<!-- "Preuß": the ß is set raised and broken in the print. --></fn> enthält
+            <!-- page 350 (PDF 40) -->
+            jede Bewegungsgruppe <m>\Gamma</m> von der oben geforderten Art <m>p</m> unabhängige Translationen, aus denen sich alle in <m>\Gamma</m> enthaltenen Translationen zusammensetzen lassen. Sorgt man durch affine Transformation der Koordinaten <m>(x_1, x_2, \cdots, x_p)</m> dafür, daß dies die Translationen
+            <md>
+                <mrow>(1, 0 \cdots, 0); \ (0, 1, \cdots, 0); \ \cdots; \ (0, 0, \cdots, 1)</mrow>
+            </md>
+            sind, so werden Punkte <m>x</m>, die im <m>\mathfrak{R}_p</m> zusammenfallen, auch in <m>\mathfrak{K}_\Gamma</m> identisch: im <m>\mathfrak{R}_p</m> wird <m>\Gamma</m> zu einer aus endlich vielen linearen ganzzahligen unimodularen Transformationen bestehenden Gruppe<!-- Original: footnote *), PDF 40 --><fn xml:id="weyl-1916-fn-translationen">Die Gruppe <m>\mathrm{T}</m> der in <m>\Gamma</m> enthaltenen Translationen ist eine invariante Untergruppe von <m>\Gamma</m>. In der Symbolik der Gruppentheorie ist <m>\Gamma_0 = \Gamma : \mathrm{T}</m>.</fn> <m>\Gamma_0</m>, und man kann <m>\mathfrak{K}_\Gamma</m> dadurch aus <m>\mathfrak{R}_p</m> erzeugen, daß man immer diejenigen endlich vielen Punkte, welche hinsichtlich <m>\Gamma_0</m> äquivalent sind, an eine Stelle zusammenfallen läßt. Das ist die Behauptung, die wir in <xref ref="weyl-1916-sec-2" text="custom">§ 2</xref> aufgestellt haben.
+        </p>
+        <p>
+            Um aber zu erkennen, daß jeder geschlossene Euklidische Raum <m>\mathfrak{R}</m> ein Kristall ist, verfahren wir so: Ist <m>\mathfrak{p}</m> irgend ein Punkt von <m>\mathfrak{R}</m>, so ist für hinreichend kleine <m>r</m> das Innere der Kugel um <m>\mathfrak{p}</m> vom Radius <m>r</m> (d. i. die Gesamtheit derjenigen Punkte, die mit <m>\mathfrak{p}</m> durch geradlinige Strecken verbunden werden können, deren Länge <m>\lt r</m> ist,) eine Umgebung von <m>\mathfrak{p}</m>, die sich umkehrbar eindeutig und kongruent abbilden läßt auf das Innere einer Kugel im gewöhnlichen Euklidischen Raum vom Radius <m>r</m>. Für beliebig große <m>r</m> jedoch kann das nicht der Fall sein, weil <m>\mathfrak{R}</m> ein geschlossener Raum ist. Es gibt demnach eine bestimmte positive Zahl <m>r(\mathfrak{p})</m>, welche diejenigen <m>r (\leq r(\mathfrak{p}))</m>, für welche eine solche Abbildung möglich ist, scheidet von denen, für die das nicht der Fall ist. <m>r(\mathfrak{p})</m> ist als Funktion des Punktes <m>\mathfrak{p}</m> stetig. Sobald nämlich <m>\mathfrak{q}</m> in hinreichender Nähe des Punktes <m>\mathfrak{p}</m> liegt, ist offenbar <m>|r(\mathfrak{q}) - r(\mathfrak{p})|</m> höchstens gleich der gegenseitigen Entfernung der beiden Punkte <m>\mathfrak{p}</m>, <m>\mathfrak{q}</m>. Mithin hat <m>r(\mathfrak{p})</m> (als stetige positive Funktion auf einer geschlossenen Mannigfaltigkeit) ein <em>positives</em> Minimum <m>r_0</m>. Damit ist gezeigt: Im Innern einer Kugel vom Radius <m>r_0</m> in <m>\mathfrak{R}</m> gilt immer die Euklidische Geometrie, wo auch der Mittelpunkt der Kugel gelegen sein mag. Insbesondere ergibt sich daraus, daß jede der beiden Hälften, in die eine gerade Linie in <m>\mathfrak{R}</m> durch einen ihrer Punkte zerfällt, eine unendliche Länge besitzt (was natürlich nicht ausschließt, daß sie eine geschlossene, unendlich oft durchlaufene Kurve ist). Denn sind wir bei Durchlaufung der Geraden bis zu einem bestimmten Punkte gelangt, so geht die Gerade von dort aus in der betreffenden Richtung noch mindestens um ein Stück von der Länge <m>r_0</m> weiter.
+        </p>
+        <p>
+            Wir wählen jetzt einen festen Punkt <m>\mathfrak{p}_0</m> in <m>\mathfrak{R}</m> und in ihm ein geradliniges rechtwinkliges Koordinatenkreuz. Ist <m>\gamma</m> eine beliebige von <m>\mathfrak{p}_0</m> ausgehende, in <m>\mathfrak{p}</m> endigende Kurve in <m>\mathfrak{R}</m>, so können wir dieses Achsenkreuz
+            <!-- page 351 (PDF 41) -->
+            mit seinem Nullpunkt so auf <m>\gamma</m> entlang schieben, daß sich die Achsen beständig parallel bleiben. Die nach diesen Achsen genommenen Komponenten der gesamten Translation, die dabei der Nullpunkt erfährt, während er von <m>\mathfrak{p}_0</m> nach <m>\mathfrak{p}</m> gleitet, die <q>Translationskomponenten längs <m>\gamma</m></q>, seien <m>x_1, x_2, \cdots, x_p</m>. (Sie brauchen keineswegs <m>= 0</m> zu sein, wenn die Kurve <m>\gamma</m> zum Ausgangspunkte zurückkehrt.) Ich sage: jede von <m>\mathfrak{p}_0</m> ausgehende Kurve <m>\gamma</m> definiert einen <q>Punkt</q> <m>\bar{\mathfrak{p}}</m> der neuen Mannigfaltigkeit <m>\overline{\mathfrak{R}}</m>, der <q>über dem Endpunkt <m>\mathfrak{p}</m> von <m>\gamma</m> liegt</q>; und zwar sollen zwei verschiedene Kurven <m>\gamma</m>, <m>\gamma'</m>, die von <m>\mathfrak{p}_0</m> ausgehen und in demselben Punkte <m>\mathfrak{p}</m> enden, nur dann den gleichen Punkt <m>\bar{\mathfrak{p}}</m> über <m>\mathfrak{p}</m> definieren, wenn die Translationskomponenten längs <m>\gamma</m> den gleichen Wert haben wie die längs <m>\gamma'</m>. Ist <m>\bar{\mathfrak{p}}</m> ein durch <m>\gamma</m> definierter, über <m>\mathfrak{p}</m> gelegener Punkt und <m>\mathsf{K}</m> das Innere einer Kugel um <m>\mathfrak{p}</m> als Mittelpunkt, deren Radius <m>\leq r_0</m> ist, so hänge ich an <m>\gamma</m> alle möglichen von <m>\mathfrak{p}</m> ausgehenden, in <m>\mathsf{K}</m> verlaufenden Kurven <m>\gamma_1</m> an; die durch die sämtlichen so entstehenden Kurvenzüge <m>\gamma + \gamma_1</m> definierten Punkte sollen eine <q>Umgebung</q> <m>\overline{\mathsf{K}}</m> von <m>\bar{\mathfrak{p}}</m> bilden. Da laut dieser Festsetzung über jedem Punkte von <m>\mathsf{K}</m> nur ein einziger Punkt von <m>\overline{\mathsf{K}}</m> liegt, so haben wir damit einen unverzweigten Überlagerungsraum <m>\overline{\mathfrak{R}}</m> über <m>\mathfrak{R}</m> konstruiert. Dieser Überlagerungsraum ist <q>regulär</q>; d. h. von zwei Kurven in <m>\overline{\mathfrak{R}}</m>, die im Grundraum <m>\mathfrak{R}</m> die gleiche <q>Spurkurve</q> besitzen, kommt es niemals vor, daß die eine offen, die andere geschlossen ist. Sind daher <m>\bar{\mathfrak{p}}_1</m>, <m>\bar{\mathfrak{p}}_1'</m> zwei Punkte in <m>\overline{\mathfrak{R}}</m>, die <q>sich decken</q>, d. h. über demselben Punkte <m>\mathfrak{p}_1</m> von <m>\mathfrak{R}</m> liegen, so gibt es eine einzige umkehrbar eindeutige stetige Abbildung von <m>\overline{\mathfrak{R}}</m> in sich, bei der jeder Punkt von <m>\overline{\mathfrak{R}}</m> in einen ihn deckenden übergeht (<q>Decktransformation</q>), <m>\bar{\mathfrak{p}}_1</m> aber insbesondere in <m>\bar{\mathfrak{p}}_1'</m>. Die Decktransformationen bilden eine diskontinuierliche Gruppe <m>\Gamma_{\mathfrak{R}}</m>. Die Längenmessung überträgt sich von <m>\mathfrak{R}</m> auf <m>\overline{\mathfrak{R}}</m>; die Decktransformationen sind kongruente Abbildungen von <m>\overline{\mathfrak{R}}</m> in sich.
+        </p>
+        <p>
+            Jedem Punkte <m>\bar{\mathfrak{p}}</m> in <m>\overline{\mathfrak{R}}</m> entsprechen eindeutig <m>p</m> Zahlen <m>x_1, x_2, \cdots, x_p</m>, nämlich die Translationskomponenten längs derjenigen Kurve, welche <m>\bar{\mathfrak{p}}</m> definierte, und damit ein Punkt <m>(x) = (x_1, x_2, \cdots, x_p)</m> im Euklidischen Raum <m>R</m> mit den rechtwinkligen Koordinaten <m>x_i</m>. Die Abbildung <m>\bar{\mathfrak{p}} \rightarrow (x)</m> ist eindeutig, stetig, längentreu. Wir wechseln die Auffassung, indem wir nunmehr übereinkommen, <m>\bar{\mathfrak{p}}</m> als einen über dem Punkte <m>(x)</m> von <m>R</m> gelegenen Punkt zu betrachten. Dadurch verwandelt sich <m>\overline{\mathfrak{R}}</m> in einen <em>unverzweigten</em> Überlagerungsraum über <m>R</m>. Derselbe ist <em>unbegrenzt</em>. Über dem Nullpunkt in <m>R</m> liegt nämlich gewiß ein Punkt <m>\bar{\mathfrak{p}}_0</m> von <m>\overline{\mathfrak{R}}</m>. Wir ziehen vom Nullpunkte aus eine beliebige Halbgerade <m>g</m> in <m>R</m> und verfolgen auf <m>\overline{\mathfrak{R}}</m> einen stetig veränderlichen Punkt <m>\bar{\mathfrak{p}}</m>, der von <m>\bar{\mathfrak{p}}_0</m> ausgeht und dessen
+            <!-- page 352 (PDF 42) -->
+            Spurpunkt in <m>R</m> diese Gerade durchläuft (Weierstraß' Prinzip der analytischen Fortsetzung); dadurch erhalten wir eine eindeutig bestimmte Kurve <m>\bar{\gamma}</m> auf <m>\overline{\mathfrak{R}}</m> über <m>g</m>. Es ist unmöglich, daß man auf <m>\overline{\mathfrak{R}}</m> gegen einen <q>kritischen Punkt</q>, eine <q>Grenze</q> läuft; denn von jedem Punkte aus, zu dem man gelangt ist, kann man auf <m>g</m> noch mindestens um ein Stück von der Länge <m>r_0</m> weiter fortschreiten. Da mithin <m>\overline{\mathfrak{R}}</m> relativ zu <m>R</m> unverzweigt und unbegrenzt ist <em>und der gewöhnliche Euklidische Raum einfachen Zusammenhang besitzt</em>, muß <m>\overline{\mathfrak{R}}</m> überall genau einblättrig über <m>R</m> sich hinziehen, d. h. <m>\overline{\mathfrak{R}}</m> <em>ist durch die Beziehung <m>\bar{\mathfrak{p}} \rightarrow (x)</m> umkehrbar eindeutig und kongruent auf den Euklidischen Raum <m>R</m></em> abgebildet. Vermöge dieser Abbildung erscheint die Gruppe <m>\Gamma_{\mathfrak{R}}</m> der Decktransformationen von <m>\overline{\mathfrak{R}}</m> (relativ zu <m>\mathfrak{R}</m>) als eine diskontinuierliche Bewegungsgruppe <m>\Gamma</m> in <m>R</m>, und <m>\mathfrak{R}</m> selber ist umkehrbar eindeutig, stetig und längentreu auf den Kristall <m>\mathfrak{K}_\Gamma</m> abgebildet. Wenn <m>\mathfrak{R}</m> geschlossen ist, muß dies auch von <m>\mathfrak{K}_\Gamma</m> gelten, d. h. die Gruppe <m>\Gamma</m> muß einen endlichen Fundamentalbereich besitzen. Damit ist unser Beweis zu Ende geführt.
+        </p>
+        <!-- The place and date that close the article, set as a paragraph of their own. -->
+        <p>
+            Zürich, den 13. Juli 1914.
+        </p>
+    </section>
 </chapter>

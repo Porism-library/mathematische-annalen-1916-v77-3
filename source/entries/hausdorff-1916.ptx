@@ -1,8 +1,225 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="hausdorff-1916" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Die Mächtigkeit der Borelschen Mengen</title>
+    <!-- Byline as printed: "Von F. Hausdorff in Greifswald." -->
     <author>F. Hausdorff</author>
+
+    <!-- page 430 (PDF 120) -->
+    <!-- The article has no numbered sections. The class labels (1), (2), ..., (ω), [1], [2], ... are names of classes of sets, not display numbers; they are kept as text at the start of their paragraphs. -->
     <p>
-        Not yet transcribed (printed pages 430-437).
+        Ein System von Mengen, dem auch die Summe
+        <md>
+            <mrow>M_\sigma = \mathfrak{S}(M_1, M_2, M_3, \cdots)</mrow>
+        </md>
+        von abzählbar vielen Mengen des Systems angehört, heiße ein <m>\sigma</m>-System; ein System, dem auch der Durchschnitt
+        <md>
+            <mrow>M_\delta = \mathfrak{D}(M_1, M_2, M_3, \cdots)</mrow>
+        </md>
+        von abzählbar vielen Mengen des Systems angehört, heiße ein <m>\delta</m>-System; ein System, das beide Eigenschaften hat, ein <m>(\sigma\delta)</m>-System. Wir bilden das kleinste <m>(\sigma\delta)</m>-System, dem alle <em>Gebiete</em><fn xml:id="hausdorff-1916-fn-1">Wie in meinem Buche: <pubtitle>Grundzüge der Mengenlehre</pubtitle> (Leipzig 1914), das ich unter der Abkürzung G. d. M. zitiere, verstehe ich unter einem Gebiet eine Menge, die nur innere Punkte hat (aber, im Gegensatz zum üblichen Sprachgebrauch, nicht notwendig zusammenhängend ist), also das Komplement einer abgeschlossenen Menge.</fn> angehören, und bezeichnen die Mengen dieses Systems als <em>Borelsche Mengen</em>. Wir wollen der Einfachheit wegen annehmen, daß es sich um Punktmengen in einem euklidischen Raume von beliebig vielen Dimensionen handelt (auf andere Räume, in denen unsere Betrachtungen gültig bleiben, wird an einigen Stellen hingewiesen); da man dann auch von Würfeln statt von Gebieten ausgehen kann, so haben die Borelschen Mengen, wenigstens die beschränkten und gewisse unbeschränkte unter ihnen,<fn xml:id="hausdorff-1916-fn-2">Nach der Maßtheorie von C. Carathéodory: <articletitle>Über das lineare Maß von Punktmengen</articletitle>, <pubtitle>Gött. Nachr.</pubtitle> (1914), die auch das Maß <m>\infty</m> zuläßt, sind alle Borelschen Mengen meßbar.</fn> ein Lebesguesches Maß und werden bekanntlich <q>im Borelschen Sinne meßbar</q> (mesurables <m>B</m>) genannt. Zu den Borelschen Mengen gehören der Reihe nach:
+    </p>
+    <p>
+        (1) die Gebiete <m>G</m>,
+    </p>
+    <p>
+        (2) die Durchschnitte <m>G_\delta</m> aus abzählbar vielen Gebieten (die Summen <m>G_\sigma</m> aus abzählbar vielen, ja sogar die Summen aus beliebig vielen Gebieten sind selbst wieder Gebiete),
+    </p>
+    <!-- page 431 (PDF 121) -->
+    <p>
+        (3) die Summen <m>G_{\delta\sigma}</m> aus abzählbar vielen Mengen <m>G_\delta</m> (die Durchschnitte <m>G_{\delta\delta}</m> aus solchen sind wieder Mengen <m>G_\delta</m>),
+    </p>
+    <p>
+        (4) die Durchschnitte <m>G_{\delta\sigma\delta}</m> aus abzählbar vielen Mengen <m>G_{\delta\sigma}</m> und so fort für endliche Indizes, dann weiter
+    </p>
+    <p>
+        <m>(\omega)</m> die Durchschnitte aus abzählbar vielen Mengen der Klassen (1) (2) (3) <m>\cdots</m>,
+    </p>
+    <p>
+        <m>(\omega + 1)</m> die Summen aus abzählbar vielen Mengen der Klasse <m>(\omega)</m> und so fort für transfinite Indizes der zweiten Cantorschen Zahlenklasse. Um dies Bildungsgesetz zu präzisieren, definieren wir also für jede Ordnungszahl <m>\alpha</m> (<m>1 \leq \alpha \lt \Omega</m>) durch Induktion folgendermaßen eine Mengenklasse <m>(\alpha)</m>:
+    </p>
+    <p>
+        Zur Klasse (1) gehören die Gebiete.
+    </p>
+    <p>
+        Für ungerades <m>\alpha = 2\beta + 1 \gt 1</m> gehören zur Klasse <m>(\alpha)</m> die Summen aus abzählbar vielen Mengen von niederen Klassen <m>(\xi)</m>, <m>\xi \lt \alpha</m>.
+    </p>
+    <p>
+        Für gerades <m>\alpha = 2\beta</m> gehören zur Klasse <m>(\alpha)</m> die Durchschnitte aus abzählbar vielen Mengen von niederen Klassen <m>(\xi)</m>, <m>\xi \lt \alpha</m>.
+    </p>
+    <p>
+        Die Mengen aller Klassen <m>(\alpha)</m> und nur diese sind die Borelschen Mengen. Jede Borelsche Menge gehört einer niedrigsten Klasse und dann allen folgenden an, da man ja
+        <md>
+            <mrow>M = \mathfrak{S}(M, M, M, \cdots) = \mathfrak{D}(M, M, M, \cdots)</mrow>
+        </md>
+        schreiben kann. Infolgedessen ist es offenbar erlaubt, jede ungerade Klasse <m>(\alpha) = (2\beta + 1)</m> für <m>\alpha \gt 1</m> aus den Summen und jede gerade Klasse <m>(\alpha) = (2\beta + 2)</m>, deren Index keine Limeszahl ist, aus den Durchschnitten von abzählbar vielen Mengen der <em>unmittelbar vorhergehenden</em> Klasse <m>(\alpha - 1)</m> zu bilden, wie wir oben bei Aufstellung der ersten Klassen getan haben; oder es ist auch, wie wir nachher tun wollen, erlaubt, jede <em>ungerade</em> Klasse <m>(\alpha)</m> aus den Summen von abzählbar vielen Mengen <em>gerader</em> Klassen <m>(\xi)</m> und jede <em>gerade</em> Klasse <m>(\alpha)</m> aus den Durchschnitten von abzählbar vielen Mengen <em>ungerader</em> Klassen <m>(\xi)</m> zu bilden (<m>\xi \lt \alpha</m>).
+    </p>
+    <p>
+        Man kann bei der Darstellung der Borelschen Mengen auch von <em>abgeschlossenen Mengen</em> statt von Gebieten ausgehen. Wir bilden die Klasse <m>[\alpha]</m> aus den <em>Komplementen</em> der Mengen der Klasse <m>(\alpha)</m>, so daß sich hier die folgenden Klassen ergeben:
+    </p>
+    <p>
+        [1] die abgeschlossenen Mengen <m>F</m>,
+    </p>
+    <p>
+        [2] die Summen <m>F_\sigma</m> aus abzählbar vielen abgeschlossenen Mengen,
+    </p>
+    <p>
+        [3] die Durchschnitte <m>F_{\sigma\delta}</m> aus abzählbar vielen Mengen <m>F_\sigma</m>,
+    </p>
+    <p>
+        [4] die Summen <m>F_{\sigma\delta\sigma}</m> aus abzählbar vielen Mengen <m>F_{\sigma\delta}</m>
+    </p>
+    <p>
+        usf.; man hat in allem Vorhergehenden nur die beiden Operationen Summe und Durchschnitt zu vertauschen. Diese Komplemente der Borelschen Mengen sind aber wieder die Borelschen Mengen, nur in einer etwas
+        <!-- page 432 (PDF 122) -->
+        anderen Klasseneinteilung; denn da jedes <m>F</m> ein <m>G_\delta</m> und jedes <m>G</m> ein <m>F_\sigma</m> ist (das gilt in jedem metrischen Raume; G. d. M., S. 306), so ist die Klasse <m>[\alpha]</m> in der Klasse <m>(\alpha + 1)</m> und die Klasse <m>(\alpha)</m> in der Klasse <m>[\alpha + 1]</m> enthalten.
+    </p>
+    <p>
+        <em>Summe</em> und <em>Durchschnitt</em> von zwei (oder endlich vielen) Mengen der Klasse <m>(\alpha)</m> ist wieder von dieser Klasse. Wenn diese Eigenschaft nämlich einem System von Mengen <m>M</m> zukommt, so kommt sie auch den Mengen <m>M_\sigma</m> und den Mengen <m>M_\delta</m> zu; sie überträgt sich also von den Gebieten auf alle folgenden Klassen. In diesem Falle kann man die <m>M_\sigma</m> als Summen <em>aufsteigender</em> Mengenfolgen darstellen, d. h.
+        <md>
+            <mrow>M_\sigma = \mathfrak{S}(M_1, M_2, M_3, \cdots), \quad M_1 \leq M_2 \leq M_3 \leq \cdots</mrow>
+        </md>
+        annehmen, indem man andernfalls <m>M_n</m> durch <m>\mathfrak{S}(M_1, M_2, \cdots, M_n)</m> ersetzt, welche Summe wieder ein <m>M</m> ist; ebenso die <m>M_\delta</m> als Durchschnitte absteigender Mengenfolgen. Die <em>Differenz</em><!-- The last letter of the italic word looks like an s on the page (as in "letzten", PDF 126); read as the italic z. --> zweier Mengen der Klasse <m>(\alpha)</m> ist Durchschnitt einer Menge der Klasse <m>(\alpha)</m> mit einer Menge der Klasse <m>[\alpha]</m>, also Durchschnitt von zwei speziellen Mengen der Klasse <m>(\alpha + 1)</m>, demnach selbst von der Klasse <m>(\alpha + 1)</m>, übrigens ebenso von der Klasse <m>[\alpha + 1]</m>. Alles dies gilt auch von den Komplementklassen <m>[\alpha]</m>.
+    </p>
+    <p>
+        Man kann die Frage aufwerfen, ob die wiederholte Summen- und Durchschnittsbildung wirklich zu immer neuen Mengen führt; es könnte ja sein, daß schon eine bestimmte Klasse <m>(\alpha)</m> ein <m>(\sigma\delta)</m>-System ist, so daß alle Borelschen Mengen in Wahrheit von dieser oder noch geringerer Klasse wären. Das hängt natürlich von dem Raume ab, dem unsere Mengen angehören; in einem Raum mit nur abzählbar vielen Punkten wäre jede Punktmenge höchstens abzählbar, also ein <m>F_\sigma</m>. Im euklidischen Raum existieren aber Borelsche Mengen von beliebig hoher Klasse, die sich nicht auf solche niederer Klasse reduzieren: das geht aus dem Zusammenhang<fn xml:id="hausdorff-1916-fn-3">H. Lebesgue, <articletitle>Sur les fonctions représentables analytiquement</articletitle>, <pubtitle>Journ. de Math.</pubtitle> (6) 1 (1905); W. H. Young, <articletitle>On functions and their associated sets of points</articletitle>, <pubtitle>Proc. London Math. Soc.</pubtitle> (2) 12 (1912).<!-- The digits of "12" and "1912" are worn on the page; read at their sensible values. --></fn> der Borelschen Mengen mit den Baireschen Funktionen und aus dem (a. a. O. bewiesenen) Satz von H. Lebesgue hervor, daß es Bairesche Funktionen beliebig hoher Klasse gibt, die sich nicht auf solche niederer Klasse reduzieren.
+    </p>
+    <p>
+        Um ein paar Beispiele von (linearen) Borelschen Mengen zu nennen: die Menge der rationalen Zahlen ist ein <m>F_\sigma</m>, aber kein <m>G_\delta</m>, da sonst auch ihr Komplement ein <m>F_\sigma</m> und beide von erster Kategorie wären; die Funktion <m>f(x)</m>, die für rationales <m>x</m> gleich 1, für irrationales gleich 0 ist, ist eine Bairesche Funktion zweiter und nicht geringerer Klasse, d. h. sie ist zweifacher <em>Limes</em> (<em>Limes</em> von <em>Limites</em>) stetiger Funktionen, aber nicht
+        <!-- page 433 (PDF 123) -->
+        einfacher. Die Menge der irrationalen Zahlen, in deren Kettenbruchentwicklung die Teilnenner nach <m>\infty</m> divergieren, ist ein <m>F_{\sigma\delta}</m>, aber kein <m>G_{\delta\sigma}</m>; die Funktion, die in dieser Menge <m>= 1</m> und sonst <m>= 0</m> ist, ist eine Bairesche Funktion dritter und nicht geringerer Klasse<fn xml:id="hausdorff-1916-fn-4">R. Baire, <articletitle>Sur la représentation des fonctions discontinues</articletitle>, <pubtitle>Acta Math.</pubtitle> 30 (1906).</fn>.
+    </p>
+    <p>
+        Wir kommen nun zum Zweck dieser Mitteilung, nämlich zum Beweis des Satzes:
+    </p>
+    <!-- Original: unnumbered theorem, set in bold type without a heading -->
+    <theorem xml:id="hausdorff-1916-thm">
+        <statement>
+            <p>
+                Jede Borelsche Menge ist entweder endlich oder abzählbar oder von der Mächtigkeit des Kontinuums.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Dies war bisher für die abgeschlossenen Mengen <m>F</m> durch G. Cantor, für die Gebietsdurchschnitte <m>G_\delta</m> durch W. H. Young bekannt; ich hatte es (G. d. M., S. 465) noch für die <m>G_{\delta\sigma\delta}</m> bewiesen, wonach es für die <m>G_{\delta\sigma\delta\sigma}</m> trivial ist. Insgesamt ergibt dies die Gültigkeit des Satzes für die Mengen
+        <md>
+            <mrow>G,\ G_\delta,\ G_{\delta\sigma},\ G_{\delta\sigma\delta},\ G_{\delta\sigma\delta\sigma} \quad \text{und} \quad F,\ F_\sigma,\ F_{\sigma\delta},\ F_{\sigma\delta\sigma}</mrow>
+        </md>
+        bis zu den Klassen (5) und [4], also z. B. auch für Differenzen von zwei Mengen aus den Klassen bis (4) und [4]. Das obige Theorem, für die Borelschen Mengen aller Klassen mit endlichem oder unendlichem Index gültig, ist also eine sehr weitgehende Verallgemeinerung der bisher bekannten Mächtigkeitssätze.
+    </p>
+    <p>
+        Wir nehmen die von den Gebieten ausgehende Darstellung der Borelschen Mengen zu Hilfe und bezeichnen die Klasse <m>(\xi)</m> einfacher mit <m>\xi</m>; wir erinnern uns ferner, daß Mengen gerader Klasse als Durchschnitte aus Mengen ungerader Klasse, diese als Summen aus Mengen gerader Klasse dargestellt werden konnten, und daß wir die Summen aus aufsteigend geordneten Summanden bilden durften. Es genügt, den Mächtigkeitssatz für die Mengen gerader Klasse zu beweisen. Eine Menge <m>A</m> von gerader Klasse <m>\xi</m> stellt sich so dar:
+        <md>
+            <mrow>A = \mathfrak{D}(A_1, A_2, \cdots) = \mathfrak{D}_i A_i,</mrow>
+        </md>
+        <m>A_i</m> von ungerader Klasse <m>\xi_i \lt \xi</m>. Insoweit <m>\xi_i = 1</m>, <m>A_i</m> ein Gebiet ist, ist die Zerlegung beendet; für <m>\xi_i \gt 1</m> ist
+        <md>
+            <mrow>A_i = \mathfrak{S}(A_i^1, A_i^2, \cdots) = \mathfrak{S}_p A_i^p,</mrow>
+        </md>
+        <m>A_i^p</m> von gerader Klasse <m>\xi_i^p \lt \xi_i</m>. Weiter ist
+        <md>
+            <mrow>A_i^p = \mathfrak{D}\bigl(A_{i1}^p, A_{i2}^p, \cdots\bigr) = \mathfrak{D}_k A_{ik}^p,</mrow>
+        </md>
+        <m>A_{ik}^p</m> von ungerader Klasse <m>\xi_{ik}^p \lt \xi_i^p</m>. Wenn <m>\xi_{ik}^p \gt 1</m>, ist sodann
+        <md>
+            <mrow>A_{ik}^p = \mathfrak{S}\bigl(A_{ik}^{p1}, A_{ik}^{p2}, \cdots\bigr) = \mathfrak{S}_q A_{ik}^{pq},</mrow>
+        </md>
+        <!-- page 434 (PDF 124) -->
+        danach wieder
+        <md>
+            <mrow>A_{ik}^{pq} = \mathfrak{D}\bigl(A_{ik1}^{pq}, A_{ik2}^{pq}, \cdots\bigr) = \mathfrak{D}_l A_{ikl}^{pq}</mrow>
+        </md>
+        usw. Wie nun aber auch die natürlichen Zahlenfolgen <m>ikl \cdots</m>, <m>pqr \cdots</m> gewählt sein mögen, so muß unter den ungeraden abnehmenden Ordnungszahlen
+        <md>
+            <mrow>\xi_i \gt \xi_{ik}^p \gt \xi_{ikl}^{pq} \gt \cdots</mrow>
+        </md>
+        <em>nach einer endlichen Zahl von Schritten</em> die Zahl 1, also unter den entsprechenden Mengen ein Gebiet auftreten (übrigens kann natürlich auch eine Menge gerader Klasse sich auf eine Menge niederer Klasse, insbesondere auf ein Gebiet reduzieren). Wir nahmen soeben mit dem Erscheinen eines Gebiets die Zerlegung als beendet an, wollen aber jetzt lieber verabreden, daß wir sie auch dann gemäß der Formel
+        <md>
+            <mrow>G = \mathfrak{S}(G, G, G, \cdots) = \mathfrak{D}(G, G, G, \cdots)</mrow>
+        </md>
+        fortsetzen; wenn z. B. <m>A_{ik}^p = G</m>, so soll auch
+        <md>
+            <mrow>A_{ik}^p = A_{ik}^{pq} = A_{ikl}^{pq} = A_{ikl}^{pqr} = \cdots = G</mrow>
+        </md>
+        sein. Auf diese Weise sind alle Mengen, sowohl die mit gleich vielen oberen (Summen-) und unteren (Durchschnitts-)Indizes, wie auch die mit einem unteren Index mehr, definiert, und es muß auch in der Reihe der Mengen
+        <md>
+            <mrow>A_i^p,\ A_{ik}^{pq},\ A_{ikl}^{pqr},\ \cdots</mrow>
+        </md>
+        schließlich ein Gebiet auftreten.
+    </p>
+    <p>
+        Nehmen wir nun an, <m>A</m> sei unabzählbar. Wegen <m>A \leq A_1 = \mathfrak{S}_p A_1^p</m> ist <m>A = \mathfrak{S}_p \mathfrak{D}\bigl(A, A_1^p\bigr)</m>; unter diesen abzählbar vielen Summanden muß sich also gewiß ein unabzählbarer befinden, etwa <m>\mathfrak{D}\bigl(A, A_1^{p_1}\bigr)</m>. Es seien <m>x_1</m>, <m>x_2</m> zwei Verdichtungspunkte<fn xml:id="hausdorff-1916-fn-5"><m>x</m> heißt Verdichtungspunkt von <m>M</m>, wenn in jeder Umgebung von <m>x</m> unabzählbar viele Punkte von <m>M</m> liegen. Im euklidischen Raum (allgemeiner in einem metrischen Raum mit abzählbarer dichter Teilmenge) hat jede unabzählbare Menge Verdichtungspunkte, und alle bis auf höchstens abzählbar viele gehören ihr selbst an. <mdash/> Eine <q>abgeschlossene Kugel</q> <m>V</m> mit dem Mittelpunkt <m>x</m> und dem Radius <m>\rho</m> ist die Menge der Punkte, die von <m>x</m> eine Entfernung <m>\leq \rho</m> haben, ein <q>Kugelgebiet</q> <m>U</m> die Menge der Punkte, die von <m>x</m> eine Entfernung <m>\lt \rho</m> haben.</fn> von und in dieser Menge; wir umgeben sie als Mittelpunkte mit abgeschlossenen Kugeln <m>V_1</m>, <m>V_2</m>, die keinen Punkt gemein haben und, <em>falls <m>A_1^{p_1}</m> ein Gebiet ist, diesem Gebiet angehören</em>, also
+        <md>
+            <mrow xml:id="hausdorff-1916-eq-G">V_1 + V_2 \leq A_1^{p_1}; \tag{G}</mrow>
+        </md>
+        die beigesetzte Bezeichnung <xref ref="hausdorff-1916-eq-G" text="custom">(G)</xref> soll, wie auch im folgenden, bedeuten,
+        <!-- page 435 (PDF 125) -->
+        daß die betreffende Ungleichung dann und nur dann gefordert wird, wenn die rechtsstehende Menge ein Gebiet ist. In diesem Falle kann ja die obige Bedingung gestellt werden, da <m>x_1</m>, <m>x_2</m> Punkte von <m>A_1^{p_1}</m> sind. Sind <m>U_1</m>, <m>U_2</m> die zu <m>V_1</m>, <m>V_2</m> gehörigen Kugelgebiete mit denselben Mittelpunkten und Radien, so ist
+        <md>
+            <mrow>\mathfrak{D}\bigl(U_\alpha, A, A_1^{p_1}\bigr)</mrow>
+        </md>
+        unabzählbar für <m>\alpha = 1, 2</m> (im folgenden sollen <m>\alpha, \beta, \gamma, \cdots</m> beliebige von den Ziffern 1, 2 sein).
+    </p>
+    <p>
+        Diese Menge ist nun <m>\leq A_2 = \mathfrak{S}_p A_2^p</m>, woraus wir wie oben schließen, daß eine der Mengen <m>\mathfrak{D}\bigl(U_\alpha, A, A_1^{p_1}, A_2^p\bigr)</m> für geeignetes <m>p</m> unabzählbar ist; da wir die <m>A_2^p</m> mit dem Index <m>p</m> aufsteigend annehmen konnten, so reichen wir mit einem genügend großen <m>p = p_2</m> für beide Fälle <m>\alpha = 1, 2</m> aus; es ist also
+        <md>
+            <mrow>\mathfrak{D}\bigl(U_\alpha, A, A_1^{p_1}, A_2^{p_2}\bigr)</mrow>
+        </md>
+        unabzählbar. Diese Menge ist aber wieder <m>\leq A_{11}^{p_1} = \mathfrak{S}_q A_{11}^{p_1 q}</m>, und wir schließen wieder, daß für genügend großes <m>q = q_{11}</m>
+        <md>
+            <mrow>\mathfrak{D}\bigl(U_\alpha, A, A_1^{p_1}, A_2^{p_2}, A_{11}^{p_1 q_{11}}\bigr)</mrow>
+        </md>
+        unabzählbar ist für beide Werte <m>\alpha</m>. Es seien <m>x_{\alpha 1}</m>, <m>x_{\alpha 2}</m> zwei Verdichtungspunkte von und in dieser Menge; wir umgeben sie als Mittelpunkte mit abgeschlossenen Kugeln <m>V_{\alpha 1}</m>, <m>V_{\alpha 2}</m> ohne gemeinsamen Punkt, die in <m>U_\alpha</m> und, <em>falls die Mengen <m>A_2^{p_2}</m>, <m>A_{11}^{p_1 q_{11}}</m> Gebiete sind, auch in diesen Gebieten liegen</em>, also
+        <md>
+            <mrow>V_{\alpha 1} + V_{\alpha 2} \leq U_\alpha;</mrow>
+            <mrow>V_{\alpha 1} + V_{\alpha 2} \leq A_2^{p_2}, \quad V_{\alpha 1} + V_{\alpha 2} \leq A_{11}^{p_1 q_{11}}; \tag{G}</mrow>
+        </md>
+        jede der beiden letzten Bedingungen wird dann und nur dann gestellt, wenn die rechts stehende Menge ein Gebiet ist. Ist <m>U_{\alpha\beta}</m> das Kugelgebiet mit gleichem Mittelpunkt und Radius wie <m>V_{\alpha\beta}</m>, so ist
+        <md>
+            <mrow>\mathfrak{D}\bigl(U_{\alpha\beta}, A, A_1^{p_1}, A_2^{p_2}, A_{11}^{p_1 q_{11}}\bigr)</mrow>
+        </md>
+        unabzählbar für alle vier Wertepaare <m>\alpha</m>, <m>\beta</m>.
+    </p>
+    <p>
+        Deuten wir noch den nächsten Schritt des Verfahrens an. Die letztgenannte Menge ist Teilmenge von
+        <md>
+            <mrow>A_3 = \mathfrak{S}_p A_3^p, \quad A_{12}^{p_1} = \mathfrak{S}_q A_{12}^{p_1 q}, \quad A_{21}^{p_2} = \mathfrak{S}_q A_{21}^{p_2 q}, \quad A_{111}^{p_1 q_{11}} = \mathfrak{S}_r A_{111}^{p_1 q_{11} r},</mrow>
+        </md>
+        und durch wiederholte Anwendung des Schlusses von einer unabzählbaren Summe auf die Unabzählbarkeit eines ihrer abzählbar vielen Summanden ergibt sich, daß
+        <md>
+            <mrow>\mathfrak{D}\bigl(U_{\alpha\beta}, A, A_1^{p_1}, A_2^{p_2}, A_3^{p_3}, A_{11}^{p_1 q_{11}}, A_{12}^{p_1 q_{12}}, A_{21}^{p_2 q_{21}}, A_{111}^{p_1 q_{11} r_{111}}\bigr)</mrow>
+        </md>
+        <!-- page 436 (PDF 126) -->
+        für genügend große Werte <m>p_3</m>, <m>q_{12}</m>, <m>q_{21}</m>, <m>r_{111}</m> in allen vier Fällen <m>\alpha</m>, <m>\beta</m> unabzählbar ist. Zu zwei Verdichtungspunkten von und in dieser Menge werden abgeschlossene Kugeln <m>V_{\alpha\beta 1}</m>, <m>V_{\alpha\beta 2}</m> ohne gemeinsamen Punkt konstruiert derart, daß
+        <md>
+            <mrow>V_{\alpha\beta 1} + V_{\alpha\beta 2} \leq U_{\alpha\beta},</mrow>
+            <!-- The subscript of p in the superscript of A_3 is tiny and blurred; read as p_3, as in "Werte p_3" above. -->
+            <mrow>V_{\alpha\beta 1} + V_{\alpha\beta 2} \leq A_3^{p_3},\ A_{12}^{p_1 q_{12}},\ A_{21}^{p_2 q_{21}},\ A_{111}^{p_1 q_{11} r_{111}}, \tag{G}</mrow>
+        </md>
+        letztere Ungleichungen nur insoweit gefordert, als die rechtsseitigen Mengen Gebiete sind. Die oben zuletzt stehende Durchschnittsmenge bleibt unabzählbar, wenn man <m>U_{\alpha\beta}</m> durch <m>U_{\alpha\beta\gamma}</m>, das zu <m>V_{\alpha\beta\gamma}</m> gehörige Kugelgebiet, ersetzt. Beim nächsten Schritt würden die Mengen mit der unteren Indizessumme 4 hinzukommen (<m>A_4, A_{13}, \cdots, A_{1111}</m> mit genügend großen <em>letzten</em><!-- The fourth letter of the italic word looks like an s on the page (as in "Differenz", PDF 122); read as the italic z. --> oberen Indizes) usw. usw.
+    </p>
+    <p>
+        So erhält man eine <q>dyadische</q> Menge
+        <md>
+            <mrow>\Delta = \mathfrak{D}\bigl({\textstyle\sum} V_\alpha, {\textstyle\sum} V_{\alpha\beta}, {\textstyle\sum} V_{\alpha\beta\gamma}, \cdots\bigr),</mrow>
+        </md>
+        die von der Mächtigkeit des Kontinuums ist<fn xml:id="hausdorff-1916-fn-6">Die beschränkten, abgeschlossenen, absteigenden Mengen <m>V_\alpha, V_{\alpha\beta}, V_{\alpha\beta\gamma}, \cdots</m> haben (mindestens) einen Punkt gemein, für jede aus 1, 2 gebildete Ziffernfolge <m>\alpha\beta\gamma \cdots</m>. Das gilt auch in einem <q>vollständigen</q> Raume, wenn man noch die leicht realisierbare Bedingung stellt, daß die Radien dieser Kugeln nach 0 konvergieren (G. d. M. S. 318). Die Menge <m>\Delta</m> ist übrigens perfekt.</fn>. Sie ist nach Konstruktion Teilmenge von
+        <md>
+            <mrow>D = \mathfrak{D}_G\bigl(A_1^{p_1}, A_2^{p_2}, A_3^{p_3}, \cdots, A_{11}^{p_1 q_{11}}, A_{12}^{p_1 q_{12}}, A_{21}^{p_2 q_{21}}, \cdots, A_{111}^{p_1 q_{11} r_{111}}, \cdots\bigr)</mrow>
+        </md>
+        wobei der Durchschnitt aus denjenigen und nur denjenigen Mengen in der Klammer zu nehmen ist, die Gebiete sind; abgesehen davon treten hier die Mengen
+        <md>
+            <mrow>A_i^{p_i},\ A_{ik}^{p_i q_{ik}},\ A_{ikl}^{p_i q_{ik} r_{ikl}},\ \cdots</mrow>
+        </md>
+        auf und zwar für <em>alle</em> Werte von <m>i, k, l, \cdots</m> und <em>geeignete</em> Werte von <m>p_i, q_{ik}, r_{ikl}, \cdots</m>.
+    </p>
+    <p>
+        Diese Menge <m>D</m> ist aber Teilmenge unserer ursprünglichen Menge <m>A</m>. Wir zeigen, damit gleichbedeutend, daß ein nicht zu <m>A</m> gehöriger Punkt <m>x</m> auch nicht zu <m>D</m> gehört. Wenn <m>x</m> nicht zu <m>A</m> gehört, so gehört er mindestens einer Menge <m>A_i</m> nicht an (für geeignetes <m>i</m>). Er gehört dann keiner Menge <m>A_i^p</m> (für <m>p = 1, 2, 3, \cdots</m>), insbesondere auch der Menge <m>A_i^{p_i}</m> nicht an. Er gehört daher mindestens einer Menge <m>A_{ik}^{p_i}</m> nicht an (für geeignetes <m>k</m>), folglich auch der Menge <m>A_{ik}^{p_i q_{ik}}</m> nicht, also der Menge <m>A_{ikl}^{p_i q_{ik}}</m> nicht (für geeignetes <m>l</m>), der Menge <m>A_{ikl}^{p_i q_{ik} r_{ikl}}</m> nicht usw. Unter diesen Mengen tritt aber schließlich ein Gebiet <m>G</m> auf, dem also <m>x</m> nicht angehört, während <m>G</m> nach Konstruktion
+        <!-- page 437 (PDF 127) -->
+        bei der Bildung des Durchschnitts <m>D</m> zur Verwendung kam, also <m>D \leq G</m> ist. <m>x</m> kann also nicht zu <m>D</m> gehören, womit bewiesen ist, daß <m>A \geq D \geq \Delta</m> von der Mächtigkeit des Kontinuums ist.
+    </p>
+    <p>
+        Damit ist also für eine sehr umfassende Kategorie von Mengen die Mächtigkeit geklärt; als einen Schritt zur Lösung des Kontinuumproblems kann man dies freilich kaum auffassen, da die Borelschen Mengen eben doch noch sehr speziell sind und nur ein verschwindend kleines Teilsystem (von der Mächtigkeit <m>\aleph</m> des Kontinuums) in dem System aller Mengen bilden (das von der Mächtigkeit <m>2^\aleph \gt \aleph</m> ist).
+    </p>
+    <p>
+        Wie zu den beiden Hauptpunkten des Beweises (Existenz von Verdichtungspunkten in einer unabzählbaren Menge und von gemeinsamen Punkten bei einer absteigenden Folge abgeschlossener Mengen) bemerkt wurde, gilt der Mächtigkeitssatz in jedem vollständigen Raum mit abzählbarer dichter Teilmenge, z. B. auch im Hilbertschen Raume und in gewissen Funktionenräumen (G. d. M., S. 317).
     </p>
 </chapter>

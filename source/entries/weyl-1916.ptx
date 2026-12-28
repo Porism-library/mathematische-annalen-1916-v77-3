@@ -64,9 +64,8 @@
         <!-- Original: Satz 1. -->
         <theorem xml:id="weyl-1916-satz-1">
             <statement>
-                <!-- "ganse" as printed (for "ganze"), PDF 5. -->
                 <p>
-                    Gilt für jede ganse Zahl <m>m \neq 0</m> die Limesgleichung
+                    Gilt für jede ganze Zahl <m>m \neq 0</m> die Limesgleichung
                     <md>
                         <mrow>\sum_{h=1}^{n} e(m\alpha_h) = o(n),</mrow>
                     </md>
@@ -242,10 +241,10 @@
             <md>
                 <mrow>\int_0^t e(\alpha + \gamma t)\, dt = o(t)</mrow>
             </md>
-            bedarf. Diese aber ist evident, da das Integral auf der linken Seite sich zu
+            bedarf. Diese aber ist evident, da das Integral auf der linken Seite sich zu<fn xml:id="weyl-1916-corrected-1">The original prints <m>a</m>, an apparent misprint. The integral above has <m>\alpha</m>.</fn>
             <!-- The first letter of the numerator has the narrow, hooked shape of Latin a; the second is alpha (PDF 10). -->
             <md>
-                <mrow>\frac{e(a + \gamma t) - e(\alpha)}{\gamma} = O(1)</mrow>
+                <mrow>\frac{e(\alpha + \gamma t) - e(\alpha)}{\gamma} = O(1)</mrow>
             </md>
             berechnet.
         </p>
@@ -989,8 +988,7 @@
             <md>
                 <mrow>F = \Phi(y_1, y_2, \cdots, y_q) \cdot e(t_1 z_1 + \cdots + t_r z_r)</mrow>
             </md>
-            zu bestätigen, wenn die <m>t</m> beliebige ganze Zahlen sind und <m>\Phi</m> eine nur für jene <m>C</m> Wertsysteme <m>(y)</m> definierte Funktion ist, die sich gemäß der Formel <m>y_k \equiv f_k(n)</m> (mod. 1) periodisch wiederholen, wenn <m>n</m> die natürlichen Zahlen durchläuft. Ist eine der ganzen Zahlen <m>t_h \neq 0</m>, so hat nach <xref ref="weyl-1916-satz-9" text="custom">Satz 9</xref> die linke Seite der behaupteten Gleichung <xref ref="weyl-1916-eq-16"/> den Wert 0. Dasselbe trifft auch für die rechte Seite zu, da jedes Glied der dort stehenden <m>G</m>-gliedrigen Summe <m>= 0</m> ist. Wenn aber alle Zahlen <m>t_h = 0</m> sind, ist <m>F</m> eine Funktion der <m>y</m> allein; für solche Funktionen ist die Gültigkeit unserer Gleichung unmittelbar einleuchtend.
-            <!-- "jene C Wertsysteme": the page prints an italic C here, where the period has G members (PDF 30); kept as printed. -->
+            zu bestätigen, wenn die <m>t</m> beliebige ganze Zahlen sind und <m>\Phi</m> eine nur für jene <m>G</m> Wertsysteme<fn xml:id="weyl-1916-corrected-2">The original prints <m>C</m>, an apparent misprint. The period has <m>G</m> members.</fn> <m>(y)</m> definierte Funktion ist, die sich gemäß der Formel <m>y_k \equiv f_k(n)</m> (mod. 1) periodisch wiederholen, wenn <m>n</m> die natürlichen Zahlen durchläuft. Ist eine der ganzen Zahlen <m>t_h \neq 0</m>, so hat nach <xref ref="weyl-1916-satz-9" text="custom">Satz 9</xref> die linke Seite der behaupteten Gleichung <xref ref="weyl-1916-eq-16"/> den Wert 0. Dasselbe trifft auch für die rechte Seite zu, da jedes Glied der dort stehenden <m>G</m>-gliedrigen Summe <m>= 0</m> ist. Wenn aber alle Zahlen <m>t_h = 0</m> sind, ist <m>F</m> eine Funktion der <m>y</m> allein; für solche Funktionen ist die Gültigkeit unserer Gleichung unmittelbar einleuchtend.
         </p>
         <p>
             Die Formulierung des Ergebnisses kann man von der zum Beweise benutzten linearen Transformation unabhängig machen.
@@ -1133,8 +1131,7 @@
             </md>
             ist, wenn die Summe über
             <md>
-                <mrow>a_1 t \leq u \leq a_2 t, \qquad |r_1| + |r_2 + \cdots + |r_q| \leq n_t - 1</mrow>
-                <!-- Misprint kept as printed: the page has no closing bar after r_2 (read |r_2|) (PDF 34). -->
+                <mrow>a_1 t \leq u \leq a_2 t, \qquad |r_1| + |r_2| + \cdots + |r_q| \leq n_t - 1</mrow>
             </md>
             erstreckt wird. Wir führen bei festen <m>u; r_1, r_2, \cdots, r_{q-1}</m> zunächst die Summation nach <m>r_q</m> aus und wenden für diese einfache Summe wie früher eine doppelte Abschätzung an, je nachdem <m>r_1 r_2 \cdots r_{q-1} \varphi(u)</m> mod. 1 zwischen <m>-\varepsilon</m> und <m>+\varepsilon</m> liegt oder nicht. Unter Berücksichtigung des Umstandes, daß die Anzahl der Wertsysteme <m>(u; r_1, r_2, \cdots, r_{q-1})</m> von der ersten Eigenschaft asymptotisch <m>2\varepsilon\, m_t n_t^{(q-1)}</m> beträgt, erhalten wir dann auf die gleiche Art wie beim Beweise des <xref ref="weyl-1916-hilfssatz-1" text="custom">Hilfssatzes in § 3</xref> die Limesgleichung <xref ref="weyl-1916-eq-20"/>.
         </p>
@@ -1185,10 +1182,10 @@
                     <md>
                         <mrow>|f_{n+1}(x)|, |f_{n+2}(x)|, \cdots \geq \varepsilon</mrow>
                     </md>
-                    besteht. Das Maß <m>C_n</m> von <m>\mathfrak{E}_n</m> genügt der Ungleichung
+                    besteht. Das Maß <m>C_n</m> von <m>\mathfrak{E}_n</m> genügt der Ungleichung<fn xml:id="weyl-1916-corrected-3">The original prints no sign of integration, an apparent typo. The factor <m>dx</m> calls for it.</fn>
                     <!-- Original: (22).  The page prints no integral sign between the sum and |f_nu(x)|^2 dx; a reader has pencilled one in, with limits 1 and 0.  Kept as printed. -->
                     <md>
-                        <mrow xml:id="weyl-1916-eq-22" number="yes">C_n \leq \frac{1}{\varepsilon^2} \cdot \sum_{\nu=n+1}^{\infty} |f_\nu(x)|^2\, dx = \frac{J_n}{\varepsilon^2}.</mrow>
+                        <mrow xml:id="weyl-1916-eq-22" number="yes">C_n \leq \frac{1}{\varepsilon^2} \cdot \sum_{\nu=n+1}^{\infty} \int_0^1 |f_\nu(x)|^2\, dx = \frac{J_n}{\varepsilon^2}.</mrow>
                     </md>
                     Von den Mengen <m>\mathfrak{E}_1, \mathfrak{E}_2, \mathfrak{E}_3, \cdots</m> enthält jede die folgende ganz in sich. Ihr gemeinsamer Bestandteil <m>\lim\limits_{n=\infty} \mathfrak{E}_n = \mathfrak{E}</m> hat, da <m>\lim\limits_{n=\infty} J_n = 0</m> ist, zufolge <xref ref="weyl-1916-eq-22"/> das Maß 0. Für jeden Punkt <m>x</m> der Komplementärmenge gibt es einen Index, von dem ab alle <m>|f_n(x)|</m> kleiner als <m>\varepsilon</m> sind. Für ein solches <m>x</m> ist also
                     <md>

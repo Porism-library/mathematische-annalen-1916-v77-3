@@ -383,8 +383,7 @@
             <md>
                 <mrow>2(1 + \cdots + (n-1)^2) + n^2 = \frac{(2n-1)n(n-1)}{3} + n^2 = \frac{n(2n^2 + 1)}{3}.</mrow>
             </md>
-            <!-- "Ausdrck" as printed (for "Ausdruck"), PDF 88. -->
-            Man bestimmt sie am einfachsten, indem man in den Ausdrck <xref ref="blumenthal-1916-eq-13p" text="custom">(13')</xref> für <m>Q_{2n}</m> das dem Bau nach bekannte <m>R_{2n}</m> mit unbestimmten Koeffizienten einträgt und geeignete Potenzprodukte des entstandenen Ausdrucks mit denjenigen von <xref ref="blumenthal-1916-eq-12"/> vergleicht. Ihr formelmäßiger Ausdruck ist unübersichtlich. Ich gebe die Resultate für die drei niedersten Gradzahlen:
+            Man bestimmt sie am einfachsten, indem man in den Ausdruck<fn xml:id="blumenthal-1916-corrected-1">The original prints <q>Ausdrck</q>, an apparent typo.</fn> <xref ref="blumenthal-1916-eq-13p" text="custom">(13')</xref> für <m>Q_{2n}</m> das dem Bau nach bekannte <m>R_{2n}</m> mit unbestimmten Koeffizienten einträgt und geeignete Potenzprodukte des entstandenen Ausdrucks mit denjenigen von <xref ref="blumenthal-1916-eq-12"/> vergleicht. Ihr formelmäßiger Ausdruck ist unübersichtlich. Ich gebe die Resultate für die drei niedersten Gradzahlen:
             <md>
                 <mrow>n = 1</mrow>
             </md>
@@ -393,26 +392,24 @@
             </md>
             <md>
                 <mrow>n = 2</mrow>
-            </md>
-            <!-- Line 2: the bracket opened by "(36 d_0 d_4" is closed by the brace alone, as printed, PDF 88. -->
+            </md><fn xml:id="blumenthal-1916-corrected-2">The original prints no closing parenthesis, an apparent typo. The next line has it.</fn>
             <md>
                 <mrow>R_4 = \amp - 7(8 d_0 d_2 - 3 d_1^2) \alpha^2 \bar{\alpha}^2 - 14(6 d_0 d_3 - d_1 d_2) \alpha\bar{\alpha} (\alpha\bar{\gamma} + \bar{\alpha}\gamma)</mrow>
-                <mrow>\amp - \{ 4(16 d_0 d_4 - d_1 d_3) + (36 d_0 d_4 - d_2^2 \} (\alpha^2 \bar{\gamma}^2 + \bar{\alpha}^2 \gamma^2)</mrow>
+                <mrow>\amp - \{ 4(16 d_0 d_4 - d_1 d_3) + (36 d_0 d_4 - d_2^2) \} (\alpha^2 \bar{\gamma}^2 + \bar{\alpha}^2 \gamma^2)</mrow>
                 <mrow>\amp \qquad + \{ 50(16 d_0 d_4 - d_1 d_3) - 26(36 d_0 d_4 - d_2^2) \} \alpha\bar{\alpha}\gamma\bar{\gamma}</mrow>
                 <mrow>\amp - 14(6 d_1 d_4 - d_2 d_3)(\alpha\bar{\gamma} + \bar{\alpha}\gamma) \gamma\bar{\gamma} - 7(8 d_2 d_4 - 3 d_3^2) \gamma^2 \bar{\gamma}^2.</mrow>
             </md>
             <md>
                 <mrow>n = 3</mrow>
-            </md>
-            <!-- Line 2: "α ᾱ^2" before (α^2γ̄^2 + ᾱ^2γ^2) as printed; line 7: q_5', q_5'' in the term with 1052, 364, as printed, PDF 88. -->
+            </md><fn xml:id="blumenthal-1916-corrected-3">The original prints <m>q_5', q_5''</m>, an apparent misprint. It is the counterpart of line 3, with <m>\alpha</m> and <m>\gamma</m> exchanged.</fn><fn xml:id="blumenthal-1916-corrected-4">The original prints <m>\alpha</m> without an exponent, an apparent misprint. All terms have the same degree in <m>\alpha</m> and <m>\bar{\alpha}</m> together with <m>\gamma</m> and <m>\bar{\gamma}</m>.</fn>
             <md>
                 <mrow>R_6 = \amp - 39 q_2 \alpha^4 \bar{\alpha}^4 - 128 q_3 \alpha^3 \bar{\alpha}^3 (\alpha\bar{\gamma} + \bar{\alpha}\gamma)</mrow>
-                <mrow>\amp - \{ 82 q_4' + 40 q_4'' \} \alpha \bar{\alpha}^2 (\alpha^2 \bar{\gamma}^2 + \bar{\alpha}^2 \gamma^2) + \{ 588 q_4' - 528 q_4'' \} \alpha^3 \bar{\alpha}^3 \gamma\bar{\gamma}</mrow>
+                <mrow>\amp - \{ 82 q_4' + 40 q_4'' \} \alpha^2 \bar{\alpha}^2 (\alpha^2 \bar{\gamma}^2 + \bar{\alpha}^2 \gamma^2) + \{ 588 q_4' - 528 q_4'' \} \alpha^3 \bar{\alpha}^3 \gamma\bar{\gamma}</mrow>
                 <mrow>\amp - \{ 28 q_5' + 20 q_5'' \} \alpha\bar{\alpha} (\alpha^3 \bar{\gamma}^3 + \bar{\alpha}^3 \gamma^3) + \{ 1052 q_5' - 364 q_5'' \} \alpha^2 \bar{\alpha}^2 \gamma\bar{\gamma} (\alpha\bar{\gamma} + \bar{\alpha}\gamma)</mrow>
                 <mrow>\amp - \{ 4 q_6' + 4 q_6'' + q_6''' \} (\alpha^4 \bar{\gamma}^4 + \bar{\alpha}^4 \gamma^4)</mrow>
                 <mrow>\amp + \{ 1296 q_6' - 120 q_6'' - 47 q_6''' \} \alpha\bar{\alpha}\gamma\bar{\gamma} (\alpha^2 \bar{\gamma}^2 + \bar{\alpha}^2 \gamma^2)</mrow>
                 <mrow>\amp + \{ 2196 q_6' + 648 q_6'' - 444 q_6''' \} \alpha^2 \bar{\alpha}^2 \gamma^2 \bar{\gamma}^2</mrow>
-                <mrow>\amp - \{ 28 q_7' + 20 q_7'' \} (\alpha^3 \bar{\gamma}^3 + \bar{\alpha}^3 \gamma^3) \gamma\bar{\gamma} + \{ 1052 q_5' - 364 q_5'' \} \alpha\bar{\alpha} \gamma^2 \bar{\gamma}^2 (\alpha\bar{\gamma} + \bar{\alpha}\gamma)</mrow>
+                <mrow>\amp - \{ 28 q_7' + 20 q_7'' \} (\alpha^3 \bar{\gamma}^3 + \bar{\alpha}^3 \gamma^3) \gamma\bar{\gamma} + \{ 1052 q_7' - 364 q_7'' \} \alpha\bar{\alpha} \gamma^2 \bar{\gamma}^2 (\alpha\bar{\gamma} + \bar{\alpha}\gamma)</mrow>
                 <mrow>\amp - \{ 82 q_8' + 40 q_8'' \} (\alpha^2 \bar{\gamma}^2 + \bar{\alpha}^2 \gamma^2) \gamma^2 \bar{\gamma}^2 + \{ 588 q_8' - 528 q_8'' \} \alpha\bar{\alpha} \gamma^3 \bar{\gamma}^3</mrow>
                 <mrow>\amp - 128 q_9 (\alpha\bar{\gamma} + \bar{\alpha}\gamma) \gamma^3 \bar{\gamma}^3 - 39 q_{10} \gamma^4 \bar{\gamma}^4;</mrow>
             </md>

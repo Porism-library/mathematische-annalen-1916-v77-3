@@ -96,7 +96,7 @@
         <p>
             Aus dem Obigen folgt, daß eine reelle Kurve <m>C_m^{(m-2)}</m> im Falle, daß alle <m>2p + 2</m> Verzweigungsgeraden reell sind, <m>p + 1</m> verschiedene Züge,
             <!-- page 419 (PDF 109) -->
-            also die höchste Anzahl von Zügen, besitzt. Dieser Satz gilt auch in seiner Umkehrung, d. h.: wenn alle Züge einer Kurve <m>C_m^{(m-1)}</m><!-- "(m - 1)" as printed here, where the article elsewhere writes (m - 2), PDF 109. --> vom Geschlecht <m>p (>1)</m> reell sind, sind auch alle Verzweigungsgeraden reell.
+            also die höchste Anzahl von Zügen, besitzt. Dieser Satz gilt auch in seiner Umkehrung, d. h.: wenn alle Züge einer Kurve <m>C_m^{(m-2)}</m><fn xml:id="sz-nagy-1916-corrected-1">The original prints <m>(m-1)</m>, an apparent misprint. The curves of the article all have a point of multiplicity <m>m - 2</m>.</fn> vom Geschlecht <m>p (>1)</m> reell sind, sind auch alle Verzweigungsgeraden reell.
         </p>
         <p>
             Eine durch <m>O</m> hindurchgehende Gerade kann nämlich außer in <m>O</m> höchstens zwei von <m>p + 1</m> Zügen schneiden. Nachdem sie die übrigen Züge nicht schneidet, können wir an diese Züge reelle berührende Verzweigungsgeraden ziehen. Eine dieser berührenden Verzweigungsgeraden schneidet die zuerst betrachteten zwei Züge höchstens in <m>O</m>, also haben auch diese beiden Züge reelle berührende Verzweigungsgeraden.
@@ -132,7 +132,7 @@
             <md>
                 <mrow xml:id="sz-nagy-1916-eq-2" number="yes">U_{m-2}(x, y) \cdot U_m(x, y) = 0</mrow>
             </md>
-            stellen die <m>2p + 2 = 2m - 2</m> Verzweignngsgeraden<!-- "Verzweignngsgeraden" as printed (a turned or broken u, read: Verzweigungsgeraden), PDF 109. --> dar. <m>U_{m-2}(x, y) = 0</m> ist die Gleichung der <m>m - 2</m> Tangenten des <m>(m-2)</m>-fachen Punktes <m>O = (0, 0, 1)</m>. Also sind diese Tangenten Inflexionstangenten. Die Berührungspunkte mit den übrigen (durch die Gleichung <m>U_m(x, y) = 0</m> dargestellten) <m>m</m> Verzweigungsgeraden liegen auf der Achse <m>z = 0</m>.
+            stellen die <m>2p + 2 = 2m - 2</m> Verzweigungsgeraden dar. <m>U_{m-2}(x, y) = 0</m> ist die Gleichung der <m>m - 2</m> Tangenten des <m>(m-2)</m>-fachen Punktes <m>O = (0, 0, 1)</m>. Also sind diese Tangenten Inflexionstangenten. Die Berührungspunkte mit den übrigen (durch die Gleichung <m>U_m(x, y) = 0</m> dargestellten) <m>m</m> Verzweigungsgeraden liegen auf der Achse <m>z = 0</m>.
         </p>
         <p>
             Wenn die Gleichung <xref ref="sz-nagy-1916-eq-2"/> <m>2h</m> reelle lineare Faktoren hat, so hat die Kurve <m>\overline{C}_m^{(m-2)}</m> <m>h</m> Züge, wenn alle linearen Faktoren von <xref ref="sz-nagy-1916-eq-2"/> reell sind, so hat die Kurve <m>p + 1 = m - 1</m> Züge.
@@ -146,7 +146,7 @@
             Daraus folgt: wenn <m>o_1</m>, <m>o_2</m>, <m>o_3</m> drei nacheinander folgende reelle Verzweigungsgeraden sind, unter denen <m>o_2</m> den Geraden von <m>U_{m-2} = 0</m>, <m>o_1</m> und <m>o_3</m> den Geraden von <m>U_m = 0</m> angehören, oder eben umgekehrt, so berühren entweder die Verzweigungsgeraden <m>o_1</m> und <m>o_2</m>, oder die Verzweigungsgeraden <m>o_2</m> und <m>o_3</m> einen unpaaren Zug.
         </p>
         <p>
-            Wenn die <m>m - 2</m> reellen Verzweigungsgeraden von <m>U_{m-2} = 0</m> von <m>m - 2</m> reellen Verzweigungsgeraden von <m>U_m = 0</m> getrennt werden, so hat die Kurve <m>\overline{C}_m^{(m-2)}</m> <m>m - 2</m> unpaare Züge. Außerdem kann sie noch ein einfaches Oval haben, das <m>O</m> nicht enthält, wenn auch die zwei letzten Geraden von <m>U_m = 0</m> reell sind. Hingegen hat sie keinen anderen Zng<!-- "Zng" as printed (a turned u), PDF 110. -->, wenn diese zwei Geraden imaginär sind.
+            Wenn die <m>m - 2</m> reellen Verzweigungsgeraden von <m>U_{m-2} = 0</m> von <m>m - 2</m> reellen Verzweigungsgeraden von <m>U_m = 0</m> getrennt werden, so hat die Kurve <m>\overline{C}_m^{(m-2)}</m> <m>m - 2</m> unpaare Züge. Außerdem kann sie noch ein einfaches Oval haben, das <m>O</m> nicht enthält, wenn auch die zwei letzten Geraden von <m>U_m = 0</m> reell sind. Hingegen hat sie keinen anderen Zug<fn xml:id="sz-nagy-1916-corrected-2">The original prints <q>Zng</q>, an apparent typo.</fn>, wenn diese zwei Geraden imaginär sind.
         </p>
         <p>
             Weil jede reelle Gerade jeden unpaaren Zug wenigstens in einem Punkte trifft, schneidet jede reelle Gerade die so dargestellte Kurve <m>\overline{C}_m^{(m-2)}</m> in wenigstens <m>m - 2</m> Punkten. Diese Kurve <m>\overline{C}_m^{(m-2)}</m> hat also den Index <m>m - 2</m> und ist aus <m>m - 2</m> Zügen vom Index 1 zusammengesetzt, zu denen noch ein einfaches Oval hinzutreten kann.
@@ -261,10 +261,10 @@
             Diese Zusammenhänge beweisen wir so, daß wir eine Kurve <m>C_m^{(m-2)}</m> durch eine Jonquièressche Transformation in eine geeignete andere Kurve übergehen lassen. Die Jonquièressche Transformation ist, wie bekannt, eine Cremonasche Transformation <m>q^{\text{ter}}</m> Ordnung, die einen <m>(q-1)</m>-fachen Fundamentalpunkt und <m>2(q-1)</m> einfache Fundamentalpunkte hat.
         </p>
         <p>
-            Im folgenden werden wir eine Jonquièressche Transformation <m>(m-1)^{\text{ter}}</m> Ordnung anwenden. Dies Transformation können wir aber, wie wir am Ende dieses Paragraphen zeigen werden, durch eine von niedrigerer Ordnung ersetzen.
+            Im folgenden werden wir eine Jonquièressche Transformation <m>(m-1)^{\text{ter}}</m> Ordnung anwenden. Diese Transformation<fn xml:id="sz-nagy-1916-corrected-3">The original prints <q>Dies</q>, an apparent typo.</fn> können wir aber, wie wir am Ende dieses Paragraphen zeigen werden, durch eine von niedrigerer Ordnung ersetzen.
         </p>
         <p>
-            Es sei <m>C_m^{(m-2)}</m> eine solche Kurve mit <m>p + 1</m> paaren Züge, deren Züge <mdash/> ausgenommen höchstens einen, der zwei unpaare Züge enthalten kann <mdash/>
+            Es sei <m>C_m^{(m-2)}</m> eine solche Kurve mit <m>p + 1</m> paaren Zügen, deren<fn xml:id="sz-nagy-1916-corrected-4">The original prints <q>Züge</q>, an apparent typo.</fn> Züge <mdash/> ausgenommen höchstens einen, der zwei unpaare Züge enthalten kann <mdash/>
             <!-- page 424 (PDF 114) -->
             aus nur paaren Zweigen zusammengesetzt sind. Für solche Kurven <m>C_m^{(m-2)}</m> gilt der letzte Satz des vorigen Paragraphen.
         </p>
@@ -478,10 +478,9 @@
             <md>
                 <mrow>i_1 \geq 2e_1 + f_1,\ i_2 \geq 2e_2 + f_2,\ \cdots,\ i_p \geq 2e_p + f_p,\ i_{p+1} \geq 2e_{p+1} + f_{p+1} + 1</mrow>
             </md>
-            und
-            <!-- "+ f_2" after "2e_p" as printed (f_p would be expected), PDF 118. -->
+            und<fn xml:id="sz-nagy-1916-corrected-5">The original prints <m>f_2</m>, an apparent misprint. It goes with <m>e_p</m>.</fn>
             <md>
-                <mrow>i \geq i_1 + i_2 + \cdots + i_{p+1} \amp \geq 2e_1 + f_1 + 2e_2 + f_2 + \cdots + 2e_p + f_2 + 2e_{p+1}</mrow>
+                <mrow>i \geq i_1 + i_2 + \cdots + i_{p+1} \amp \geq 2e_1 + f_1 + 2e_2 + f_2 + \cdots + 2e_p + f_p + 2e_{p+1}</mrow>
                 <mrow>\amp \qquad + f_{p+1} + 1</mrow>
                 <mrow>\amp \geq 2m - 3 - f = n - 2.</mrow>
             </md>

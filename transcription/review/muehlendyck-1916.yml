@@ -1,3 +1,31 @@
 entry: muehlendyck-1916
-decisions: []
+decisions:
+  - pdf_page: 100
+    where: 'p. 410, (18)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '-\frac{\mathfrak{Y}}{\mathfrak{R}}'
+    corrected: '-\frac{\mathfrak{Y}}{\mathfrak{T}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 102
+    where: 'p. 412'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'text="custom">(13)</xref>'
+    corrected: 'text="custom">(19)</xref>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 102
+    where: 'p. 412'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Somen<m>M_1</m>'
+    corrected: 'Somen-<m>M_1</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked PDF pages 94-105 and reported no findings. I have nothing to add, so the transcription is left unchanged."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

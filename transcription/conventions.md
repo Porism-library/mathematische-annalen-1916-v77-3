@@ -16,3 +16,13 @@ The places in the scan these rules were read from are pictured in the catalog: `
 - **Fraktur 𝔞 (Weyl)**: Weyl's arcs of the circle are Fraktur 𝔞 ('Teilbogen 𝔞', '|𝔞|·n'), distinct from Latin a and from α Write: `\mathfrak{a}`. (see PDF 3)
 - **≠ (old form)**: Not-equal is printed as an old form that looks like a plus sign with a heavy horizontal bar; a doubled bar cannot be seen even at 300 dpi. It is told from + only by context ('m + 0' makes no sense; 'm ≠ 0' for a non-zero integer, 'Dichtigkeit ≠ 0' on PDF 44); read it as ≠ wherever + would be meaningless Write: `\neq`. (see PDF 5) **Settled (Weyl review): write `\neq` wherever + is meaningless; no flag or comment needed per occurrence. Only a place where both + and ≠ would make sense needs a reviewer.** (see PDF 5, 6, 17, 30, 36)
 - **≡**: Congruence is a three-bar ≡, clearly distinct from = at this resolution; 'mod.' keeps its full stop Write: `\equiv`. (see PDF 47)
+
+## Corrected misprints
+
+- An apparent misprint is corrected in the text, with a footnote at the spot (`xml:id="…-corrected-k"`,
+  shown as "corrected") that gives what the original prints (the library's transcription policy). This is
+  done only where the page is clear, only one correction works, the surrounding text or mathematics forces
+  it and nothing else has to change, and only when a second reviewer who is not shown the correction
+  arrives at it too.
+- Everything else stays as printed, with a comment: unusual or inconsistent notation, old spelling, slips
+  of punctuation, and anything that may be an error of the author's mathematics rather than of the printing.

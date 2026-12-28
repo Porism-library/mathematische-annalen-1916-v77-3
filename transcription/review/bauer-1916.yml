@@ -8,4 +8,14 @@ decisions:
     verdict: fixed
     cause: paragraph
     note: "The page runs straight on from 'ausfallen.' to 'Aus dieser Regel', with no indent. The two paragraphs are now one. The xml:id bauer-1916-p-mengen moved to the joined paragraph, which opens on PDF 44 with 'Man bilde', so the xref '2)' in § 3 still has a target."
+  - pdf_page: 44
+    where: 'p. 354'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Galoissche Bereiches'
+    corrected: 'Galoisschen Bereiches'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single finding was right: a paragraph break the print does not have in § 2 (PDF 45). The paragraphs are joined and the cross-reference target is kept. No other changes."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

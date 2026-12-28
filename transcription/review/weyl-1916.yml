@@ -36,4 +36,32 @@ decisions:
     verdict: fixed
     cause: added
     note: "Only the abbreviation's full stop is printed; the added comma removed."
+  - pdf_page: 10
+    where: 'p. 320'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'e(a + \gamma t)'
+    corrected: 'e(\alpha + \gamma t)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 30
+    where: 'p. 340'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'jene <m>C</m> Wertsysteme'
+    corrected: 'jene <m>G</m> Wertsysteme'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 35
+    where: 'p. 345, (22)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum_{\nu=n+1}^{\infty} |f_\nu(x)|^2\, dx'
+    corrected: '\sum_{\nu=n+1}^{\infty} \int_0^1 |f_\nu(x)|^2\, dx'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Three small fixes (a joined paragraph on PDF 28, the misprinted missing bar after r_2 kept as printed on PDF 34, a stray comma removed on PDF 35). The year 1913 (PDF 27) and the six ≠ readings were already right; the ≠ convention is now settled in conventions.md."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

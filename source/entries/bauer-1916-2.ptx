@@ -128,7 +128,7 @@
             <md>
                 <mrow>\overline{\mathfrak{Q}} = \mathfrak{A}_1 \overline{Q}_1 \mathfrak{A}_2 + \mathfrak{A}_1 \overline{Q}_2 \mathfrak{A}_2 + \cdots</mrow>
             </md>
-            wo <m>\overline{Q}_i</m> die (mod. <m>\mathfrak{A}_1, \mathfrak{A}_2</m>) inkongruenten Repräsentanten der Elemente von <m>\mathfrak{Q}</m><!-- Printed without a bar: plain Fraktur Q, not the overlined subgroup of the display above (PDF 49). --> bezeichnen. Nach den Voraussetzungen sind die Gruppen
+            wo <m>\overline{Q}_i</m> die (mod. <m>\mathfrak{A}_1, \mathfrak{A}_2</m>) inkongruenten Repräsentanten der Elemente von <m>\overline{\mathfrak{Q}}</m> bezeichnen. Nach den Voraussetzungen sind die Gruppen
             <md>
                 <mrow>\mathfrak{A}_1, \quad Q \mathfrak{A}_2 Q^{-1}</mrow>
             </md>

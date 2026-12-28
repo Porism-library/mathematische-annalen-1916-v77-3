@@ -14,4 +14,41 @@ decisions:
     verdict: rejected
     cause: misread
     note: "At the largest zoom this subscript has the same thin shape as the d_4 in '26(36 d_0 d_4 − d_2^2)' on the next line. At 150 dpi a 4 and a 1 this small look almost alike. The same term printed on the next line and the weight-4 isobaric form both give d_4, so the transcription stands and is unchanged."
+  - pdf_page: 88
+    where: 'p. 398'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Ausdrck'
+    corrected: 'Ausdruck'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 88
+    where: 'p. 398, $R_4$, line 2'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'd_2^2 \} ('
+    corrected: 'd_2^2) \} ('
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 88
+    where: 'p. 398, $R_6$, line 2'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\alpha \bar{\alpha}^2 (\alpha^2'
+    corrected: '\alpha^2 \bar{\alpha}^2 (\alpha^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 88
+    where: 'p. 398, $R_6$, line 7'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '1052 q_5'' - 364 q_5'''' \} \alpha\bar{\alpha} \gamma^2'
+    corrected: '1052 q_7'' - 364 q_7'''' \} \alpha\bar{\alpha} \gamma^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer's two low-confidence findings were checked at the largest zoom. Both are rejected: the bar in γ̄/ᾱ on page 86 and the subscript d_4 on page 88 match the page as far as the scan shows, and the mathematics needs both readings. The transcription is unchanged."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

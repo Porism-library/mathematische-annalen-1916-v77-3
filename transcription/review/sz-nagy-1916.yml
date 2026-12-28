@@ -7,4 +7,50 @@ decisions:
     verdict: fixed
     cause: mended
     note: "Zoomed at 300 dpi, the page clearly prints 'Verzweignngsgeraden', with a whole n (a turned or broken u). The transcription had quietly corrected it. It is now kept as printed with a comment, the same way 'Zng' on PDF 110 is kept."
+  - pdf_page: 109
+    where: 'p. 419'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'C_m^{(m-1)}'
+    corrected: 'C_m^{(m-2)}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 110
+    where: 'p. 420'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'anderen Zng'
+    corrected: 'anderen Zug'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 113
+    where: 'p. 423'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Dies Transformation'
+    corrected: 'Diese Transformation'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 113
+    where: 'p. 423'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'paaren Züge, deren'
+    corrected: 'paaren Zügen, deren'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 118
+    where: 'p. 428'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '2e_p + f_2 +'
+    corrected: '2e_p + f_p +'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "There was one finding: a misprint on PDF 109 that had been quietly corrected. It is now kept as printed with a comment, as with 'Zng' on PDF 110. Nothing else was reported or found."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

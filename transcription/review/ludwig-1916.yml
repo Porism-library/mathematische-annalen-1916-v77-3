@@ -7,4 +7,41 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page sets no display: the determinants, the sums with limits and the fractions R_λ = O_λ/U_λ and O_λP/U_λP all stand within the run of the text (they only make their lines taller; the sum before 'bilden' continues the sentence). The transcription keeps them inline, which matches the page."
+  - pdf_page: 61
+    where: 'p. 371, first expansion'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'c_{i\varkappa}^{(\varrho)} (x - a_\varrho)'
+    corrected: 'c_{i\varkappa}^{(\varrho)} (x - \alpha_\varrho)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 61
+    where: 'p. 371, second expansion'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\right) (x - a_\varrho)'
+    corrected: '\right) (x - \alpha_\varrho)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 67
+    where: 'p. 377'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\cdots r)} = 0</m> ist mithin'
+    corrected: '\cdots r)} \neq 0</m> ist mithin'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 74
+    where: 'p. 384'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left(p + \sum_{\varrho=1}^{l} (n_\varrho - 2)\right)'
+    corrected: '\left(p + \sum_{\varrho=1}^{l} (n_\varrho - 1)\right)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The only finding, the checks' guess that PDF 53 lacks displays, is rejected: on the page every formula is inline, as transcribed. The Claude reviewer reported nothing, and the file is unchanged."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

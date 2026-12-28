@@ -1,3 +1,40 @@
 entry: knopp-1916
-decisions: []
+decisions:
+  - pdf_page: 131
+    where: 'p. 441'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'des Intervalls <m>i_n</m> herausgeschnitten'
+    corrected: 'das Intervall <m>i_n</m> herausgeschnitten'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 133
+    where: 'p. 443, footnote'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Für <m>x_1 \sim'
+    corrected: 'Für <m>x_2 \sim'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 134
+    where: 'p. 444'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'bedeutet, das <m>x_2</m>'
+    corrected: 'bedeutet, daß <m>x_2</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 141
+    where: 'p. 451'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'D(l_n, x_n)'
+    corrected: 'D(l_n, x_2)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) reported no findings for PDF pages 128-141, and I add none; the transcription is left unchanged. I could not check the scan independently because shell commands (./scan) were denied in this session."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

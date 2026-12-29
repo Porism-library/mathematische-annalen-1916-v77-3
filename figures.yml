@@ -1,0 +1,46 @@
+# The figures of this book: redrawn in PreFigure, or still the scan's crop.
+# Written by porism-worker's figures job; the catalog reads it.  A figure is settled
+# when it is redrawn, or after 2 jobs without a redraw that passed its review.
+count: 2
+settled: 2
+figures:
+  knopp-1916-figure-1:
+    entry: knopp-1916
+    original: Fig. 1, PDF 131, printed within the paragraph after "(für jedes n > k)"; moved to the end of the paragraph.
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.66
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.948
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: 'The redraw matches the scan: the sloping axis, 11 hatch strokes, the dashed verticals at x0 and a_{n-1} reaching below the axis, the double arrow with a gap for e_{n-1}, the i_n bracket at 337 to 385, and all eight labels are in place and named correctly, and the annotation tree states every incidence the text uses. The one difference is a thin gap between the i_n bracket bar and the axis that the scan does not have.'
+  knopp-1916-figure-2:
+    entry: knopp-1916
+    original: Fig. 2, PDF 134, printed within the paragraph above, between "zur Kon-" and "struktion".
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.99
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.886
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "I checked every part against the scan: the line and its slope, the end strokes at a_n and b_n, the dashed verticals, both halves of the e_n arrow with their heads, the brace, x_2, the three small intervals, the five dots and all nine labels. Each matches in place, extent, crossings and style to within about a line's width, and the annotations describe the figure correctly in the text's terms. The only difference is a slight one in how the wavy stretch i_n is drawn."

@@ -1,0 +1,9 @@
+figure: knopp-1916-figure-1
+findings:
+  - kind: style
+    severity: minor
+    where: "the bracket i sub n, x = 337 to 385, y about 50 to 55"
+    scan_shows: "The bracket's horizontal bar lies on the axis, so the stretch from a sub n to b sub n reads as one heavier piece of the line with two short ticks rising at its ends."
+    redraw_shows: "The bracket's bar sits about 1.5 units above the top of the axis stroke (bar at y = 54.5, thickness 3.5; axis at y about 48.5, thickness 5.5), so a thin white gap shows between the bar and the line. The ends and the extent match."
+    confidence: medium
+summary: "The redraw matches the scan: the sloping axis, 11 hatch strokes, the dashed verticals at x0 and a_{n-1} reaching below the axis, the double arrow with a gap for e_{n-1}, the i_n bracket at 337 to 385, and all eight labels are in place and named correctly, and the annotation tree states every incidence the text uses. The one difference is a thin gap between the i_n bracket bar and the axis that the scan does not have."

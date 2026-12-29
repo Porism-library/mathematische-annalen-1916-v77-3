@@ -167,8 +167,90 @@
             <!-- Original: Fig. 1, PDF 131, printed within the paragraph after "(für jedes n > k)"; moved to the end of the paragraph. -->
             <figure xml:id="knopp-1916-fig-1">
                 <caption/>
-                <image source="knopp-1916-figure-1" width="60%">
+                <image width="60%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/knopp-1916-figure-1.pdf, which stays beside it. -->
                     <description><p>A horizontal line. At the left a hatched stretch labelled i sub k ends at the point x sub 0. From x sub 0 a double arrow labelled e sub n minus 1 spans to the point a sub n minus 1 at the right end, both ends marked by dashed verticals. Below the arrow the stretch is divided into e sub n, then a short bracketed piece i sub n with endpoints a sub n and b sub n, then e sub n again.</p></description>
+                    <prefigure xmlns="https://prefigure.org" label="knopp-1916-figure-1-diagram">
+                        <diagram dimensions="(646,162)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,646,162)">
+                            <definition>An1=(585.5,46)</definition>
+
+                            <line at="axis" endpoints="((40,52),An1)" thickness="5.5"/>
+
+                            <group at="hatch">
+                              <line endpoints="((47,43),(52,60))" thickness="3"/>
+                              <line endpoints="((55.5,43),(60.5,60))" thickness="3"/>
+                              <line endpoints="((64.5,43),(69.5,60))" thickness="3"/>
+                              <line endpoints="((72.5,43),(77.5,60))" thickness="3"/>
+                              <line endpoints="((81,43),(86,60))" thickness="3"/>
+                              <line endpoints="((89,43),(94,60))" thickness="3"/>
+                              <line endpoints="((97.5,43),(102.5,60))" thickness="3"/>
+                              <line endpoints="((106,43),(111,60))" thickness="3"/>
+                              <line endpoints="((114,43),(119,60))" thickness="3"/>
+                              <line endpoints="((122,43),(127,60))" thickness="3"/>
+                              <line endpoints="((129.5,43),(134.5,60))" thickness="3"/>
+                            </group>
+                            <label at="lab-ik" anchor="(85,80)" alignment="c"><m>i_k</m></label>
+
+                            <line at="dash-x0" endpoints="((145.5,40),(145.5,128))" thickness="5" dash="11 5"/>
+                            <label at="lab-x0" anchor="(152,24)" alignment="c"><m>x_0</m></label>
+
+                            <line at="dash-an1" endpoints="((585.5,33),(585.5,131))" thickness="5.5" dash="13 5"/>
+                            <label at="lab-an1" anchor="(603,19)" alignment="c"><m>a_{n-1}</m></label>
+
+                            <group at="arrow">
+                              <line endpoints="((352,125.8),(152,125.8))" thickness="4.5" arrows="1"/>
+                              <line endpoints="((399,125.6),(582,125.4))" thickness="4.5" arrows="1"/>
+                            </group>
+                            <label at="lab-en1" anchor="(376,128)" alignment="c"><m>e_{n-1}</m></label>
+
+                            <polygon at="in" points="((337,61),(337,54.5),(385,54.5),(385,61))" stroke="black" thickness="3.5"/>
+                            <label at="lab-in" anchor="(355,72)" alignment="c"><m>i_n</m></label>
+                            <label at="lab-an" anchor="(343,28)" alignment="c"><m>a_n</m></label>
+                            <label at="lab-bn" anchor="(392,28)" alignment="c"><m>b_n</m></label>
+
+                            <label at="lab-en-left" anchor="(228,74)" alignment="c"><m>e_n</m></label>
+                            <label at="lab-en-right" anchor="(472,67)" alignment="c"><m>e_n</m></label>
+                          </coordinates>
+
+                          <annotations>
+                            <annotation ref="figure" text="A horizontal line with the interval e sub n minus 1 from x zero to a sub n minus 1, and the gap i sub n cut from its middle, leaving two pieces e sub n. Four parts.">
+                              <annotation ref="axis" text="The horizontal line on which the intervals lie, running from the hatched stretch at the left to a sub n minus 1 at the right."/>
+                              <annotation ref="hatch" text="The hatched stretch i sub k at the left of the line, ending at x zero.">
+                                <annotation ref="lab-ik"/>
+                              </annotation>
+                              <annotation ref="interval" text="The interval e sub n minus 1, with endpoints x zero and a sub n minus 1.">
+                                <annotation ref="dash-x0" text="The point x zero, left end of e sub n minus 1, marked by a dashed vertical line.">
+                                  <annotation ref="lab-x0"/>
+                                </annotation>
+                                <annotation ref="arrow" text="A double arrow above the line spanning e sub n minus 1, from x zero to a sub n minus 1.">
+                                  <annotation ref="lab-en1"/>
+                                </annotation>
+                                <annotation ref="dash-an1" text="The point a sub n minus 1, right end of e sub n minus 1, marked by a dashed vertical line.">
+                                  <annotation ref="lab-an1"/>
+                                </annotation>
+                              </annotation>
+                              <annotation ref="pieces" text="The n-th step: e sub n minus 1 divided into e sub n, the gap i sub n, and e sub n again, from left to right.">
+                                <annotation ref="en-left" text="The left piece e sub n, from x zero to a sub n.">
+                                  <annotation ref="lab-en-left"/>
+                                </annotation>
+                                <annotation ref="in" text="The gap i sub n, cut from the middle of e sub n minus 1, marked by a bracket above the line, from a sub n to b sub n.">
+                                  <annotation ref="lab-in"/>
+                                  <annotation ref="pt-an" text="a sub n, left end of i sub n, printed below the line under the bracket's left end.">
+                                    <annotation ref="lab-an"/>
+                                  </annotation>
+                                  <annotation ref="pt-bn" text="b sub n, right end of i sub n, printed below the line under the bracket's right end.">
+                                    <annotation ref="lab-bn"/>
+                                  </annotation>
+                                </annotation>
+                                <annotation ref="en-right" text="The right piece e sub n, from b sub n to a sub n minus 1.">
+                                  <annotation ref="lab-en-right"/>
+                                </annotation>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
         </proof>
@@ -219,8 +301,114 @@
                 <!-- Original: Fig. 2, PDF 134, printed within the paragraph above, between "zur Kon-" and "struktion". -->
                 <figure xml:id="knopp-1916-fig-2">
                     <caption/>
-                    <image source="knopp-1916-figure-2" width="70%">
+                    <image width="70%">
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/knopp-1916-figure-2.pdf, which stays beside it. -->
                         <description><p>Schematic horizontal line. At the left a wavy stretch labelled i sub n runs from the point a sub n to the point b sub n. From b sub n a double arrow labelled e sub n spans to the right end, both ends marked by dashed verticals. Along the line, from left to right: a brace labelled e sub n plus p sub n starting at b sub n, the point x sub 2 under it, then small gaps labelled i sub n plus p sub n, dots, i sub n plus 2 and i sub n plus 1.</p></description>
+                        <prefigure xmlns="https://prefigure.org" label="knopp-1916-figure-2-diagram">
+                            <diagram dimensions="(742,183)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,742,183)">
+                                <definition>an=(57.7,53.5)</definition>
+                                <definition>bn=(161.5,51.8)</definition>
+                                <definition>x2=(254,50.8)</definition>
+                                <definition>R=(712.6,48.2)</definition>
+                                <definition>w(x)=52.8-0.012*(x-60)+3.2*sin(2*pi*(x-103.5)/10)</definition>
+
+                                <!-- the line -->
+                                <polygon at="line" points="((34,54.5),an,bn,(400,49.8),(600,48.8),R)" thickness="4.5" stroke="black"/>
+
+                                <!-- the interval i_n, drawn wavy, with its end marks -->
+                                <graph at="i-n" function="w" domain="(58,161)" N="300" thickness="2.2" stroke="black"/>
+                                <line at="tick-an" endpoints="((57.7,35.5),(57.7,71.5))" thickness="3.5"/>
+                                <line at="vert-bn" endpoints="((161.5,22.4),(161.5,77))" thickness="4"/>
+                                <line at="vert-bn-dash" endpoints="((161.5,83),(161.5,153))" thickness="4" dash="12 6.5"/>
+
+                                <!-- the right end and its dashed vertical -->
+                                <line at="vert-R" endpoints="((712.6,23),(712.6,69.5))" thickness="4"/>
+                                <line at="vert-R-dash" endpoints="((712.6,75.5),(712.6,150))" thickness="4" dash="15 4"/>
+
+                                <!-- e_n: double arrow from b_n to the right end, broken for its label -->
+                                <line at="arrow-left" endpoints="((398,149),(176,150.5))" thickness="3" arrows="1"/>
+                                <line at="arrow-right" endpoints="((487,149),(704,147.8))" thickness="3" arrows="1"/>
+
+                                <!-- the point x_2 -->
+                                <line at="tick-x2" endpoints="((254,42),(254,61.5))" thickness="3"/>
+
+                                <!-- brace for e_{n+p_n} -->
+                                <spline at="brace-left" points="((197.5,66),(204,69.8),(222,70.5),(233,75.5))" thickness="2.5" stroke="black"/>
+                                <spline at="brace-right" points="((233,75.5),(244,70.5),(263,69.8),(270.5,66))" thickness="2.5" stroke="black"/>
+
+                                <!-- the small intervals i_{n+p_n}, i_{n+2}, i_{n+1} -->
+                                <group at="i-npn">
+                                  <line endpoints="((283,47),(283,66.5))" thickness="3.5"/>
+                                  <line endpoints="((293,47),(293,66))" thickness="3.5"/>
+                                  <line endpoints="((283,51.2),(293,51.2))" thickness="5"/>
+                                </group>
+                                <group at="i-n2">
+                                  <line endpoints="((435.6,46.5),(435.6,67.3))" thickness="3.5"/>
+                                  <line endpoints="((446.4,46.5),(446.4,67.3))" thickness="3.5"/>
+                                  <line endpoints="((435.6,50.5),(446.4,50.5))" thickness="5"/>
+                                </group>
+                                <group at="i-n1">
+                                  <line endpoints="((531.8,46),(531.8,67.5))" thickness="3.5"/>
+                                  <line endpoints="((560,46),(560,67.5))" thickness="3.5"/>
+                                  <line endpoints="((531.8,50.6),(560,50.6))" thickness="5"/>
+                                </group>
+                                <group at="dots">
+                                  <point p="(359,81.5)" size="2" fill="black"/>
+                                  <point p="(372,81.5)" size="2" fill="black"/>
+                                  <point p="(385.5,81.5)" size="2" fill="black"/>
+                                  <point p="(401,81.5)" size="2" fill="black"/>
+                                  <point p="(416,81.5)" size="2" fill="black"/>
+                                </group>
+
+                                <!-- labels -->
+                                <label at="lab-an" anchor="(63,18)" alignment="c"><m>a_n</m></label>
+                                <label at="lab-bn" anchor="(166,10)" alignment="c"><m>b_n</m></label>
+                                <label at="lab-x2" anchor="(260,21)" alignment="c"><m>x_2</m></label>
+                                <label at="lab-in" anchor="(110,83)" alignment="c"><m>i_n</m></label>
+                                <label at="lab-en" anchor="(430,152)" alignment="c"><m>e_n</m></label>
+                                <label at="lab-enpn" anchor="(237,87)" alignment="c"><m>e_{n+p_n}</m></label>
+                                <label at="lab-inpn" anchor="(315,83)" alignment="c"><m>i_{n+p_n}</m></label>
+                                <label at="lab-in2" anchor="(458,82)" alignment="c"><m>i_{n+2}</m></label>
+                                <label at="lab-in1" anchor="(559,81)" alignment="c"><m>i_{n+1}</m></label>
+                              </coordinates>
+                              <annotations>
+                                <annotation ref="figure" text="Schematic figure 2: a horizontal line. At the left the empty interval i n from a n to b n; to its right the interval e n, up to a dashed vertical, containing x 2 and the smaller intervals i n plus p n, and so on, i n plus 2, i n plus 1. Six parts.">
+                                  <annotation ref="line" text="The horizontal line, running from left of a n to the right end of e n."/>
+                                  <annotation ref="i-n" text="The interval i n, drawn as a wavy stretch of the line from a n to b n.">
+                                    <annotation ref="lab-in"/>
+                                    <annotation ref="tick-an" text="a n, the left end point of i n, marked by a short vertical stroke."><annotation ref="lab-an"/></annotation>
+                                    <annotation ref="b-n" text="b n, the right end point of i n, marked by a vertical that continues upward dashed to the arrow e n.">
+                                      <annotation ref="vert-bn"/>
+                                      <annotation ref="vert-bn-dash"/>
+                                      <annotation ref="lab-bn"/>
+                                    </annotation>
+                                  </annotation>
+                                  <annotation ref="e-n" text="The interval e n to the right of b n, shown by a double arrow above the line between the dashed vertical at b n and a dashed vertical at the right end of the line.">
+                                    <annotation ref="arrow-left" text="Left half of the arrow, pointing left to the dashed vertical at b n."/>
+                                    <annotation ref="lab-en"/>
+                                    <annotation ref="arrow-right" text="Right half of the arrow, pointing right to the dashed vertical at the right end."/>
+                                    <annotation ref="right-end" text="The right end of e n, a vertical stroke on the line continued upward dashed.">
+                                      <annotation ref="vert-R"/>
+                                      <annotation ref="vert-R-dash"/>
+                                    </annotation>
+                                  </annotation>
+                                  <annotation ref="e-npn" text="A brace above the line from just right of b n to just right of x 2, its tip pointing up to the label e n plus p n.">
+                                    <annotation ref="brace-left"/>
+                                    <annotation ref="brace-right"/>
+                                    <annotation ref="lab-enpn"/>
+                                  </annotation>
+                                  <annotation ref="tick-x2" text="The point x 2, a short stroke on the line in e n, near b n, under the right part of the brace."><annotation ref="lab-x2"/></annotation>
+                                  <annotation ref="small" text="The small intervals of later steps, left to right: i n plus p n just right of x 2, a row of dots, then i n plus 2 and i n plus 1. Each is a short stretch of the line between two upright strokes.">
+                                    <annotation ref="i-npn" text="i n plus p n, just right of x 2."><annotation ref="lab-inpn"/></annotation>
+                                    <annotation ref="dots" text="Five dots in the row of labels, between i n plus p n and i n plus 2."/>
+                                    <annotation ref="i-n2" text="i n plus 2."><annotation ref="lab-in2"/></annotation>
+                                    <annotation ref="i-n1" text="i n plus 1, the widest of the three, as drawn."><annotation ref="lab-in1"/></annotation>
+                                  </annotation>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
                 <p>

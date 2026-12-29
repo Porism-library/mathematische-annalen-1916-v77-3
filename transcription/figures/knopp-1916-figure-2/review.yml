@@ -1,0 +1,9 @@
+figure: knopp-1916-figure-2
+findings:
+  - kind: style
+    severity: minor
+    where: "the wavy stretch i_n, x = 58 to 161, y about 52"
+    scan_shows: "The line itself is scalloped across i_n: a row of small arches standing on the line, with the bumps rising above it and the underside nearly straight."
+    redraw_shows: "A straight thick line with a thin sine wave laid over it, centred on the line, so it swings equally above and below. You only see the difference when the two are side by side; it reads as the same wavy stretch."
+    confidence: low
+summary: "I checked every part against the scan: the line and its slope, the end strokes at a_n and b_n, the dashed verticals, both halves of the e_n arrow with their heads, the brace, x_2, the three small intervals, the five dots and all nine labels. Each matches in place, extent, crossings and style to within about a line's width, and the annotations describe the figure correctly in the text's terms. The only difference is a slight one in how the wavy stretch i_n is drawn."

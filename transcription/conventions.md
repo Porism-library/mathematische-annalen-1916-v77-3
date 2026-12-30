@@ -1,4 +1,4 @@
-# Transcription conventions: Mathematische Annalen, Band 77, Heft 3
+# Transcription conventions: Mathematische Annalen, Volume 77, Number 3
 
 One reading of every glyph for the whole book, so that entries transcribed separately agree.
 Started from the survey's glyph census; reviewers add rules and settle open ones here.

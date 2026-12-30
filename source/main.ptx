@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Transcribed from: Mathematische Annalen, Band 77, Heft 3, Leipzig, B. G. Teubner, 1916. -->
+<!-- Transcribed from: Mathematische Annalen, Volume 77, Number 3, Leipzig, B. G. Teubner, 1916. -->
 <!-- Catalog record: books/mathematische-annalen-1916-v77-3.yml.  Scan: internet-archive sim_mathematische-annalen_1916_77_3. -->
 <!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
 <pretext xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -12,7 +12,7 @@
     </docinfo>
 
     <book xml:id="book-mathematische-annalen-1916-v77-3">
-        <title>Mathematische Annalen, Band 77, Heft 3</title>
+        <title>Mathematische Annalen, Volume 77, Number 3</title>
 
         <frontmatter>
             <!-- The authors and the colophon's text, kept up to date by the catalog. -->

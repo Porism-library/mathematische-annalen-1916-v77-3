@@ -1,4 +1,4 @@
-# Mathematische Annalen, Band 77, Heft 3
+# Mathematische Annalen, Volume 77, Number 3
 
 1916
 

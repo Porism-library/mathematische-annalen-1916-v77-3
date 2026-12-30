@@ -241,7 +241,7 @@
             <md>
                 <mrow>\int_0^t e(\alpha + \gamma t)\, dt = o(t)</mrow>
             </md>
-            bedarf. Diese aber ist evident, da das Integral auf der linken Seite sich zu<fn xml:id="weyl-1916-corrected-1">The original prints <m>a</m>, an apparent misprint. The integral above has <m>\alpha</m>.</fn>
+            bedarf. Diese aber ist evident, da das Integral auf der linken Seite sich zu<fn xml:id="weyl-1916-corrected-1">The original prints <m>a</m>, an apparent misprint for <m>\alpha</m>. The integral above has <m>\alpha</m>.</fn>
             <!-- The first letter of the numerator has the narrow, hooked shape of Latin a; the second is alpha (PDF 10). -->
             <md>
                 <mrow>\frac{e(\alpha + \gamma t) - e(\alpha)}{\gamma} = O(1)</mrow>
@@ -988,7 +988,7 @@
             <md>
                 <mrow>F = \Phi(y_1, y_2, \cdots, y_q) \cdot e(t_1 z_1 + \cdots + t_r z_r)</mrow>
             </md>
-            zu bestätigen, wenn die <m>t</m> beliebige ganze Zahlen sind und <m>\Phi</m> eine nur für jene <m>G</m> Wertsysteme<fn xml:id="weyl-1916-corrected-2">The original prints <m>C</m>, an apparent misprint. The period has <m>G</m> members.</fn> <m>(y)</m> definierte Funktion ist, die sich gemäß der Formel <m>y_k \equiv f_k(n)</m> (mod. 1) periodisch wiederholen, wenn <m>n</m> die natürlichen Zahlen durchläuft. Ist eine der ganzen Zahlen <m>t_h \neq 0</m>, so hat nach <xref ref="weyl-1916-satz-9" text="custom">Satz 9</xref> die linke Seite der behaupteten Gleichung <xref ref="weyl-1916-eq-16"/> den Wert 0. Dasselbe trifft auch für die rechte Seite zu, da jedes Glied der dort stehenden <m>G</m>-gliedrigen Summe <m>= 0</m> ist. Wenn aber alle Zahlen <m>t_h = 0</m> sind, ist <m>F</m> eine Funktion der <m>y</m> allein; für solche Funktionen ist die Gültigkeit unserer Gleichung unmittelbar einleuchtend.
+            zu bestätigen, wenn die <m>t</m> beliebige ganze Zahlen sind und <m>\Phi</m> eine nur für jene <m>G</m> Wertsysteme<fn xml:id="weyl-1916-corrected-2">The original prints <m>C</m>, an apparent misprint for <m>G</m>. The period has <m>G</m> members.</fn> <m>(y)</m> definierte Funktion ist, die sich gemäß der Formel <m>y_k \equiv f_k(n)</m> (mod. 1) periodisch wiederholen, wenn <m>n</m> die natürlichen Zahlen durchläuft. Ist eine der ganzen Zahlen <m>t_h \neq 0</m>, so hat nach <xref ref="weyl-1916-satz-9" text="custom">Satz 9</xref> die linke Seite der behaupteten Gleichung <xref ref="weyl-1916-eq-16"/> den Wert 0. Dasselbe trifft auch für die rechte Seite zu, da jedes Glied der dort stehenden <m>G</m>-gliedrigen Summe <m>= 0</m> ist. Wenn aber alle Zahlen <m>t_h = 0</m> sind, ist <m>F</m> eine Funktion der <m>y</m> allein; für solche Funktionen ist die Gültigkeit unserer Gleichung unmittelbar einleuchtend.
         </p>
         <p>
             Die Formulierung des Ergebnisses kann man von der zum Beweise benutzten linearen Transformation unabhängig machen.
